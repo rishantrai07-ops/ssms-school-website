@@ -15,7 +15,7 @@ export default function AdminPage() {
           <h2 className="text-3xl font-bold text-[#800020]">
             1
           </h2>
-          <p>Admission Inquiries</p>
+          <p>📄 Admissions</p>
         </div>
 
         <div className="bg-white border rounded-xl p-6 shadow-sm">

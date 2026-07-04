@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+/* CSS Variables */
+:root {
+  --sms-maroon: #800020;
+  --sms-light: #ffffff;
+}
+
+/* Base Styles */
 html,
 body {
   margin: 0;
@@ -7,8 +14,42 @@ body {
   min-height: 100vh;
   background: white;
   color: black;
-  :root {
-  --sms-maroon: #800020;
-  --sms-light: #ffffff;
+  scroll-behavior: smooth;
 }
+
+/* Hero Slider Animation */
+@keyframes slowZoom {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(1.12);
+  }
+}
+
+.animate-slowZoom {
+  animation: slowZoom 8s linear infinite alternate;
+}
+
+/* Swiper Pagination */
+.swiper-pagination-bullet {
+  width: 12px !important;
+  height: 12px !important;
+  background: rgba(255, 255, 255, 0.7) !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background: #facc15 !important;
+  transform: scale(1.2);
+}
+
+/* Optional: Hide navigation arrows on small screens */
+@media (max-width: 768px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: none !important;
+  }
 }

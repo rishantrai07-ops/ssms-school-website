@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { schoolInfo } from "../lib/SchoolData";
 
@@ -10,9 +11,13 @@ export default function Footer() {
           {/* School Information */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-12 h-12 bg-white text-[#800020] rounded-full flex items-center justify-center font-bold text-xl">
-                S
-              </div>
+              <Image
+                src="/logo.png"
+                alt="Sunshine Model School Logo"
+                width={55}
+                height={55}
+                className="bg-white rounded-full p-1 object-contain"
+              />
 
               <div>
                 <h2 className="text-2xl font-bold">
@@ -81,12 +86,6 @@ export default function Footer() {
               <li>
                 <Link href="/gallery" className="hover:text-yellow-300 transition">
                   Gallery
-                </Link>
-              </li>
-
-              <li>
-                <Link href="/notices" className="hover:text-yellow-300 transition">
-                  Notices
                 </Link>
               </li>
 

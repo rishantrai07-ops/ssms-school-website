@@ -1,3 +1,4 @@
+import Image from "next/image";
 import PageHeader from "../../components/PageHeader";
 
 export default function AboutPage() {
@@ -15,23 +16,35 @@ export default function AboutPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
 
             {/* School Image */}
-            <div className="rounded-3xl overflow-hidden shadow-lg">
-              <div className="h-[500px] bg-[#800020] text-white flex flex-col items-center justify-center text-center p-8">
+<div className="relative h-[500px] rounded-3xl overflow-hidden shadow-xl">
 
-                <div className="text-8xl mb-6">
-                  🏫
-                </div>
+  <Image
+    src="/images/campus1.png"
+    alt="Sunshine Model School"
+    fill
+    priority
+    className="object-cover"
+  />
 
-                <h3 className="text-3xl font-bold mb-3">
-                  Sunshine Model School
-                </h3>
+  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
 
-                <p className="text-white/80">
-                  Replace this section with a real school photo
-                </p>
+  <div className="absolute bottom-8 left-8 text-white">
 
-              </div>
-            </div>
+    <span className="inline-block bg-yellow-400 text-black px-4 py-2 rounded-full font-semibold mb-4">
+      📍 Hatipotha Bazaar, Alipurduar
+    </span>
+
+    <h3 className="text-4xl font-bold">
+      Sunshine Model School
+    </h3>
+
+    <p className="mt-2 text-lg text-gray-200">
+      Learning for Enlightenment Since 2000
+    </p>
+
+  </div>
+
+</div>
 
             {/* Story Content */}
             <div>

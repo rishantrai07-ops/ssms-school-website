@@ -1,6 +1,6 @@
 export const schoolInfo = {
   name: "Sunshine Model School",
-  motto: "Learning for Enlightment",
+  motto: "Learning for Enlightenment",
   phone: "+91 96356 50048",
   email: "info@sunshinemodelschool.com",
   address: "Hatipotha Bazaar, Alipurduar, West Bengal- 736201",
