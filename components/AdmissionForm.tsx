@@ -351,7 +351,6 @@ inputMode="numeric"
           placeholder="Mobile Number"
           value={formData.father_mobile}
           onChange={handleChange}
-          maxLength={10}
           className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#800020]"
           required
         />
