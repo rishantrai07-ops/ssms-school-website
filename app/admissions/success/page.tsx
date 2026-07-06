@@ -1,12 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
+import { useEffect, useState } from "react";
 
 export default function AdmissionSuccessPage() {
-  const searchParams = useSearchParams();
+  const [id, setId] = useState("");
 
-  const id = searchParams.get("id");
+useEffect(() => {
+  const params = new URLSearchParams(window.location.search);
+  setId(params.get("id") || "");
+}, []);
 
   return (
     <main className="min-h-screen bg-gray-100 flex items-center justify-center p-8">
