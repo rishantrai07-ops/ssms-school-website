@@ -1,9 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { supabase } from "../lib/supabase";
 
 export default function AdmissionForm() {
+  const router = useRouter();
   const [loading, setLoading] = useState(false);
 
   const [formData, setFormData] = useState({
@@ -47,9 +49,11 @@ export default function AdmissionForm() {
 
     setLoading(true);
 
-    const { error } = await supabase
-      .from("admission")
-      .insert([formData]);
+    const { data, error } = await supabase
+    .from("admission")
+    .insert([formData])
+    .select()
+    .single();
 
     setLoading(false);
 
@@ -58,34 +62,7 @@ export default function AdmissionForm() {
       return;
     }
 
-    alert("Admission Form Submitted Successfully!");
-
-    setFormData({
-      student_name: "",
-      date_of_birth: "",
-      gender: "",
-      aadhar_number: "",
-      mother_tongue: "",
-      religion: "",
-      caste: "",
-      nationality: "",
-      identification_mark: "",
-      previous_school: "",
-      address: "",
-      applying_class: "",
-
-      father_name: "",
-      father_occupation: "",
-      father_mobile: "",
-      father_whatsapp: "",
-
-      mother_name: "",
-      mother_occupation: "",
-      mother_mobile: "",
-      mother_whatsapp: "",
-
-      status: "Pending",
-    });
+    router.push(`/admissions/success?id=${data.id}`);
   }
 
   return (
