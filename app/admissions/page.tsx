@@ -71,7 +71,7 @@ export default function AdmissionsPage() {
 
                   <li>✅ Birth Certificate</li>
 
-                  <li>✅ Aadhaar Card</li>
+                  <li>✅ Aadhar Card</li>
 
                   <li>✅ Passport Size Photograph</li>
 
