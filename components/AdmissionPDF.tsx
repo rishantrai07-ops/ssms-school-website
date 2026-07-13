@@ -28,9 +28,9 @@ export default function AdmissionPDF({
               Hatipotha, Alipurduar, West Bengal
             </p>
 
-            <p>Phone: +91 XXXXX XXXXX</p>
+            <p>Phone: +91 96356 50048</p>
 
-            <p>Email: info@sunshinemodelschool.in</p>
+            <p>Email: bssms2000@gmail.com</p>
 
             <p>CBSE Affiliated School</p>
 
@@ -307,7 +307,7 @@ export default function AdmissionPDF({
         </p>
 
         <p>
-          Phone: +91 96356 50048 | Email: info@sunshinemodelschool.in
+          Phone: +91 96356 50048 | Email: bssms2000@gmail.com
         </p>
 
         <p className="mt-3">

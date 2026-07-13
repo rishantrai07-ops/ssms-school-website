@@ -116,29 +116,51 @@ export default function GalleryAdminPage() {
             className="w-full border p-4 rounded-lg"
             required
           >
-            <option value="">
-              Select Event Category
-            </option>
+            <option value="">Select Category</option>
 
-            <option value="Annual Day 2025">
-              Annual Day 2025
-            </option>
+<option value="School Events">
+  School Events
+</option>
 
-            <option value="Sports Day 2025">
-              Sports Day 2025
-            </option>
+<option value="Celebrations">
+  Celebrations
+</option>
 
-            <option value="Science Exhibition">
-              Science Exhibition
-            </option>
+<option value="Academic Activities">
+  Academic Activities
+</option>
 
-            <option value="Independence Day">
-              Independence Day
-            </option>
+<option value="Cultural Activities">
+  Cultural Activities
+</option>
 
-            <option value="Educational Tour">
-              Educational Tour
-            </option>
+<option value="Sports">
+  Sports
+</option>
+
+<option value="Inter-School Sports">
+  Inter-School Sports
+</option>
+
+<option value="Regional Sports">
+  Regional Sports
+</option>
+
+<option value="Achievements">
+  Achievements
+</option>
+
+<option value="Educational Trips">
+  Educational Trips
+</option>
+
+<option value="Campus Life">
+  Campus Life
+</option>
+
+<option value="Other">
+  Other
+</option>
           </select>
 
           <input

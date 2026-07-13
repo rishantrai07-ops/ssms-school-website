@@ -280,7 +280,7 @@ export default function FAQPage() {
                 </h3>
 
                 <p className="break-all">
-                  info@sunshinemodelschool.in
+                  bssms2000@gmail.com
                 </p>
 
               </div>

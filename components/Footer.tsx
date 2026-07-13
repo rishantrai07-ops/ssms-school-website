@@ -1,147 +1,297 @@
 import Image from "next/image";
 import Link from "next/link";
+
 import { schoolInfo } from "../lib/SchoolData";
+
+import {
+  FaInstagram,
+  FaFacebookF,
+  FaWhatsapp,
+  FaLocationDot,
+  FaPhone,
+  FaEnvelope,
+} from "react-icons/fa6";
 
 export default function Footer() {
   return (
     <footer className="bg-[#800020] text-white">
-      <div className="max-w-7xl mx-auto px-6 py-16">
-        <div className="grid md:grid-cols-4 gap-10">
+
+      <div className="max-w-7xl mx-auto px-6 py-12">
+
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
 
           {/* School Information */}
+
           <div>
-            <div className="flex items-center gap-3 mb-4">
+
+            <div className="flex items-center gap-3">
+
               <Image
                 src="/logo.png"
                 alt="Sunshine Model School Logo"
-                width={55}
-                height={55}
-                className="bg-white rounded-full p-1 object-contain"
+                width={58}
+                height={58}
+                className="rounded-full bg-white p-1 object-contain"
               />
 
               <div>
-                <h2 className="text-2xl font-bold">
+
+                <h2 className="text-xl font-bold leading-tight">
                   {schoolInfo.name}
                 </h2>
 
-                <p className="text-sm text-white/70">
-                  Celebrating 25 Years
+                <p className="mt-1 text-sm text-white/70">
+                  Established in {schoolInfo.established}
                 </p>
+
               </div>
+
             </div>
 
-            <p className="italic text-white/80 mb-4">
+            <p className="mt-5 italic text-white/80">
               {schoolInfo.motto}
             </p>
 
-            <p className="text-white/90 leading-7">
+            <p className="mt-4 text-sm leading-7 text-white/80">
               Empowering students through academic excellence,
-              character development, innovation, and holistic learning.
+              character development, innovation, and holistic
+              learning.
             </p>
+
+            {/* Social Media */}
+
+            <div className="mt-6">
+
+              <h3 className="mb-3 font-semibold">
+                Connect With Us
+              </h3>
+
+              <div className="flex items-center gap-3">
+
+                <a
+                  href={schoolInfo.socialLinks.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Sunshine Model School on Instagram"
+                  title="Instagram"
+                  className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-xl transition duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#800020]"
+                >
+                  <FaInstagram />
+                </a>
+
+                <a
+                  href={schoolInfo.socialLinks.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Sunshine Model School on Facebook"
+                  title="Facebook"
+                  className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-lg transition duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#800020]"
+                >
+                  <FaFacebookF />
+                </a>
+
+                {schoolInfo.socialLinks.whatsapp && (
+
+                  <a
+                    href={schoolInfo.socialLinks.whatsapp}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Contact Sunshine Model School on WhatsApp"
+                    title="WhatsApp"
+                    className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-xl transition duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#800020]"
+                  >
+                    <FaWhatsapp />
+                  </a>
+
+                )}
+
+              </div>
+
+            </div>
+
           </div>
 
           {/* Quick Links */}
+
           <div>
-            <h3 className="text-xl font-semibold mb-5">
+
+            <h3 className="text-xl font-semibold">
               Quick Links
             </h3>
 
-            <ul className="space-y-3">
-              <li>
-                <Link href="/" className="hover:text-yellow-300 transition">
-                  Home
-                </Link>
-              </li>
+            <div className="mt-5 grid grid-cols-2 gap-x-5 gap-y-3 lg:grid-cols-1">
 
-              <li>
-                <Link href="/about" className="hover:text-yellow-300 transition">
-                  About Us
-                </Link>
-              </li>
+              <Link
+                href="/"
+                className="text-white/80 transition hover:text-yellow-300"
+              >
+                Home
+              </Link>
 
-              <li>
-                <Link href="/academics" className="hover:text-yellow-300 transition">
-                  Academics
-                </Link>
-              </li>
+              <Link
+                href="/about"
+                className="text-white/80 transition hover:text-yellow-300"
+              >
+                About Us
+              </Link>
 
-              <li>
-                <Link href="/admissions" className="hover:text-yellow-300 transition">
-                  Admissions
-                </Link>
-              </li>
+              <Link
+                href="/academics"
+                className="text-white/80 transition hover:text-yellow-300"
+              >
+                Academics
+              </Link>
 
-              <li>
-                <Link href="/faculty" className="hover:text-yellow-300 transition">
-                  Faculty
-                </Link>
-              </li>
+              <Link
+                href="/admissions"
+                className="text-white/80 transition hover:text-yellow-300"
+              >
+                Admissions
+              </Link>
 
-              <li>
-                <Link href="/faq" className="hover:text-yellow-300 transition">
-                  FAQ
-                </Link>
-              </li>
+              <Link
+                href="/faculty"
+                className="text-white/80 transition hover:text-yellow-300"
+              >
+                Faculty
+              </Link>
 
-              <li>
-                <Link href="/gallery" className="hover:text-yellow-300 transition">
-                  Gallery
-                </Link>
-              </li>
+              <Link
+                href="/faq"
+                className="text-white/80 transition hover:text-yellow-300"
+              >
+                FAQ
+              </Link>
 
-              <li>
-                <Link href="/contact" className="hover:text-yellow-300 transition">
-                  Contact
-                </Link>
-              </li>
-            </ul>
+              <Link
+                href="/gallery"
+                className="text-white/80 transition hover:text-yellow-300"
+              >
+                Gallery
+              </Link>
+
+              <Link
+                href="/contact"
+                className="text-white/80 transition hover:text-yellow-300"
+              >
+                Contact
+              </Link>
+
+            </div>
+
           </div>
 
           {/* Contact Information */}
+
           <div>
-            <h3 className="text-xl font-semibold mb-5">
+
+            <h3 className="text-xl font-semibold">
               Contact Information
             </h3>
 
-            <div className="space-y-4">
-              <p>📍 {schoolInfo.address}</p>
-              <p>📞 {schoolInfo.phone}</p>
-              <p>📧 {schoolInfo.email}</p>
+            <div className="mt-5 space-y-5">
+
+              <a
+                href={schoolInfo.googleMapsLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-start gap-3 text-white/80 transition hover:text-yellow-300"
+              >
+
+                <FaLocationDot className="mt-1 shrink-0" />
+
+                <span className="leading-7">
+                  {schoolInfo.address}
+                </span>
+
+              </a>
+
+              <a
+                href={`tel:${schoolInfo.phone.replace(/\s/g, "")}`}
+                className="flex items-center gap-3 text-white/80 transition hover:text-yellow-300"
+              >
+
+                <FaPhone className="shrink-0" />
+
+                <span>
+                  {schoolInfo.phone}
+                </span>
+
+              </a>
+
+              <a
+                href={`mailto:${schoolInfo.email}`}
+                className="flex items-center gap-3 break-all text-white/80 transition hover:text-yellow-300"
+              >
+
+                <FaEnvelope className="shrink-0" />
+
+                <span>
+                  {schoolInfo.email}
+                </span>
+
+              </a>
+
             </div>
+
           </div>
 
           {/* School Hours */}
+
           <div>
-            <h3 className="text-xl font-semibold mb-5">
+
+            <h3 className="text-xl font-semibold">
               School Hours
             </h3>
 
-            <div className="space-y-3">
-              <p>
-                <strong>Monday - Friday</strong>
-                <br />
-                8:00 AM - 4:00 PM
-              </p>
+            <div className="mt-5 space-y-5 text-white/80">
 
-              <p>
-                <strong>Saturday</strong>
-                <br />
-                8:00 AM - 12:00 PM
-              </p>
+              <div>
 
-              <p>
-                <strong>Sunday</strong>
-                <br />
-                Closed
-              </p>
+                <p className="font-semibold text-white">
+                  Monday – Friday
+                </p>
+
+                <p className="mt-1">
+                  8:00 AM – 4:00 PM
+                </p>
+
+              </div>
+
+              <div>
+
+                <p className="font-semibold text-white">
+                  Saturday
+                </p>
+
+                <p className="mt-1">
+                  8:00 AM – 12:00 PM
+                </p>
+
+              </div>
+
+              <div>
+
+                <p className="font-semibold text-white">
+                  Sunday
+                </p>
+
+                <p className="mt-1">
+                  Closed
+                </p>
+
+              </div>
+
             </div>
+
           </div>
 
         </div>
 
-        <hr className="my-10 border-white/20" />
+        {/* Bottom Bar */}
 
-        <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-white/80">
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/20 pt-7 text-center text-sm text-white/70 md:flex-row">
+
           <p>
             © {new Date().getFullYear()} {schoolInfo.name}. All Rights Reserved.
           </p>
@@ -149,8 +299,11 @@ export default function Footer() {
           <p>
             Designed & Developed for Sunshine Model School
           </p>
+
         </div>
+
       </div>
+
     </footer>
   );
 }
