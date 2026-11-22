@@ -75,7 +75,7 @@ export default function ViewAdmission() {
   return (
     <div className="max-w-7xl mx-auto p-8">
 
-      <h1 className="text-4xl font-bold text-[#800020] mb-8">
+      <h1 className="text-4xl font-bold text-[#1a5c2a] mb-8">
         Admission Details
       </h1>
 
@@ -85,13 +85,13 @@ export default function ViewAdmission() {
 
         <div className="flex items-center gap-3 mb-8">
 
-          <div className="w-12 h-12 rounded-full bg-[#800020] text-white flex items-center justify-center text-2xl">
+          <div className="w-12 h-12 rounded-full bg-[#1a5c2a] text-white flex items-center justify-center text-2xl">
             👨‍🎓
           </div>
 
           <div>
 
-            <h2 className="text-2xl font-bold text-[#800020]">
+            <h2 className="text-2xl font-bold text-[#1a5c2a]">
               Student Information
             </h2>
 
@@ -198,13 +198,13 @@ export default function ViewAdmission() {
 
         <div className="flex items-center gap-3 mb-8">
 
-          <div className="w-12 h-12 rounded-full bg-[#800020] text-white flex items-center justify-center text-2xl">
+          <div className="w-12 h-12 rounded-full bg-[#1a5c2a] text-white flex items-center justify-center text-2xl">
             👨‍👩‍👧
           </div>
 
           <div>
 
-            <h2 className="text-2xl font-bold text-[#800020]">
+            <h2 className="text-2xl font-bold text-[#1a5c2a]">
               Parent / Guardian Information
             </h2>
 
@@ -222,7 +222,7 @@ export default function ViewAdmission() {
 
           <div className="bg-gray-50 rounded-2xl p-6 border">
 
-            <h3 className="text-xl font-bold text-[#800020] mb-6">
+            <h3 className="text-xl font-bold text-[#1a5c2a] mb-6">
               👨 Father's Details
             </h3>
 
@@ -264,7 +264,7 @@ export default function ViewAdmission() {
 
           <div className="bg-gray-50 rounded-2xl p-6 border">
 
-            <h3 className="text-xl font-bold text-[#800020] mb-6">
+            <h3 className="text-xl font-bold text-[#1a5c2a] mb-6">
               👩 Mother's Details
             </h3>
 
@@ -313,7 +313,7 @@ export default function ViewAdmission() {
 
           <div>
 
-            <h2 className="text-2xl font-bold text-[#800020] mb-3">
+            <h2 className="text-2xl font-bold text-[#1a5c2a] mb-3">
               📋 Application Status
             </h2>
 
@@ -359,7 +359,7 @@ export default function ViewAdmission() {
 
       <div className="bg-white rounded-2xl shadow border p-8 mt-8">
 
-        <h2 className="text-2xl font-bold text-[#800020] mb-6">
+        <h2 className="text-2xl font-bold text-[#1a5c2a] mb-6">
           📄 Application Summary
         </h2>
 
@@ -398,7 +398,7 @@ export default function ViewAdmission() {
           <button
           type="button"
           onClick={handlePrint}
-          className="bg-[#800020] text-white px-6 py-3 rounded-xl hover:bg-[#650019] transition"
+          className="bg-[#1a5c2a] text-white px-6 py-3 rounded-xl hover:bg-[#0f3a19] transition"
           >
             📄 Generate Admission PDF
             </button>

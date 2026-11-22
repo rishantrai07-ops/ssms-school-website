@@ -59,7 +59,7 @@ export default function GalleryPage() {
           <div className="bg-white rounded-3xl border p-12 text-center shadow-sm">
             <div className="text-7xl mb-4">📷</div>
 
-            <h2 className="text-3xl font-bold text-[#800020] mb-3">
+            <h2 className="text-3xl font-bold text-[#1a5c2a] mb-3">
               No Images Available
             </h2>
 
@@ -73,9 +73,9 @@ export default function GalleryPage() {
               ([category, categoryImages]) => (
                 <section key={category}>
                   <div className="flex items-center gap-3 mb-8">
-                    <div className="w-2 h-10 bg-[#800020] rounded-full" />
+                    <div className="w-2 h-10 bg-[#1a5c2a] rounded-full" />
 
-                    <h2 className="text-4xl font-bold text-[#800020]">
+                    <h2 className="text-4xl font-bold text-[#1a5c2a]">
                       {category}
                     </h2>
 

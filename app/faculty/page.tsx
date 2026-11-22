@@ -5,159 +5,154 @@ export default function FacultyPage() {
   return (
     <>
       <PageHeader
-        title="Our Faculty"
-        description="Meet the dedicated educators who guide, inspire, and support every student."
+        title="Leadership & Faculty"
+        description="The dedicated educators, mentors, and administrators guiding Sunshine Model School."
+        category="Faculty & Administration"
       />
 
-      <main className="max-w-7xl mx-auto px-6 py-20">
-
-        {/* Principal */}
-
-        <section className="mb-24">
-          <div className="grid lg:grid-cols-2 bg-white rounded-3xl shadow-xl overflow-hidden">
-
-            <div className="relative min-h-[500px]">
-             <Image
-             src="/images/faculty/principal.png"
-             alt="Principal of Sunshine Model School"
-             fill
-             priority
-             sizes="(max-width: 1024px) 100vw, 50vw"
-             className="object-cover"
-             />
+      <main className="max-w-7xl mx-auto px-6 py-24 space-y-24">
+        {/* Principal Profile */}
+        <section className="bg-white border border-[#E5DFD5] shadow-sm">
+          <div className="grid lg:grid-cols-12 items-stretch">
+            {/* Portrait Plate */}
+            <div className="lg:col-span-5 bg-[#164624] p-8 lg:p-12 flex flex-col justify-center items-center">
+              <div className="relative aspect-[3/4] w-full max-w-sm overflow-hidden border border-white/20 shadow-md">
+                <Image
+                  src="/images/faculty/principal.png"
+                  alt="Principal Mr. Basant Rai"
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 400px"
+                  className="object-cover"
+                />
+              </div>
             </div>
 
-            <div className="p-10 lg:p-14 flex flex-col justify-center">
+            {/* Profile Narrative */}
+            <div className="lg:col-span-7 p-8 lg:p-14 flex flex-col justify-center">
+              <div className="inline-flex items-center gap-2 mb-3">
+                <span className="w-6 h-px bg-[#8C6D23]" />
+                <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+                  School Leadership
+                </span>
+              </div>
 
-              <span className="uppercase tracking-[0.3em] text-sm text-[#800020] font-semibold">
-                School Leadership
-              </span>
-
-              <h2 className="text-4xl lg:text-5xl font-bold text-[#800020] mt-4">
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624] tracking-tight">
                 Mr. Basant Rai
               </h2>
 
-              <p className="text-2xl text-gray-500 mt-3">
-                Principal
+              <p className="font-serif italic text-lg text-[#5E6660] mt-1">
+                Principal & Head of School
               </p>
 
-              <div className="mt-8 space-y-4">
-                <p>
-                  <span className="font-semibold">Qualification:</span>{" "}
-                  Add qualification
-                </p>
-
-                <p>
-                  <span className="font-semibold">Experience:</span>{" "}
-                  25+ years of experience
+              <div className="mt-4 pb-4 border-b border-[#E5DFD5]">
+                <p className="text-xs uppercase tracking-wider text-[#2D342E]">
+                  <strong>Institutional Service:</strong> 25+ Years at Sunshine Model School (Founding Principal)
                 </p>
               </div>
 
-              <div className="mt-10">
-                <h3 className="text-2xl font-bold text-[#800020] mb-4">
-                  Message from the Principal
+              <div className="mt-6">
+                <h3 className="font-serif text-lg font-bold text-[#164624] mb-3">
+                  Philosophy & Guidance
                 </h3>
-
-                <p className="text-gray-600 leading-8">
+                <blockquote className="text-xs sm:text-sm text-[#2D342E] leading-relaxed italic font-light border-l-2 border-[#164624] pl-4">
                   “At Sunshine Model School, we are committed to nurturing knowledge, character, confidence, and creativity. Our aim is to provide every student with a supportive learning environment that inspires them to achieve their full potential.”
-                </p>
+                </blockquote>
               </div>
-
             </div>
           </div>
         </section>
 
-        {/* Vice Principal */}
+        {/* Vice Principal Profile */}
+        <section className="bg-white border border-[#E5DFD5] shadow-sm">
+          <div className="grid lg:grid-cols-12 items-stretch">
+            {/* Profile Narrative */}
+            <div className="lg:col-span-7 p-8 lg:p-14 flex flex-col justify-center order-2 lg:order-1">
+              <div className="inline-flex items-center gap-2 mb-3">
+                <span className="w-6 h-px bg-[#8C6D23]" />
+                <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+                  Academic Leadership
+                </span>
+              </div>
 
-        <section className="mb-24">
-          <div className="grid lg:grid-cols-2 bg-white rounded-3xl shadow-xl overflow-hidden">
-
-            <div className="p-10 lg:p-14 flex flex-col justify-center order-2 lg:order-1">
-
-              <span className="uppercase tracking-[0.3em] text-sm text-[#800020] font-semibold">
-                Academic Leadership
-              </span>
-
-              <h2 className="text-4xl lg:text-5xl font-bold text-[#800020] mt-4">
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624] tracking-tight">
                 Mr. Santosh Sawra
               </h2>
 
-              <p className="text-2xl text-gray-500 mt-3">
+              <p className="font-serif italic text-lg text-[#5E6660] mt-1">
                 Vice Principal
               </p>
 
-              <div className="mt-8 space-y-4">
-                <p>
-                  <span className="font-semibold">Qualification:</span>{" "}
-                  Add qualification
-                </p>
-
-                <p>
-                  <span className="font-semibold">Experience:</span>{" "}
-                  15+ years of experience
+              <div className="mt-4 pb-4 border-b border-[#E5DFD5]">
+                <p className="text-xs uppercase tracking-wider text-[#2D342E]">
+                  <strong>Institutional Service:</strong> 15+ Years in Academic Administration
                 </p>
               </div>
 
-              <div className="mt-10">
-                <h3 className="text-2xl font-bold text-[#800020] mb-4">
-                  Message from the Vice Principal
+              <div className="mt-6">
+                <h3 className="font-serif text-lg font-bold text-[#164624] mb-3">
+                  Academic Focus & Mentorship
                 </h3>
-
-                <p className="text-gray-600 leading-8">
+                <blockquote className="text-xs sm:text-sm text-[#2D342E] leading-relaxed italic font-light border-l-2 border-[#164624] pl-4">
                   “We strive to make learning engaging, meaningful, and inclusive. Through academic excellence, discipline, and individual guidance, we encourage every student to grow into a confident, responsible, and compassionate individual.”
-                </p>
+                </blockquote>
               </div>
-
             </div>
 
-            <div className="relative min-h-[500px] order-1 lg:order-2">
-             <Image
-             src="/images/faculty/vice-principal.png"
-             alt="Vice Principal of Sunshine Model School"
-             fill
-             sizes="(max-width: 1024px) 100vw, 50vw"
-             className="object-contain p-6"
-             />
+            {/* Portrait Plate */}
+            <div className="lg:col-span-5 bg-[#FAF8F5] p-8 lg:p-12 flex flex-col justify-center items-center order-1 lg:order-2 border-l border-[#E5DFD5]">
+              <div className="relative aspect-[3/4] w-full max-w-sm overflow-hidden border border-[#E5DFD5] shadow-md bg-white">
+                <Image
+                  src="/images/faculty/vice-principal.png"
+                  alt="Vice Principal Mr. Santosh Sawra"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 400px"
+                  className="object-contain p-4"
+                />
+              </div>
             </div>
-
           </div>
         </section>
 
-        {/* Complete Faculty */}
-
-        <section className="mb-24">
-
-          <div className="text-center mb-12">
-
-            <span className="uppercase tracking-[0.3em] text-sm text-[#800020] font-semibold">
-              Together We Inspire
-            </span>
-
-            <h2 className="text-4xl lg:text-5xl font-bold text-[#800020] mt-4">
-              Meet Our Faculty
+        {/* Full Faculty Group Photo Plate */}
+        <section className="bg-[#FAF8F5] border border-[#E5DFD5] p-8 lg:p-14">
+          <div className="max-w-3xl mx-auto text-center mb-10">
+            <div className="inline-flex items-center gap-2 mb-3">
+              <span className="w-6 h-px bg-[#8C6D23]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+                The Teaching Fraternity
+              </span>
+              <span className="w-6 h-px bg-[#8C6D23]" />
+            </div>
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624]">
+              Our Complete Faculty
             </h2>
-
-            <p className="max-w-3xl mx-auto mt-5 text-gray-600 leading-8">
-              Our dedicated team of educators works together to provide
-              academic excellence, personal guidance, and holistic development
-              for every student.
+            <p className="text-xs sm:text-sm text-[#5E6660] mt-2">
+              Our multidisciplinary team of educators across primary, middle, language, and science departments.
             </p>
-
           </div>
 
-          <div className="relative w-full aspect-[16/9] rounded-3xl overflow-hidden shadow-xl border">
-            <Image
-            src="/images/faculty/faculty-group-2026.png"
-            alt="Faculty members of Sunshine Model School"
-            fill
-            priority
-            sizes="(max-width: 1280px) 100vw, 1200px"
-            className="object-cover"
-            />
+          <div className="relative border border-[#E5DFD5] p-3 bg-white shadow-sm">
+            <div className="relative w-full aspect-[16/9] overflow-hidden">
+              <Image
+                src="/images/faculty/faculty-group-2026.png"
+                alt="Faculty and Staff Members of Sunshine Model School, Silver Jubilee 2026"
+                fill
+                priority
+                sizes="(max-width: 1280px) 100vw, 1200px"
+                className="object-cover"
+              />
+            </div>
+            <div className="pt-4 pb-2 text-center">
+              <p className="font-serif italic text-xs sm:text-sm text-[#2D342E]">
+                Official Faculty & Administration Commemorative Photograph — Silver Jubilee Session (2026).
+              </p>
+              <p className="text-[11px] text-[#5E6660] mt-1 font-sans">
+                Dedicated educators guiding students across Pre-Nursery through Secondary classes at Hatipotha Bazaar, Alipurduar.
+              </p>
+            </div>
           </div>
-
         </section>
-
       </main>
     </>
   );

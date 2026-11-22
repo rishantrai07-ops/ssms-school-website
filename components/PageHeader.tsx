@@ -1,33 +1,43 @@
 interface PageHeaderProps {
   title: string;
   description?: string;
+  category?: string;
 }
 
 export default function PageHeader({
   title,
   description,
+  category = "Sunshine Model School",
 }: PageHeaderProps) {
   return (
-    <section className="bg-gradient-to-r from-[#800020] to-[#5c0017] text-white py-24">
+    <section className="relative bg-[#164624] text-white py-20 lg:py-24 border-b border-[#0f3319] overflow-hidden">
+      {/* Subtle Texture & Grid Lines */}
+      <div className="absolute inset-0 opacity-5 pointer-events-none">
+        <div className="w-full h-full bg-[radial-gradient(#D4B763_1px,transparent_1px)] [background-size:24px_24px]" />
+      </div>
 
-      <div className="max-w-7xl mx-auto px-6 text-center">
-
-        <div className="inline-block mb-6 px-4 py-2 rounded-full bg-yellow-400 text-black font-bold text-sm">
-          🏆 Celebrating 25 Years of Excellence
+      <div className="relative max-w-7xl mx-auto px-6 text-center z-10">
+        {/* Subtle Institutional Category Overline */}
+        <div className="inline-flex items-center gap-3 mb-4">
+          <span className="w-6 h-px bg-[#D4B763]" />
+          <span className="text-xs uppercase tracking-[0.24em] font-medium text-[#D4B763]">
+            {category}
+          </span>
+          <span className="w-6 h-px bg-[#D4B763]" />
         </div>
 
-        <h1 className="text-5xl md:text-6xl font-bold mb-6">
+        {/* Regal Serif Title */}
+        <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white mb-5 leading-tight">
           {title}
         </h1>
 
+        {/* Editorial Subtitle */}
         {description && (
-          <p className="text-xl text-white/90 max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg text-white/80 max-w-3xl mx-auto font-light leading-relaxed">
             {description}
           </p>
         )}
-
       </div>
-
     </section>
   );
 }

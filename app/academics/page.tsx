@@ -1,232 +1,221 @@
+import Image from "next/image";
+import Link from "next/link";
 import PageHeader from "../../components/PageHeader";
 
-export default function AcademicsPage() {
-  const programs = [
-    {
-      title: "Primary School",
-      classes: "Classes Nursery - U.K.G",
-      icon: "📚",
-      description:
-        "Building strong foundations in literacy, numeracy, creativity, values, and lifelong learning.",
-    },
-    {
-      title: "Middle School",
-      classes: "Classes I - V",
-      icon: "🎓",
-      description:
-        "Encouraging critical thinking, exploration, collaboration, and academic growth.",
-    },
-    {
-      title: "Secondary School",
-      classes: "Classes VI - VIII",
-      icon: "🏆",
-      description:
-        "Preparing students for board examinations, higher education, and future careers.",
-    },
-  ];
+const divisions = [
+  {
+    stage: "Foundational & Pre-Primary",
+    grades: "Pre-Nursery, Nursery, L.K.G & U.K.G",
+    desc: "A warm, structured environment where early learners cultivate curiosity, social confidence, and foundational motor and linguistic skills through activity-centred learning.",
+    curriculum: [
+      "Early Phonics, Vocabulary & Rhyme Recitation",
+      "Foundational Numeracy & Spatial Patterning",
+      "Sensory Exploration, Art, Music & Free Play",
+      "Social Etiquette, Sharing & Basic Self-Care",
+    ],
+  },
+  {
+    stage: "Primary School",
+    grades: "Classes I through V",
+    desc: "Building solid competence in reading, computational logic, scientific observation, and bilingual communication, laying an unshakeable base for advanced scholarship.",
+    curriculum: [
+      "Linguistic Fluency: English, Bengali and Hindi",
+      "Conceptual Mathematics & Arithmetic Logic",
+      "Environmental Studies (EVS) & Basic Sciences",
+      "Computer Literacy & Hands-On Digital Exposure",
+      "General Knowledge, Value Education & Creative Writing",
+    ],
+  },
+  {
+    stage: "Middle & Secondary School",
+    grades: "Classes VI through VIII",
+    desc: "Rigorous disciplinary inquiry, laboratory experimentation, abstract reasoning, and structured examination preparation to equip students for higher board studies.",
+    curriculum: [
+      "Integrated Sciences: Physics, Chemistry & Biology",
+      "Advanced Mathematics, Algebra & Geometry",
+      "Social Sciences: History, Civics & Geography",
+      "Computer Science & Practical Laboratory Sessions",
+      "Debate, Essay Writing & Advanced Language Studies",
+    ],
+  },
+];
 
+const facilities = [
+  {
+    title: "Science & Practical Labs",
+    desc: "Equipped for hands-on experimentation in physics, chemistry, and biology, fostering empirical scientific thinking.",
+  },
+  {
+    title: "Computer Laboratory",
+    desc: "Dedicated computing systems introducing learners to software tools, typing, digital literacy, and logic.",
+  },
+  {
+    title: "School Library",
+    desc: "A curated collection of English, Bengali, and Hindi literature, reference texts, and periodicals encouraging daily reading habits.",
+  },
+  {
+    title: "Continuous Evaluation",
+    desc: "Regular unit evaluations, oral assessments, and project portfolios designed to identify and support each student’s unique pace.",
+  },
+];
+
+export default function AcademicsPage() {
   return (
     <>
       <PageHeader
-        title="Academics"
-        description="Empowering Students Through Knowledge, Innovation, and Excellence"
+        title="Curriculum & Academic Life"
+        description="A structured, intellectually rigorous continuum from foundational discovery through secondary school."
+        category="Academic Prospectus"
       />
 
-      <main className="max-w-7xl mx-auto px-6 py-20">
+      <main className="max-w-7xl mx-auto px-6 py-24 space-y-24">
+        {/* Editorial Introduction */}
+        <section className="grid lg:grid-cols-12 gap-16 items-center">
+          <div className="lg:col-span-7">
+            <div className="inline-flex items-center gap-2 mb-4">
+              <span className="w-6 h-px bg-[#8C6D23]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+                Pedagogical Philosophy
+              </span>
+            </div>
 
-        {/* Introduction */}
-        <section className="mb-20">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#164624] leading-tight mb-6">
+              Cultivating Independent Thinkers and Confident Scholars.
+            </h2>
 
-  <div className="bg-gradient-to-r from-[#800020] to-[#5c0017] text-white rounded-3xl p-12 md:p-16 shadow-xl">
+            <div className="space-y-4 text-sm sm:text-base text-[#2D342E] leading-relaxed font-light">
+              <p>
+                At Sunshine Model School, the academic program is engineered to move beyond mechanical memorization. We believe that true learning occurs when a child understands the foundational principles behind concepts, learns to formulate independent questions, and develops the linguistic confidence to articulate ideas with clarity.
+              </p>
+              <p>
+                Our teachers act as mentors, offering individual attention in small cohorts and maintaining high academic standards while ensuring every student receives the remedial encouragement needed to master complex subjects.
+              </p>
+            </div>
+          </div>
 
-    <div className="text-center max-w-4xl mx-auto">
+          <div className="lg:col-span-5">
+            <div className="border border-[#E5DFD5] p-3 bg-[#FAF8F5] shadow-sm">
+              <div className="relative aspect-[4/3] w-full overflow-hidden">
+                <Image
+                  src="/images/campus2.png"
+                  alt="Students engaged in classroom learning at Sunshine Model School"
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="pt-3 text-center">
+                <p className="font-serif italic text-xs text-[#5E6660]">
+                  Classroom learning and student collaboration at Sunshine Model School.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
 
-      <div className="inline-block bg-yellow-400 text-black px-4 py-2 rounded-full font-bold mb-6">
-        🎓 Excellence in Learning
-      </div>
+        {/* Academic Divisions Section */}
+        <section id="programs">
+          <div className="max-w-3xl mb-12">
+            <div className="inline-flex items-center gap-2 mb-3">
+              <span className="w-6 h-px bg-[#8C6D23]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+                Divisions of Study
+              </span>
+            </div>
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624]">
+              The Three Academic Divisions
+            </h2>
+          </div>
 
-      <h2 className="text-5xl md:text-6xl font-bold mb-8">
-        Academic Excellence
-      </h2>
-
-      <p className="text-xl text-white/90 leading-9">
-        At Sunshine Model School, we provide a balanced and
-        comprehensive curriculum that fosters academic excellence,
-        creativity, leadership, and lifelong learning. Our teaching
-        approach encourages students to think critically, solve
-        problems, and develop the skills required for future success.
-      </p>
-
-    </div>
-
-    <div className="grid md:grid-cols-3 gap-6 mt-12">
-
-      <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center">
-        <div className="text-4xl mb-3">📚</div>
-        <h3 className="font-semibold text-xl">
-          Strong Curriculum
-        </h3>
-      </div>
-
-      <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center">
-        <div className="text-4xl mb-3">💡</div>
-        <h3 className="font-semibold text-xl">
-          Critical Thinking
-        </h3>
-      </div>
-
-      <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center">
-        <div className="text-4xl mb-3">🚀</div>
-        <h3 className="font-semibold text-xl">
-          Future Ready
-        </h3>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-        {/* Academic Programs */}
-        <section className="mb-20">
-
-          <h2 className="text-4xl font-bold text-center mb-12">
-            Academic Programs
-          </h2>
-
-          <div className="grid md:grid-cols-3 gap-8">
-
-            {programs.map((program) => (
+          <div className="space-y-8">
+            {divisions.map((div, i) => (
               <div
-                key={program.title}
-                className="bg-white rounded-3xl shadow-sm border p-8 hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+                key={div.stage}
+                className="bg-white border border-[#E5DFD5] p-8 lg:p-10 hover:border-[#164624]/40 transition-colors"
               >
+                <div className="grid lg:grid-cols-12 gap-8 items-start">
+                  <div className="lg:col-span-5">
+                    <span className="font-serif text-xs font-bold text-[#8C6D23] uppercase tracking-widest block mb-1">
+                      Division {String(i + 1).padStart(2, "0")}
+                    </span>
+                    <h3 className="font-serif text-2xl font-bold text-[#164624] mb-1">
+                      {div.stage}
+                    </h3>
+                    <p className="text-xs uppercase tracking-wider text-[#8C6D23] font-medium mb-4">
+                      {div.grades}
+                    </p>
+                    <p className="text-xs sm:text-sm text-[#5E6660] leading-relaxed">
+                      {div.desc}
+                    </p>
+                  </div>
 
-                <div className="text-5xl mb-4">
-                  {program.icon}
+                  <div className="lg:col-span-7 bg-[#FAF8F5] border border-[#E5DFD5] p-6">
+                    <h4 className="font-serif text-sm font-bold text-[#164624] mb-3 uppercase tracking-wider">
+                      Key Curricular Focus Areas
+                    </h4>
+                    <ul className="space-y-2 text-xs text-[#2D342E]">
+                      {div.curriculum.map((item, idx) => (
+                        <li key={idx} className="flex items-start gap-2.5">
+                          <span className="text-[#8C6D23] font-bold">•</span>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
-
-                <h3 className="text-2xl font-bold text-[#800020] mb-2">
-                  {program.title}
-                </h3>
-
-                <p className="font-medium text-gray-500 mb-4">
-                  {program.classes}
-                </p>
-
-                <p className="text-gray-700">
-                  {program.description}
-                </p>
-
               </div>
             ))}
-
           </div>
-
         </section>
 
-        {/* Teaching Methodology */}
-        <section className="mb-20">
-
-          <div className="bg-[#800020] text-white rounded-3xl p-12">
-
-            <h2 className="text-4xl font-bold text-center mb-10">
-              Our Teaching Methodology
-            </h2>
-
-            <div className="grid md:grid-cols-3 gap-8">
-
-              <div className="bg-white/10 rounded-2xl p-6">
-                <div className="text-4xl mb-4">💡</div>
-
-                <h3 className="text-2xl font-semibold mb-3">
-                  Interactive Learning
-                </h3>
-
-                <p>
-                  Engaging lessons that encourage participation,
-                  collaboration, and curiosity.
-                </p>
-              </div>
-
-              <div className="bg-white/10 rounded-2xl p-6">
-                <div className="text-4xl mb-4">🔬</div>
-
-                <h3 className="text-2xl font-semibold mb-3">
-                  Practical Education
-                </h3>
-
-                <p>
-                  Hands-on experiences through laboratories,
-                  projects, and activities.
-                </p>
-              </div>
-
-              <div className="bg-white/10 rounded-2xl p-6">
-                <div className="text-4xl mb-4">🌟</div>
-
-                <h3 className="text-2xl font-semibold mb-3">
-                  Holistic Development
-                </h3>
-
-                <p>
-                  Equal emphasis on academics, values,
-                  leadership, sports, and creativity.
-                </p>
-              </div>
-
+        {/* Academic Resources & Infrastructure */}
+        <section className="bg-[#FAF8F5] border border-[#E5DFD5] p-10 lg:p-14">
+          <div className="max-w-3xl mb-10">
+            <div className="inline-flex items-center gap-2 mb-3">
+              <span className="w-6 h-px bg-[#8C6D23]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+                Academic Resources
+              </span>
             </div>
-
-          </div>
-
-        </section>
-
-        {/* Student Development */}
-        <section>
-
-          <div className="bg-gray-50 rounded-3xl p-12">
-
-            <h2 className="text-4xl font-bold text-center mb-10 text-[#800020]">
-              Student Development
+            <h2 className="font-serif text-3xl font-bold text-[#164624]">
+              Facilities Supporting Scholarship
             </h2>
-
-            <div className="grid md:grid-cols-4 gap-6">
-
-              <div className="bg-white rounded-2xl p-6 text-center shadow-sm">
-                <div className="text-4xl mb-3">🎭</div>
-                <h3 className="font-semibold">
-                  Cultural Activities
-                </h3>
-              </div>
-
-              <div className="bg-white rounded-2xl p-6 text-center shadow-sm">
-                <div className="text-4xl mb-3">⚽</div>
-                <h3 className="font-semibold">
-                  Sports & Games
-                </h3>
-              </div>
-
-              <div className="bg-white rounded-2xl p-6 text-center shadow-sm">
-                <div className="text-4xl mb-3">💻</div>
-                <h3 className="font-semibold">
-                  Technology Skills
-                </h3>
-              </div>
-
-              <div className="bg-white rounded-2xl p-6 text-center shadow-sm">
-                <div className="text-4xl mb-3">👥</div>
-                <h3 className="font-semibold">
-                  Leadership Training
-                </h3>
-              </div>
-
-            </div>
-
           </div>
 
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {facilities.map((fac) => (
+              <div
+                key={fac.title}
+                className="bg-white border border-[#E5DFD5] p-6 hover:border-[#164624]/40 transition-colors"
+              >
+                <h3 className="font-serif text-lg font-bold text-[#164624] mb-2">
+                  {fac.title}
+                </h3>
+                <p className="text-xs text-[#5E6660] leading-relaxed">
+                  {fac.desc}
+                </p>
+              </div>
+            ))}
+          </div>
         </section>
 
+        {/* Admissions Link */}
+        <div className="text-center pt-8 border-t border-[#E5DFD5] flex flex-wrap justify-center gap-4">
+          <Link
+            href="/admissions"
+            className="inline-flex items-center justify-center px-8 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#164624] hover:bg-[#0f3319] transition-colors"
+          >
+            Apply for Admission 2026–27
+          </Link>
+          <a
+            href="/Sunshine_Model_School_Admission_Form.pdf"
+            download="Sunshine_Model_School_Admission_Form.pdf"
+            className="inline-flex items-center justify-center px-8 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-[#164624] border border-[#164624] hover:bg-[#164624] hover:text-white transition-colors"
+          >
+            Download Blank Form (PDF)
+          </a>
+        </div>
       </main>
     </>
   );

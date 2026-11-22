@@ -1,142 +1,298 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { schoolInfo } from "../lib/SchoolData";
 
+interface NavItem {
+  href?: string;
+  label: string;
+  children?: { href: string; label: string; desc?: string }[];
+}
+
+const navItems: NavItem[] = [
+  { href: "/", label: "Home" },
+  {
+    label: "About Us",
+    children: [
+      { href: "/about", label: "Our Story & Heritage", desc: "Founding journey, ethos, and milestones" },
+      { href: "/vision", label: "Vision & Philosophy", desc: "Core values, student creed, and principles" },
+      { href: "/faculty", label: "Faculty & Leadership", desc: "School administration and educators" },
+    ],
+  },
+  { href: "/academics", label: "Academics" },
+  { href: "/student-life", label: "Student Life" },
+  { href: "/admissions", label: "Admissions" },
+  { href: "/silver-jubilee", label: "Silver Jubilee" },
+  { href: "/gallery", label: "Campus Gallery" },
+  { href: "/notices", label: "Notices" },
+  { href: "/contact", label: "Contact" },
+];
+
+function DropdownMenu({
+  item,
+  pathname,
+  onClose,
+}: {
+  item: NavItem;
+  pathname: string;
+  onClose?: () => void;
+}) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    function handleClickOutside(e: MouseEvent) {
+      if (ref.current && !ref.current.contains(e.target as Node)) {
+        setOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
+  const isChildActive = item.children?.some((c) => pathname === c.href);
+
+  return (
+    <div className="relative" ref={ref}>
+      <button
+        onClick={() => setOpen(!open)}
+        className={`flex items-center gap-1.5 py-2 text-xs uppercase tracking-[0.14em] font-medium transition-colors ${
+          isChildActive
+            ? "text-[#164624] font-semibold border-b-2 border-[#164624]"
+            : "text-[#2D342E] hover:text-[#164624]"
+        }`}
+        aria-expanded={open}
+      >
+        <span>{item.label}</span>
+        <svg
+          className={`w-3 h-3 text-[#8C6D23] transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          strokeWidth={2}
+        >
+          <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+      </button>
+
+      {open && (
+        <div className="absolute top-full left-0 mt-2 w-64 bg-[#FAF8F5] border border-[#E5DFD5] shadow-lg py-2 z-50 animate-fadeIn">
+          {item.children?.map((child) => (
+            <Link
+              key={child.href}
+              href={child.href}
+              onClick={() => { setOpen(false); onClose?.(); }}
+              className={`block px-5 py-3 transition-colors ${
+                pathname === child.href
+                  ? "bg-[#EFECE4] text-[#164624]"
+                  : "hover:bg-white text-[#2D342E] hover:text-[#164624]"
+              }`}
+            >
+              <div className="text-sm font-serif font-medium">{child.label}</div>
+              {child.desc && (
+                <div className="text-xs text-[#5E6660] mt-0.5 font-sans leading-snug">{child.desc}</div>
+              )}
+            </Link>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function Navbar() {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
-
-  const links = [
-    { href: "/", label: "Home" },
-    { href: "/about", label: "About" },
-    { href: "/academics", label: "Academics" },
-    { href: "/admissions", label: "Admissions" },
-    { href: "/gallery", label: "Gallery" },
-    { href: "/contact", label: "Contact" },
-  ];
+  const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
 
   return (
-    <>
-      <nav className="sticky top-0 z-50 bg-white shadow-md border-b border-gray-200">
+    <header className="sticky top-0 z-50 bg-[#FDFCFB]/95 backdrop-blur-md border-b border-[#E5DFD5] shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
+      {/* Top Institutional Masthead Bar */}
+      <div className="hidden lg:block bg-[#164624] text-white/90 text-xs py-1.5 border-b border-[#0f3319]">
+        <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
+          <div className="flex items-center gap-6 tracking-wider">
+            <span className="font-serif italic text-[#D4B763]">Estd. 2000</span>
+            <span className="text-white/40">•</span>
+            <span className="uppercase text-[11px] tracking-[0.18em]">25 Years of Educational Service (2000–2026)</span>
+            <span className="text-white/40">•</span>
+            <span className="text-white/80">Hatipotha Bazaar, Alipurduar, West Bengal</span>
+          </div>
+          <div className="flex items-center gap-5 text-[11px] tracking-wider uppercase">
+            <a href="tel:+919635650048" className="hover:text-[#D4B763] transition-colors">
+              Tel: +91 96356 50048
+            </a>
+            <span className="text-white/40">|</span>
+            <Link href="/notices" className="hover:text-[#D4B763] transition-colors">
+              Notice Board
+            </Link>
+            <span className="text-white/40">|</span>
+            <Link href="/admissions" className="text-[#D4B763] font-semibold hover:underline">
+              Admissions 2026–27 Open
+            </Link>
+          </div>
+        </div>
+      </div>
 
-        <div className="max-w-7xl mx-auto px-6">
-
-          <div className="flex items-center justify-between h-24">
-
-            {/* Logo Section */}
-
-            <Link
-              href="/"
-              className="flex items-center gap-4 flex-shrink-0"
-            >
-
+      {/* Main Navigation Bar */}
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="flex items-center justify-between h-20">
+          {/* School Emblem & Name */}
+          <Link href="/" className="flex items-center gap-3.5 group flex-shrink-0">
+            <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#B8973D]/60 p-0.5 bg-white shadow-sm flex-shrink-0">
               <Image
                 src="/logo.png"
-                alt="Sunshine Model School"
-                width={52}
-                height={52}
+                alt="Sunshine Model School Emblem"
+                width={48}
+                height={48}
                 priority
-                className="rounded-full object-contain"
+                className="w-full h-full object-contain"
               />
-
-              <div>
-
-                <h1 className="text-2xl font-bold text-[#800020] leading-tight">
-                  {schoolInfo.name}
-                </h1>
-
-                <div className="flex items-center gap-2 mt-1">
-
-                  <p className="text-sm text-gray-500">
-                    {schoolInfo.motto}
-                  </p>
-
-                  <span className="bg-yellow-400 text-black text-[11px] px-2 py-1 rounded-full font-bold">
-                    🏆 25 Years
-                  </span>
-
-                </div>
-
-              </div>
-
-            </Link>
-                        {/* Desktop Navigation */}
-            <div className="hidden lg:flex items-center gap-8">
-
-              {links.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className={`font-medium transition-colors duration-300 ${
-                    pathname === link.href
-                      ? "text-[#800020] border-b-2 border-[#800020] pb-1"
-                      : "text-gray-700 hover:text-[#800020]"
-                  }`}
-                >
-                  {link.label}
-                </Link>
-              ))}
-
-              <Link
-                href="/admissions"
-                className="bg-[#800020] hover:bg-[#650019] text-white px-6 py-3 rounded-xl font-semibold transition duration-300 shadow-md"
-              >
-                Admissions Open
-              </Link>
-
             </div>
+            <div>
+              <div className="font-serif text-lg md:text-xl font-bold tracking-tight text-[#164624] group-hover:text-[#0f3319] transition-colors">
+                SUNSHINE MODEL SCHOOL
+              </div>
+              <div className="flex items-center gap-2 text-[11px] text-[#5E6660]">
+                <span className="italic font-serif">Learning for Enlightenment</span>
+                <span className="text-[#B8973D]">•</span>
+                <span className="uppercase tracking-[0.16em] text-[10px] font-semibold text-[#8C6D23]">
+                  Silver Jubilee
+                </span>
+              </div>
+            </div>
+          </Link>
 
-            {/* Mobile Menu Button */}
-
-            <button
-              className="lg:hidden text-3xl text-[#800020]"
-              onClick={() => setIsOpen(!isOpen)}
-              aria-label="Toggle Menu"
-            >
-              {isOpen ? "✕" : "☰"}
-            </button>
-
-          </div>
-                  {/* Mobile Menu */}
-        {isOpen && (
-          <div className="lg:hidden bg-white border-t border-gray-200 shadow-lg">
-
-            <div className="flex flex-col py-6 px-6 gap-5">
-
-              {links.map((link) => (
+          {/* Desktop Navigation Links */}
+          <nav className="hidden xl:flex items-center gap-6" aria-label="Main Navigation">
+            {navItems.map((item) =>
+              item.children ? (
+                <DropdownMenu key={item.label} item={item} pathname={pathname} />
+              ) : (
                 <Link
-                  key={link.href}
-                  href={link.href}
-                  onClick={() => setIsOpen(false)}
-                  className={`text-lg transition-colors duration-300 ${
-                    pathname === link.href
-                      ? "text-[#800020] font-semibold"
-                      : "text-gray-700 hover:text-[#800020]"
+                  key={item.href}
+                  href={item.href!}
+                  className={`py-2 text-xs uppercase tracking-[0.14em] font-medium transition-colors ${
+                    pathname === item.href
+                      ? "text-[#164624] font-semibold border-b-2 border-[#164624]"
+                      : "text-[#2D342E] hover:text-[#164624]"
                   }`}
                 >
-                  {link.label}
+                  {item.label}
                 </Link>
-              ))}
+              )
+            )}
 
+            <Link
+              href="/admissions"
+              className="ml-2 inline-flex items-center justify-center px-4 py-2 text-xs uppercase tracking-[0.14em] font-semibold text-white bg-[#164624] hover:bg-[#0f3319] border border-[#164624] transition-all duration-200 shadow-sm"
+            >
+              Apply Online
+            </Link>
+          </nav>
+
+          {/* Mobile Menu Button */}
+          <button
+            className="xl:hidden p-2 text-[#164624] hover:text-[#0f3319] focus:outline-none"
+            onClick={() => setIsOpen(!isOpen)}
+            aria-label="Toggle Navigation Menu"
+          >
+            {isOpen ? (
+              <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            ) : (
+              <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            )}
+          </button>
+        </div>
+      </div>
+
+      {/* Mobile Drawer */}
+      {isOpen && (
+        <div className="xl:hidden bg-[#FAF8F5] border-t border-[#E5DFD5] shadow-xl max-h-[85vh] overflow-y-auto">
+          <div className="py-4 px-6 space-y-1">
+            {navItems.map((item) =>
+              item.children ? (
+                <div key={item.label} className="border-b border-[#E5DFD5]/60 py-2">
+                  <button
+                    onClick={() =>
+                      setMobileExpanded(
+                        mobileExpanded === item.label ? null : item.label
+                      )
+                    }
+                    className="w-full flex justify-between items-center py-2 text-sm uppercase tracking-[0.12em] font-serif font-bold text-[#164624]"
+                  >
+                    <span>{item.label}</span>
+                    <svg
+                      className={`w-4 h-4 text-[#8C6D23] transition-transform ${mobileExpanded === item.label ? "rotate-180" : ""}`}
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth={2}
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+                    </svg>
+                  </button>
+                  {mobileExpanded === item.label && (
+                    <div className="pl-4 space-y-2 py-2 bg-white/60 border-l-2 border-[#164624]">
+                      {item.children.map((child) => (
+                        <Link
+                          key={child.href}
+                          href={child.href}
+                          onClick={() => setIsOpen(false)}
+                          className={`block py-1.5 text-sm ${
+                            pathname === child.href
+                              ? "text-[#164624] font-semibold"
+                              : "text-[#5E6660] hover:text-[#164624]"
+                          }`}
+                        >
+                          <div className="font-serif">{child.label}</div>
+                          {child.desc && <div className="text-xs text-[#5E6660]/80">{child.desc}</div>}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              ) : (
+                <Link
+                  key={item.href}
+                  href={item.href!}
+                  onClick={() => setIsOpen(false)}
+                  className={`block py-3 text-xs uppercase tracking-[0.14em] font-medium border-b border-[#E5DFD5]/60 ${
+                    pathname === item.href
+                      ? "text-[#164624] font-bold"
+                      : "text-[#2D342E] hover:text-[#164624]"
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              )
+            )}
+
+            <div className="pt-4 pb-2 space-y-3">
               <Link
                 href="/admissions"
                 onClick={() => setIsOpen(false)}
-                className="bg-[#800020] hover:bg-[#650019] text-white py-3 rounded-xl text-center font-semibold transition duration-300"
+                className="block text-center py-3 text-xs uppercase tracking-[0.14em] font-semibold text-white bg-[#164624] hover:bg-[#0f3319]"
               >
-                Admissions Open
+                Apply Online 2026–27
               </Link>
-
+              <a
+                href="/Sunshine_Model_School_Admission_Form.pdf"
+                download="Sunshine_Model_School_Admission_Form.pdf"
+                className="block text-center py-3 text-xs uppercase tracking-[0.14em] font-semibold text-[#164624] border border-[#164624] bg-white"
+              >
+                Download Blank Form (PDF)
+              </a>
             </div>
-
           </div>
-        )}
-              </div>
-
-    </nav>
-    </>
+        </div>
+      )}
+    </header>
   );
 }

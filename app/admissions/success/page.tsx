@@ -20,7 +20,7 @@ useEffect(() => {
           ✅
         </div>
 
-        <h1 className="text-4xl font-bold text-[#800020] mt-6">
+        <h1 className="text-4xl font-bold text-[#1a5c2a] mt-6">
           Admission Submitted Successfully
         </h1>
 
@@ -37,7 +37,7 @@ useEffect(() => {
             Application ID
           </p>
 
-          <h2 className="text-5xl font-bold text-[#800020] mt-2">
+          <h2 className="text-5xl font-bold text-[#1a5c2a] mt-2">
             #{id}
           </h2>
         </div>
@@ -53,7 +53,7 @@ useEffect(() => {
           <Link
             href={`/student-pdf/${id}`}
             target="_blank"
-            className="w-full bg-[#800020] text-white py-4 rounded-xl font-semibold hover:bg-[#650019] transition"
+            className="w-full bg-[#1a5c2a] text-white py-4 rounded-xl font-semibold hover:bg-[#0f3a19] transition"
           >
             📄 Download Admission Form (PDF)
           </Link>
@@ -61,7 +61,7 @@ useEffect(() => {
           <button
             type="button"
             onClick={() => window.open(`/student-pdf/${id}`, "_blank")}
-            className="w-full border border-[#800020] text-[#800020] py-4 rounded-xl font-semibold hover:bg-[#800020] hover:text-white transition"
+            className="w-full border border-[#1a5c2a] text-[#1a5c2a] py-4 rounded-xl font-semibold hover:bg-[#1a5c2a] hover:text-white transition"
           >
             🖨 Print Application
           </button>

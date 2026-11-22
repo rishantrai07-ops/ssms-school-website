@@ -2,85 +2,65 @@ export default function AdmissionProcess() {
   const steps = [
     {
       number: "01",
-      title: "Fill Online Form",
-      icon: "📝",
+      title: "Complete Application",
       description:
-        "Complete the online admission form with the student's and parent's details.",
+        "Submit the application online via the form below, or download and complete the official printable PDF form.",
     },
     {
       number: "02",
-      title: "Download Form",
-      icon: "📄",
+      title: "Document Collation",
       description:
-        "Download the completed admission form in PDF format.",
+        "Attach clear photocopies of the birth certificate, Aadhar card, previous report card, and 4 passport-size photographs.",
     },
     {
       number: "03",
-      title: "Paste Photo",
-      icon: "📷",
+      title: "Campus Office Submission",
       description:
-        "Paste a recent passport-size photograph and sign the application.",
+        "Submit the printed and signed application dossier at the school office in Hatipotha Bazaar for administrative verification.",
     },
     {
       number: "04",
-      title: "Submit to School",
-      icon: "🏫",
+      title: "Enrolment & Induction",
       description:
-        "Submit the printed admission form along with the required documents at the school office.",
+        "Upon verification, complete enrolment formalities and receive the academic calendar, booklist, and uniform guidelines.",
     },
   ];
 
   return (
     <section className="mb-20">
-
-      <div className="text-center mb-14">
-
-        <span className="uppercase tracking-[0.3em] text-[#800020] text-sm font-semibold">
-          Admission Process
-        </span>
-
-        <h2 className="text-5xl font-bold mt-3 text-[#800020]">
-          Four Simple Steps
+      <div className="max-w-2xl mb-12">
+        <div className="inline-flex items-center gap-2 mb-3">
+          <span className="w-6 h-px bg-[#8C6D23]" />
+          <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+            Enrolment Roadmap
+          </span>
+        </div>
+        <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624]">
+          Four-Step Admission Process
         </h2>
-
-        <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
-          Complete the admission process easily by following these four simple
-          steps.
+        <p className="text-xs sm:text-sm text-[#5E6660] mt-2">
+          A transparent, straightforward admission journey designed for prospective families.
         </p>
-
       </div>
 
-      <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-8">
-
+      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {steps.map((step) => (
-
           <div
             key={step.number}
-            className="relative bg-white rounded-3xl shadow-lg border p-8 hover:-translate-y-2 hover:shadow-xl transition-all duration-300"
+            className="bg-white border border-[#E5DFD5] p-6 relative hover:border-[#164624]/40 transition-colors"
           >
-
-            <div className="absolute top-6 right-6 text-5xl font-black text-[#800020]/10">
+            <span className="font-serif text-3xl font-bold text-[#B8973D] block mb-3">
               {step.number}
-            </div>
-
-            <div className="text-5xl mb-6">
-              {step.icon}
-            </div>
-
-            <h3 className="text-2xl font-bold text-[#800020] mb-4">
+            </span>
+            <h3 className="font-serif text-lg font-bold text-[#164624] mb-2">
               {step.title}
             </h3>
-
-            <p className="text-gray-600 leading-7">
+            <p className="text-xs text-[#5E6660] leading-relaxed">
               {step.description}
             </p>
-
           </div>
-
         ))}
-
       </div>
-
     </section>
   );
 }

@@ -63,13 +63,13 @@ export default function AdmissionPDF() {
 
         {/* Header */}
 
-        <div className="border-b-4 border-[#800020] pb-8 mb-8">
+        <div className="border-b-4 border-[#1a5c2a] pb-8 mb-8">
 
           <div className="flex justify-between items-start">
 
             <div>
 
-              <h1 className="text-4xl font-bold text-[#800020]">
+              <h1 className="text-4xl font-bold text-[#1a5c2a]">
                 SUNSHINE MODEL SCHOOL
               </h1>
 
@@ -93,7 +93,7 @@ export default function AdmissionPDF() {
 
           <div className="text-center mt-8">
 
-            <h2 className="text-3xl font-bold text-[#800020]">
+            <h2 className="text-3xl font-bold text-[#1a5c2a]">
               ADMISSION APPLICATION FORM
             </h2>
 
@@ -109,7 +109,7 @@ export default function AdmissionPDF() {
 
         <div className="mb-10">
 
-          <h3 className="text-2xl font-bold text-[#800020] border-b pb-2 mb-6">
+          <h3 className="text-2xl font-bold text-[#1a5c2a] border-b pb-2 mb-6">
             Student Information
           </h3>
 
@@ -180,7 +180,7 @@ export default function AdmissionPDF() {
 
         <div className="mb-10">
 
-          <h3 className="text-2xl font-bold text-[#800020] border-b pb-2 mb-6">
+          <h3 className="text-2xl font-bold text-[#1a5c2a] border-b pb-2 mb-6">
             Parent / Guardian Information
           </h3>
 
@@ -190,7 +190,7 @@ export default function AdmissionPDF() {
 
             <div>
 
-              <h4 className="text-xl font-semibold text-[#800020] mb-4">
+              <h4 className="text-xl font-semibold text-[#1a5c2a] mb-4">
                 Father's Details
               </h4>
 
@@ -224,7 +224,7 @@ export default function AdmissionPDF() {
 
             <div>
 
-              <h4 className="text-xl font-semibold text-[#800020] mb-4">
+              <h4 className="text-xl font-semibold text-[#1a5c2a] mb-4">
                 Mother's Details
               </h4>
 
@@ -263,7 +263,7 @@ export default function AdmissionPDF() {
 
         <div className="mb-10">
 
-          <h3 className="text-2xl font-bold text-[#800020] border-b pb-2 mb-6">
+          <h3 className="text-2xl font-bold text-[#1a5c2a] border-b pb-2 mb-6">
             Application Details
           </h3>
 
@@ -315,7 +315,7 @@ export default function AdmissionPDF() {
 
         <div className="border rounded-lg p-6 mb-10">
 
-          <h3 className="text-xl font-bold text-[#800020] mb-4">
+          <h3 className="text-xl font-bold text-[#1a5c2a] mb-4">
             Declaration
           </h3>
 

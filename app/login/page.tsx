@@ -37,7 +37,7 @@ export default function LoginPage() {
   }
 
   return (
-    <main className="relative min-h-screen overflow-hidden bg-gradient-to-br from-[#4a0012] via-[#800020] to-[#280009]">
+    <main className="relative min-h-screen overflow-hidden bg-gradient-to-br from-[#0a2f14] via-[#1a5c2a] to-[#071a0a]">
 
       {/* Decorative Background */}
 
@@ -53,7 +53,7 @@ export default function LoginPage() {
 
             {/* School Information */}
 
-            <section className="hidden lg:flex min-h-[650px] flex-col justify-between bg-[#800020] p-12 text-white">
+            <section className="hidden lg:flex min-h-[650px] flex-col justify-between bg-[#1a5c2a] p-12 text-white">
 
               <div>
 
@@ -140,13 +140,13 @@ export default function LoginPage() {
 
                   </div>
 
-                  <h2 className="mt-4 text-xl font-bold text-[#800020]">
+                  <h2 className="mt-4 text-xl font-bold text-[#1a5c2a]">
                     Sunshine Model School
                   </h2>
 
                 </div>
 
-                <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[#800020]">
+                <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[#1a5c2a]">
                   Welcome Back
                 </p>
 
@@ -195,7 +195,7 @@ export default function LoginPage() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       autoComplete="email"
-                      className="w-full rounded-xl border border-gray-300 px-4 py-4 outline-none transition focus:border-[#800020] focus:ring-4 focus:ring-[#800020]/10"
+                      className="w-full rounded-xl border border-gray-300 px-4 py-4 outline-none transition focus:border-[#1a5c2a] focus:ring-4 focus:ring-[#1a5c2a]/10"
                       required
                     />
 
@@ -221,14 +221,14 @@ export default function LoginPage() {
                         value={password}
                         onChange={(e) => setPassword(e.target.value)}
                         autoComplete="current-password"
-                        className="w-full rounded-xl border border-gray-300 px-4 py-4 pr-20 outline-none transition focus:border-[#800020] focus:ring-4 focus:ring-[#800020]/10"
+                        className="w-full rounded-xl border border-gray-300 px-4 py-4 pr-20 outline-none transition focus:border-[#1a5c2a] focus:ring-4 focus:ring-[#1a5c2a]/10"
                         required
                       />
 
                       <button
                         type="button"
                         onClick={() => setShowPassword(!showPassword)}
-                        className="absolute right-4 top-1/2 -translate-y-1/2 text-sm font-semibold text-[#800020] hover:text-[#5c0017]"
+                        className="absolute right-4 top-1/2 -translate-y-1/2 text-sm font-semibold text-[#1a5c2a] hover:text-[#0f3a19]"
                       >
                         {showPassword ? "Hide" : "Show"}
                       </button>
@@ -242,7 +242,7 @@ export default function LoginPage() {
                   <button
                     type="submit"
                     disabled={loading}
-                    className="flex w-full items-center justify-center gap-3 rounded-xl bg-[#800020] py-4 font-semibold text-white transition hover:bg-[#650019] disabled:cursor-not-allowed disabled:opacity-60"
+                    className="flex w-full items-center justify-center gap-3 rounded-xl bg-[#1a5c2a] py-4 font-semibold text-white transition hover:bg-[#0f3a19] disabled:cursor-not-allowed disabled:opacity-60"
                   >
 
                     {loading && (
@@ -261,7 +261,7 @@ export default function LoginPage() {
 
                   <Link
                     href="/"
-                    className="font-semibold text-[#800020] hover:underline"
+                    className="font-semibold text-[#1a5c2a] hover:underline"
                   >
                     ← Return to School Website
                   </Link>

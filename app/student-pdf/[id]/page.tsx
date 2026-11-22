@@ -61,7 +61,7 @@ export default function StudentPDFPage() {
 
         <div className="bg-white rounded-3xl shadow-xl p-10 text-center">
 
-          <h1 className="text-4xl font-bold text-[#800020]">
+          <h1 className="text-4xl font-bold text-[#1a5c2a]">
             Admission Application
           </h1>
 
@@ -73,7 +73,7 @@ export default function StudentPDFPage() {
 
             <button
               onClick={handlePrint}
-              className="bg-[#800020] text-white px-8 py-4 rounded-xl hover:bg-[#650019]"
+              className="bg-[#1a5c2a] text-white px-8 py-4 rounded-xl hover:bg-[#0f3a19]"
             >
               📄 Download / Print PDF
             </button>

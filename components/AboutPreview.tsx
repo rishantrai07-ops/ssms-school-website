@@ -41,11 +41,11 @@ export default function AboutPreview() {
           {/* LEFT SIDE */}
           <div className="lg:col-span-2 bg-white rounded-3xl border shadow-sm p-10">
 
-            <p className="uppercase tracking-[0.3em] text-[#800020] text-sm font-semibold mb-3">
+            <p className="uppercase tracking-[0.3em] text-[#1a5c2a] text-sm font-semibold mb-3">
               About Sunshine Model School
             </p>
 
-            <h2 className="text-4xl md:text-5xl font-bold text-[#800020] mb-6">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#1a5c2a] mb-6">
               Inspiring Young Minds Since 2000
             </h2>
 
@@ -65,7 +65,7 @@ export default function AboutPreview() {
                   📚
                 </div>
 
-                <h3 className="text-xl font-bold text-[#800020] mb-3">
+                <h3 className="text-xl font-bold text-[#1a5c2a] mb-3">
                   Academic Excellence
                 </h3>
 
@@ -84,7 +84,7 @@ export default function AboutPreview() {
                   🏫
                 </div>
 
-                <h3 className="text-xl font-bold text-[#800020] mb-3">
+                <h3 className="text-xl font-bold text-[#1a5c2a] mb-3">
                   Modern Facilities
                 </h3>
 
@@ -103,7 +103,7 @@ export default function AboutPreview() {
                   🌱
                 </div>
 
-                <h3 className="text-xl font-bold text-[#800020] mb-3">
+                <h3 className="text-xl font-bold text-[#1a5c2a] mb-3">
                   Holistic Development
                 </h3>
 
@@ -120,11 +120,11 @@ export default function AboutPreview() {
           </div>
 
           {/* RIGHT SIDE - LIVE NOTICES */}
-          <div className="bg-[#800020] rounded-3xl p-8 text-white shadow-xl">
+          <div className="bg-[#1a5c2a] rounded-3xl p-8 text-white shadow-xl">
 
             <div className="flex items-center gap-3 mb-8">
 
-              <div className="bg-white text-[#800020] w-12 h-12 rounded-full flex items-center justify-center text-2xl">
+              <div className="bg-white text-[#1a5c2a] w-12 h-12 rounded-full flex items-center justify-center text-2xl">
                 📢
               </div>
 

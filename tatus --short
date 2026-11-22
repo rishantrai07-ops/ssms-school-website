@@ -1,0 +1,80 @@
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'AGENTS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'CLAUDE.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/about/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/academics/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/admin/admissions/[id]/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/admin/admissions/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/admin/gallery/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/admin/layout.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/admin/messages/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/admin/notices/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/admin/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/admission-pdf/[id]/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/admissions/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/admissions/success/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/api/chat/route.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/contact/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/faculty/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/faq/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/gallery/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/globals.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/layout.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/login/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/not-found.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/ssms-portal/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/student-pdf/[id]/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/vision/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/AboutPreview.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/AdmissionForm.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/AdmissionPDF.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/AdmissionProcess.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/AdmissionsCTA.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/ApplicationPreview.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/Facilities.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/FacultyCard.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/Footer.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/Hero.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/HeroSlider.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/LatestNotices.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/LogoutButton.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/Navbar.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/NoticeCard.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/PageHeader.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/PrincipalMessage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/QuickStats.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/SchoolChatbot.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/StudentAdmissionPDF.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/WhyChooseUs.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/stats.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'eslint.config.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/SchoolData.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/supabase.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'next.config.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'postcss.config.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+ app/about/page.tsx                 | 261 [32m+++++++++[m[31m----------[m
+ app/academics/page.tsx             | 391 [32m++++++++++++++[m[31m--------------[m
+ app/admin/admissions/[id]/page.tsx |  20 [32m+[m[31m-[m
+ app/admin/admissions/page.tsx      | 251 [32m++++++++++[m[31m--------[m
+ app/admin/gallery/page.tsx         |   2 [32m+[m[31m-[m
+ app/admin/layout.tsx               |  46 [32m+[m[31m---[m
+ app/admin/messages/page.tsx        | 287 [32m+++++++++++++++++[m[31m---[m
+ app/admin/notices/page.tsx         |  16 [32m+[m[31m-[m
+ app/admin/page.tsx                 |  30 [32m+[m[31m--[m
+ app/admission-pdf/[id]/page.tsx    |  18 [32m+[m[31m-[m
+ app/admissions/page.tsx            | 220 [32m+++++++[m[31m---------[m
+ app/admissions/success/page.tsx    |   8 [32m+[m[31m-[m
+ app/api/chat/route.ts              | 177 [32m++++++++++[m[31m---[m
+ app/contact/page.tsx               | 518 [32m+++++++++++++++++++++++[m[31m--------------[m
+ app/faculty/page.tsx               | 213 [32m++++++++[m[31m-------[m
+ app/faq/page.tsx                   |  16 [32m+[m[31m-[m
+ app/gallery/page.tsx               |   6 [32m+[m[31m-[m
+ app/globals.css                    | 199 [32m++++++++++++[m[31m--[m
+ app/login/page.tsx                 |  18 [32m+[m[31m-[m
+ app/not-found.tsx                  |   4 [32m+[m[31m-[m
+ app/page.tsx                 

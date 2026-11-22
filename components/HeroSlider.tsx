@@ -9,11 +9,11 @@ import "swiper/css/effect-fade";
 import "swiper/css/pagination";
 
 const images = [
-  "/images/campus1.png",
-  "/images/campus2.png",
-  "/images/campus3.png",
-  "/images/campus4.png",
-  "/images/campus5.png",
+  { src: "/images/campus1.png", alt: "Sunshine Model School Campus and Grounds" },
+  { src: "/images/campus2.png", alt: "Classroom Learning and Student Academics" },
+  { src: "/images/campus3.png", alt: "Student Activities and Campus Courtyard" },
+  { src: "/images/campus4.png", alt: "School Environment and Sports Grounds" },
+  { src: "/images/campus5.png", alt: "Academic Assembly and School Gatherings" },
 ];
 
 export default function HeroSlider() {
@@ -22,31 +22,30 @@ export default function HeroSlider() {
       modules={[EffectFade, Autoplay, Pagination]}
       effect="fade"
       loop
-      speed={1800}
+      speed={2000}
       autoplay={{
-        delay: 5000,
+        delay: 6000,
         disableOnInteraction: false,
       }}
       pagination={{
         clickable: true,
       }}
-      className="absolute inset-0"
+      className="absolute inset-0 w-full h-full"
     >
-      {images.map((image, index) => (
-        <SwiperSlide key={index}>
-          <div className="relative w-full h-screen">
-
+      {images.map((img, index) => (
+        <SwiperSlide key={index} className="relative w-full h-full">
+          <div className="relative w-full h-full">
             <Image
-              src={image}
-              alt={`Campus ${index + 1}`}
+              src={img.src}
+              alt={img.alt}
               fill
               priority={index === 0}
-              className="object-cover animate-slowZoom"
+              sizes="100vw"
+              className="object-cover animate-subtlePan"
             />
-
-            {/* Gradient Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-black/20" />
-
+            {/* Deep Heritage Scrim with Forest-Green Undertone */}
+            <div className="absolute inset-0 bg-gradient-to-r from-[#0f3319]/90 via-[#164624]/75 to-black/65" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/30" />
           </div>
         </SwiperSlide>
       ))}

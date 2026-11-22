@@ -42,31 +42,13 @@ export default function AdminLayout({
   }, [pathname]);
 
   const navigation = [
-    {
-      name: "Dashboard",
-      href: "/admin",
-      icon: "🏠",
-    },
-    {
-      name: "Admissions",
-      href: "/admin/admissions",
-      icon: "📄",
-    },
-    {
-      name: "Messages",
-      href: "/admin/messages",
-      icon: "✉️",
-    },
-    {
-      name: "Notices",
-      href: "/admin/notices",
-      icon: "📢",
-    },
-    {
-      name: "Gallery",
-      href: "/admin/gallery",
-      icon: "🖼️",
-    },
+    { name: "Dashboard", href: "/admin", icon: "🏠" },
+    { name: "Admissions", href: "/admin/admissions", icon: "📄" },
+    { name: "Messages", href: "/admin/messages", icon: "✉️" },
+    { name: "Notices", href: "/admin/notices", icon: "📢" },
+    { name: "Gallery", href: "/admin/gallery", icon: "🖼️" },
+    { name: "Silver Jubilee", href: "/admin/silver-jubilee", icon: "🥈" },
+    { name: "Faculty", href: "/admin/faculty", icon: "👩‍🏫" },
   ];
 
   function isActive(href: string) {
@@ -83,9 +65,9 @@ export default function AdminLayout({
 
         <div className="text-center">
 
-          <div className="mx-auto h-10 w-10 animate-spin rounded-full border-4 border-[#800020]/20 border-t-[#800020]" />
+          <div className="mx-auto h-10 w-10 animate-spin rounded-full border-4 border-[#1a5c2a]/20 border-t-[#1a5c2a]" />
 
-          <p className="mt-5 text-lg font-semibold text-[#800020]">
+          <p className="mt-5 text-lg font-semibold text-[#1a5c2a]">
             Loading Admin Panel...
           </p>
 
@@ -117,7 +99,7 @@ export default function AdminLayout({
 
           <div>
 
-            <h1 className="font-bold text-[#800020]">
+            <h1 className="font-bold text-[#1a5c2a]">
               SSMS Admin
             </h1>
 
@@ -133,7 +115,7 @@ export default function AdminLayout({
           type="button"
           onClick={() => setSidebarOpen(true)}
           aria-label="Open admin navigation"
-          className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#800020] text-2xl text-white"
+          className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#1a5c2a] text-2xl text-white"
         >
           ☰
         </button>
@@ -156,7 +138,7 @@ export default function AdminLayout({
       {/* Sidebar */}
 
       <aside
-        className={`fixed inset-y-0 left-0 z-50 flex w-72 flex-col bg-gradient-to-b from-[#800020] to-[#430011] text-white shadow-2xl transition-transform duration-300
+        className={`fixed inset-y-0 left-0 z-50 flex w-72 flex-col bg-gradient-to-b from-[#1a5c2a] to-[#0a2f14] text-white shadow-2xl transition-transform duration-300
 
         ${
           sidebarOpen
@@ -237,7 +219,7 @@ export default function AdminLayout({
 
                 ${
                   active
-                    ? "bg-white text-[#800020] shadow-lg"
+                    ? "bg-white text-[#1a5c2a] shadow-lg"
                     : "text-white/80 hover:bg-white/10 hover:text-white"
                 }`}
               >

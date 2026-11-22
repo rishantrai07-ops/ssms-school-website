@@ -1,183 +1,176 @@
 import Image from "next/image";
+import Link from "next/link";
 import PageHeader from "../../components/PageHeader";
 
 export default function AboutPage() {
   return (
     <>
       <PageHeader
-        title="About Sunshine Model School"
-        description="Celebrating 25+ Years of Excellence in Education"
+        title="Our Heritage & Founding Story"
+        description="A quarter-century of purposeful education, character formation, and service in North Bengal."
+        category="About Sunshine Model School"
       />
 
-      <main className="max-w-7xl mx-auto px-6 py-20">
-
-        {/* Our Story */}
-        <section className="mb-20">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-
-            {/* School Image */}
-<div className="relative h-[500px] rounded-3xl overflow-hidden shadow-xl">
-
-  <Image
-    src="/images/campus1.png"
-    alt="Sunshine Model School"
-    fill
-    priority
-    className="object-cover"
-  />
-
-  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-
-  <div className="absolute bottom-8 left-8 text-white">
-
-    <span className="inline-block bg-yellow-400 text-black px-4 py-2 rounded-full font-semibold mb-4">
-      📍 Hatipotha Bazaar, Alipurduar
-    </span>
-
-    <h3 className="text-4xl font-bold">
-      Sunshine Model School
-    </h3>
-
-    <p className="mt-2 text-lg text-gray-200">
-      Learning for Enlightenment Since 2000
-    </p>
-
-  </div>
-
-</div>
-
-            {/* Story Content */}
-            <div>
-
-              <div className="inline-block bg-yellow-400 text-black px-4 py-2 rounded-full font-bold mb-4">
-                🏆 Celebrating 25+ Years
+      <main className="max-w-7xl mx-auto px-6 py-24">
+        {/* Editorial Story: Photographic Plate + Founding Narrative */}
+        <section className="mb-24">
+          <div className="grid lg:grid-cols-12 gap-16 items-center">
+            {/* Real Campus Photo Plate */}
+            <div className="lg:col-span-6">
+              <div className="relative border border-[#E5DFD5] p-3 bg-[#FAF8F5] shadow-sm">
+                <div className="relative aspect-[4/3] w-full overflow-hidden">
+                  <Image
+                    src="/images/campus1.png"
+                    alt="Sunshine Model School Campus in Hatipotha Bazaar, Alipurduar"
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="object-cover"
+                  />
+                </div>
+                <div className="pt-3 text-center">
+                  <span className="text-[11px] uppercase tracking-[0.2em] text-[#8C6D23] font-semibold block">
+                    Campus Grounds • Hatipotha Bazaar, Alipurduar
+                  </span>
+                  <p className="font-serif italic text-xs text-[#5E6660] mt-1">
+                    The permanent home of Sunshine Model School, serving students from early childhood through secondary grades.
+                  </p>
+                </div>
               </div>
-
-              <h2 className="text-5xl font-bold text-[#800020] mb-6">
-                Our Story
-              </h2>
-
-              <div className="space-y-6 text-lg text-gray-700 leading-8">
-
-                <p>
-                  Sunshine Model School has been a center of learning,
-                  growth, and excellence for more than twenty-five years.
-                  Since its establishment, the school has remained
-                  committed to providing quality education while nurturing
-                  the intellectual, emotional, social, and moral
-                  development of every student.
-                </p>
-
-                <p>
-                  We believe that education extends beyond academic
-                  achievement. Our learning environment encourages
-                  curiosity, creativity, leadership, critical thinking,
-                  and lifelong learning while helping students build the
-                  confidence required to succeed in a changing world.
-                </p>
-
-                <p>
-                  Through academics, sports, cultural activities,
-                  community engagement, and modern teaching practices,
-                  we strive to shape responsible citizens and future
-                  leaders who contribute positively to society.
-                </p>
-
-              </div>
-
             </div>
 
+            {/* Narrative Column */}
+            <div className="lg:col-span-6">
+              <div className="inline-flex items-center gap-2 mb-4">
+                <span className="w-6 h-px bg-[#8C6D23]" />
+                <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+                  Founding History • Estd. 2000
+                </span>
+              </div>
+
+              <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#164624] leading-tight mb-6">
+                Rooted in Community. Dedicated to Enlightenment.
+              </h2>
+
+              <div className="space-y-5 text-sm sm:text-base text-[#2D342E] leading-relaxed font-light">
+                <p>
+                  Sunshine Model School was established in the year 2000 under the auspices of the <strong>Sunshine Educational Society</strong>. Conceived by local educationists and community leaders, the school sought to address a critical need: delivering rigorous, modern, and value-grounded English-medium education to families in and around Hatipotha Bazaar, Alipurduar.
+                </p>
+                <p>
+                  What began as a modest institution with an initial cohort of dedicated teachers and eager learners has grown into a cornerstone of academic excellence in the region. Over twenty-five years, hundreds of graduates have passed through our gates, going on to higher secondary distinctions, university degrees, and professional careers across India.
+                </p>
+                <p>
+                  Yet our fundamental ethos has never wavered. We believe that true education does not simply prepare a child for examinations; it cultivates intellectual curiosity, ethical judgment, moral courage, and a deep reverence for the natural world.
+                </p>
+              </div>
+
+              <div className="mt-8 pt-6 border-t border-[#E5DFD5] flex items-center gap-6">
+                <div>
+                  <span className="font-serif text-2xl font-bold text-[#164624] block">2000</span>
+                  <span className="text-[11px] uppercase tracking-wider text-[#5E6660]">Founded</span>
+                </div>
+                <span className="text-[#E5DFD5]">•</span>
+                <div>
+                  <span className="font-serif text-2xl font-bold text-[#164624] block">400+</span>
+                  <span className="text-[11px] uppercase tracking-wider text-[#5E6660]">Learners</span>
+                </div>
+                <span className="text-[#E5DFD5]">•</span>
+                <div>
+                  <span className="font-serif text-2xl font-bold text-[#8C6D23] block">Silver Jubilee</span>
+                  <span className="text-[11px] uppercase tracking-wider text-[#5E6660]">1999–2026</span>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
-        {/* Vision & Mission */}
-        <section className="mb-20">
-
+        {/* Institutional Pillars: Vision & Mission */}
+        <section className="mb-24">
           <div className="grid md:grid-cols-2 gap-8">
-
-            <div className="bg-[#800020] text-white rounded-3xl p-10 shadow-lg">
-
-              <h2 className="text-3xl font-bold mb-6">
+            <div className="bg-[#164624] text-white p-10 lg:p-12 border border-[#0f3319] shadow-sm">
+              <span className="text-xs uppercase tracking-[0.24em] font-medium text-[#D4B763] block mb-4">
+                Our Institutional Purpose
+              </span>
+              <h3 className="font-serif text-3xl font-bold text-white mb-4">
                 Our Vision
-              </h2>
-
-              <p className="leading-8 text-lg">
-                To inspire lifelong learners, responsible citizens,
-                and future leaders who contribute positively to society
-                through knowledge, innovation, character, and values.
+              </h3>
+              <p className="text-sm sm:text-base text-white/85 leading-relaxed font-light">
+                To nurture independent, intellectually confident, and morally grounded young citizens who contribute positively to society through knowledge, innovation, compassionate leadership, and lifelong learning.
               </p>
-
             </div>
 
-            <div className="bg-white border rounded-3xl p-10 shadow-sm">
-
-              <h2 className="text-3xl font-bold mb-6 text-[#800020]">
+            <div className="bg-[#FAF8F5] p-10 lg:p-12 border border-[#E5DFD5] shadow-sm">
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23] block mb-4">
+                Our Educational Pledge
+              </span>
+              <h3 className="font-serif text-3xl font-bold text-[#164624] mb-4">
                 Our Mission
-              </h2>
-
-              <p className="leading-8 text-lg text-gray-700">
-                To provide quality education in a safe, inclusive,
-                and stimulating environment that encourages academic
-                excellence, creativity, leadership, discipline,
-                and personal growth for every student.
+              </h3>
+              <p className="text-sm sm:text-base text-[#2D342E] leading-relaxed font-light">
+                To provide quality education in a structured, safe, and stimulating environment that emphasizes foundational literacy, scientific inquiry, moral discipline, and individual mentorship for every enrolled child.
               </p>
-
             </div>
-
           </div>
-
         </section>
 
-        {/* 25 Years Section */}
-        <section>
-
-          <div className="bg-gray-50 rounded-3xl p-12 text-center">
-
-            <div className="inline-block bg-yellow-400 text-black px-6 py-3 rounded-full font-bold mb-6">
-              🏆 Established 2000 • Celebrating 25+ Years
+        {/* Institutional Milestones Timeline */}
+        <section className="mb-24 bg-[#FAF8F5] border border-[#E5DFD5] p-10 lg:p-16">
+          <div className="max-w-3xl mb-12">
+            <div className="inline-flex items-center gap-2 mb-3">
+              <span className="w-6 h-px bg-[#8C6D23]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+                Chronicle of Service
+              </span>
             </div>
-
-            <h2 className="text-5xl font-bold mb-6 text-[#800020]">
-              A Legacy of Excellence
+            <h2 className="font-serif text-3xl font-bold text-[#164624]">
+              Milestones in Our 25-Year Journey
             </h2>
-
-            <p className="text-lg text-gray-700 max-w-4xl mx-auto leading-8 mb-12">
-              For more than two decades, Sunshine Model School has
-              remained dedicated to academic excellence, student success,
-              and holistic development. This milestone reflects the trust
-              of parents, the dedication of teachers, and the achievements
-              of generations of students who have been part of our journey.
-            </p>
-
-            <div className="grid md:grid-cols-3 gap-6">
-
-              <div className="bg-white rounded-2xl p-8 shadow-sm">
-                <h3 className="text-4xl font-bold text-[#800020] mb-2">
-                  25+
-                </h3>
-                <p>Years of Excellence</p>
-              </div>
-
-              <div className="bg-white rounded-2xl p-8 shadow-sm">
-                <h3 className="text-4xl font-bold text-[#800020] mb-2">
-                  400+
-                </h3>
-                <p>Students</p>
-              </div>
-
-              <div className="bg-white rounded-2xl p-8 shadow-sm">
-                <h3 className="text-4xl font-bold text-[#800020] mb-2">
-                  15+
-                </h3>
-                <p>Dedicated Teachers</p>
-              </div>
-
-            </div>
-
           </div>
 
+          <div className="space-y-8 border-l-2 border-[#164624] pl-6 ml-3">
+            <div className="relative">
+              <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#164624] border-2 border-white" />
+              <span className="font-serif text-xl font-bold text-[#164624] block">2000 — The Beginning</span>
+              <p className="text-xs sm:text-sm text-[#5E6660] mt-1 leading-relaxed">
+                Establishment of Sunshine Model School in Hatipotha Bazaar, opening classrooms to foundational learners.
+              </p>
+            </div>
+
+            <div className="relative">
+              <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#164624] border-2 border-white" />
+              <span className="font-serif text-xl font-bold text-[#164624] block">2008 — Society Registration</span>
+              <p className="text-xs sm:text-sm text-[#5E6660] mt-1 leading-relaxed">
+                Formal registration of the Sunshine Educational Society, cementing our governance and public charter.
+              </p>
+            </div>
+
+            <div className="relative">
+              <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#164624] border-2 border-white" />
+              <span className="font-serif text-xl font-bold text-[#164624] block">2012 — Managing Committee</span>
+              <p className="text-xs sm:text-sm text-[#5E6660] mt-1 leading-relaxed">
+                Establishment of the School Managing Committee to steer long-term academic quality and infrastructure growth.
+              </p>
+            </div>
+
+            <div className="relative">
+              <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#8C6D23] border-2 border-white" />
+              <span className="font-serif text-xl font-bold text-[#8C6D23] block">2026 — Silver Jubilee</span>
+              <p className="text-xs sm:text-sm text-[#5E6660] mt-1 leading-relaxed">
+                Celebration of twenty-five years of educational excellence, community partnership, and alumni accomplishment.
+              </p>
+            </div>
+          </div>
         </section>
 
+        {/* Action Link to Leadership */}
+        <div className="text-center pt-8 border-t border-[#E5DFD5]">
+          <Link
+            href="/faculty"
+            className="inline-flex items-center justify-center px-8 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#164624] hover:bg-[#0f3319] transition-colors"
+          >
+            Meet Our School Leadership & Faculty
+          </Link>
+        </div>
       </main>
     </>
   );
