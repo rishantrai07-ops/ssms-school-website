@@ -30,15 +30,15 @@ export default function AdmissionProcess() {
     <section className="mb-20">
       <div className="max-w-2xl mb-12">
         <div className="inline-flex items-center gap-2 mb-3">
-          <span className="w-6 h-px bg-[#8C6D23]" />
-          <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+          <span className="w-6 h-px bg-[#193659]" />
+          <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
             Enrolment Roadmap
           </span>
         </div>
-        <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624]">
+        <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#741C32]">
           Four-Step Admission Process
         </h2>
-        <p className="text-xs sm:text-sm text-[#5E6660] mt-2">
+        <p className="text-xs sm:text-sm text-[#54626A] mt-2">
           A transparent, straightforward admission journey designed for prospective families.
         </p>
       </div>
@@ -47,15 +47,15 @@ export default function AdmissionProcess() {
         {steps.map((step) => (
           <div
             key={step.number}
-            className="bg-white border border-[#E5DFD5] p-6 relative hover:border-[#164624]/40 transition-colors"
+            className="bg-white border border-[#E2DDD5] p-6 relative hover:border-[#741C32]/40 transition-colors"
           >
-            <span className="font-serif text-3xl font-bold text-[#B8973D] block mb-3">
+            <span className="font-serif text-3xl font-bold text-[#234A78] block mb-3">
               {step.number}
             </span>
-            <h3 className="font-serif text-lg font-bold text-[#164624] mb-2">
+            <h3 className="font-serif text-lg font-bold text-[#741C32] mb-2">
               {step.title}
             </h3>
-            <p className="text-xs text-[#5E6660] leading-relaxed">
+            <p className="text-xs text-[#54626A] leading-relaxed">
               {step.description}
             </p>
           </div>

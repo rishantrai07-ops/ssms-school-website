@@ -42,7 +42,7 @@ export default function Facilities() {
     <section className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-6">
 
-        <div className="bg-[#1a5c2a] rounded-3xl p-12 text-white">
+        <div className="bg-[#741C32] rounded-3xl p-12 text-white">
 
           <h2 className="text-5xl font-bold text-center mb-4">
             Our Facilities

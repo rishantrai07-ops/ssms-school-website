@@ -61,14 +61,14 @@ function DropdownMenu({
         onClick={() => setOpen(!open)}
         className={`flex items-center gap-1.5 py-2 text-xs uppercase tracking-[0.14em] font-medium transition-colors ${
           isChildActive
-            ? "text-[#164624] font-semibold border-b-2 border-[#164624]"
-            : "text-[#2D342E] hover:text-[#164624]"
+            ? "text-[#741C32] font-semibold border-b-2 border-[#741C32]"
+            : "text-[#263238] hover:text-[#741C32]"
         }`}
         aria-expanded={open}
       >
         <span>{item.label}</span>
         <svg
-          className={`w-3 h-3 text-[#8C6D23] transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+          className={`w-3 h-3 text-[#193659] transition-transform duration-200 ${open ? "rotate-180" : ""}`}
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
@@ -79,7 +79,7 @@ function DropdownMenu({
       </button>
 
       {open && (
-        <div className="absolute top-full left-0 mt-2 w-64 bg-[#FAF8F5] border border-[#E5DFD5] shadow-lg py-2 z-50 animate-fadeIn">
+        <div className="absolute top-full left-0 mt-2 w-64 bg-[#F5F3F0] border border-[#E2DDD5] shadow-lg py-2 z-50 animate-fadeIn">
           {item.children?.map((child) => (
             <Link
               key={child.href}
@@ -87,13 +87,13 @@ function DropdownMenu({
               onClick={() => { setOpen(false); onClose?.(); }}
               className={`block px-5 py-3 transition-colors ${
                 pathname === child.href
-                  ? "bg-[#EFECE4] text-[#164624]"
-                  : "hover:bg-white text-[#2D342E] hover:text-[#164624]"
+                  ? "bg-[#EFECE4] text-[#741C32]"
+                  : "hover:bg-white text-[#263238] hover:text-[#741C32]"
               }`}
             >
               <div className="text-sm font-serif font-medium">{child.label}</div>
               {child.desc && (
-                <div className="text-xs text-[#5E6660] mt-0.5 font-sans leading-snug">{child.desc}</div>
+                <div className="text-xs text-[#54626A] mt-0.5 font-sans leading-snug">{child.desc}</div>
               )}
             </Link>
           ))}
@@ -109,27 +109,27 @@ export default function Navbar() {
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
 
   return (
-    <header className="sticky top-0 z-50 bg-[#FDFCFB]/95 backdrop-blur-md border-b border-[#E5DFD5] shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
+    <header className="sticky top-0 z-50 bg-[#FFFFFF]/95 backdrop-blur-md border-b border-[#E2DDD5] shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
       {/* Top Institutional Masthead Bar */}
-      <div className="hidden lg:block bg-[#164624] text-white/90 text-xs py-1.5 border-b border-[#0f3319]">
+      <div className="hidden lg:block bg-[#741C32] text-white/90 text-xs py-1.5 border-b border-[#581324]">
         <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
           <div className="flex items-center gap-6 tracking-wider">
-            <span className="font-serif italic text-[#D4B763]">Estd. 2000</span>
+            <span className="font-serif italic text-[#2E5E96]">Estd. 2000</span>
             <span className="text-white/40">•</span>
             <span className="uppercase text-[11px] tracking-[0.18em]">25 Years of Educational Service (2000–2026)</span>
             <span className="text-white/40">•</span>
             <span className="text-white/80">Hatipotha Bazaar, Alipurduar, West Bengal</span>
           </div>
           <div className="flex items-center gap-5 text-[11px] tracking-wider uppercase">
-            <a href="tel:+919635650048" className="hover:text-[#D4B763] transition-colors">
+            <a href="tel:+919635650048" className="hover:text-[#2E5E96] transition-colors">
               Tel: +91 96356 50048
             </a>
             <span className="text-white/40">|</span>
-            <Link href="/notices" className="hover:text-[#D4B763] transition-colors">
+            <Link href="/notices" className="hover:text-[#2E5E96] transition-colors">
               Notice Board
             </Link>
             <span className="text-white/40">|</span>
-            <Link href="/admissions" className="text-[#D4B763] font-semibold hover:underline">
+            <Link href="/admissions" className="text-[#2E5E96] font-semibold hover:underline">
               Admissions 2026–27 Open
             </Link>
           </div>
@@ -141,7 +141,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* School Emblem & Name */}
           <Link href="/" className="flex items-center gap-3.5 group flex-shrink-0">
-            <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#B8973D]/60 p-0.5 bg-white shadow-sm flex-shrink-0">
+            <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#234A78]/60 p-0.5 bg-white shadow-sm flex-shrink-0">
               <Image
                 src="/logo.png"
                 alt="Sunshine Model School Emblem"
@@ -152,13 +152,13 @@ export default function Navbar() {
               />
             </div>
             <div>
-              <div className="font-serif text-lg md:text-xl font-bold tracking-tight text-[#164624] group-hover:text-[#0f3319] transition-colors">
+              <div className="font-serif text-lg md:text-xl font-bold tracking-tight text-[#741C32] group-hover:text-[#581324] transition-colors">
                 SUNSHINE MODEL SCHOOL
               </div>
-              <div className="flex items-center gap-2 text-[11px] text-[#5E6660]">
+              <div className="flex items-center gap-2 text-[11px] text-[#54626A]">
                 <span className="italic font-serif">Learning for Enlightenment</span>
-                <span className="text-[#B8973D]">•</span>
-                <span className="uppercase tracking-[0.16em] text-[10px] font-semibold text-[#8C6D23]">
+                <span className="text-[#234A78]">•</span>
+                <span className="uppercase tracking-[0.16em] text-[10px] font-semibold text-[#193659]">
                   Silver Jubilee
                 </span>
               </div>
@@ -176,8 +176,8 @@ export default function Navbar() {
                   href={item.href!}
                   className={`py-2 text-xs uppercase tracking-[0.14em] font-medium transition-colors ${
                     pathname === item.href
-                      ? "text-[#164624] font-semibold border-b-2 border-[#164624]"
-                      : "text-[#2D342E] hover:text-[#164624]"
+                      ? "text-[#741C32] font-semibold border-b-2 border-[#741C32]"
+                      : "text-[#263238] hover:text-[#741C32]"
                   }`}
                 >
                   {item.label}
@@ -187,7 +187,7 @@ export default function Navbar() {
 
             <Link
               href="/admissions"
-              className="ml-2 inline-flex items-center justify-center px-4 py-2 text-xs uppercase tracking-[0.14em] font-semibold text-white bg-[#164624] hover:bg-[#0f3319] border border-[#164624] transition-all duration-200 shadow-sm"
+              className="ml-2 inline-flex items-center justify-center px-4 py-2 text-xs uppercase tracking-[0.14em] font-semibold text-white bg-[#741C32] hover:bg-[#581324] border border-[#741C32] transition-all duration-200 shadow-sm"
             >
               Apply Online
             </Link>
@@ -195,7 +195,7 @@ export default function Navbar() {
 
           {/* Mobile Menu Button */}
           <button
-            className="xl:hidden p-2 text-[#164624] hover:text-[#0f3319] focus:outline-none"
+            className="xl:hidden p-2 text-[#741C32] hover:text-[#581324] focus:outline-none"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle Navigation Menu"
           >
@@ -214,22 +214,22 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {isOpen && (
-        <div className="xl:hidden bg-[#FAF8F5] border-t border-[#E5DFD5] shadow-xl max-h-[85vh] overflow-y-auto">
+        <div className="xl:hidden bg-[#F5F3F0] border-t border-[#E2DDD5] shadow-xl max-h-[85vh] overflow-y-auto">
           <div className="py-4 px-6 space-y-1">
             {navItems.map((item) =>
               item.children ? (
-                <div key={item.label} className="border-b border-[#E5DFD5]/60 py-2">
+                <div key={item.label} className="border-b border-[#E2DDD5]/60 py-2">
                   <button
                     onClick={() =>
                       setMobileExpanded(
                         mobileExpanded === item.label ? null : item.label
                       )
                     }
-                    className="w-full flex justify-between items-center py-2 text-sm uppercase tracking-[0.12em] font-serif font-bold text-[#164624]"
+                    className="w-full flex justify-between items-center py-2 text-sm uppercase tracking-[0.12em] font-serif font-bold text-[#741C32]"
                   >
                     <span>{item.label}</span>
                     <svg
-                      className={`w-4 h-4 text-[#8C6D23] transition-transform ${mobileExpanded === item.label ? "rotate-180" : ""}`}
+                      className={`w-4 h-4 text-[#193659] transition-transform ${mobileExpanded === item.label ? "rotate-180" : ""}`}
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
@@ -239,7 +239,7 @@ export default function Navbar() {
                     </svg>
                   </button>
                   {mobileExpanded === item.label && (
-                    <div className="pl-4 space-y-2 py-2 bg-white/60 border-l-2 border-[#164624]">
+                    <div className="pl-4 space-y-2 py-2 bg-white/60 border-l-2 border-[#741C32]">
                       {item.children.map((child) => (
                         <Link
                           key={child.href}
@@ -247,12 +247,12 @@ export default function Navbar() {
                           onClick={() => setIsOpen(false)}
                           className={`block py-1.5 text-sm ${
                             pathname === child.href
-                              ? "text-[#164624] font-semibold"
-                              : "text-[#5E6660] hover:text-[#164624]"
+                              ? "text-[#741C32] font-semibold"
+                              : "text-[#54626A] hover:text-[#741C32]"
                           }`}
                         >
                           <div className="font-serif">{child.label}</div>
-                          {child.desc && <div className="text-xs text-[#5E6660]/80">{child.desc}</div>}
+                          {child.desc && <div className="text-xs text-[#54626A]/80">{child.desc}</div>}
                         </Link>
                       ))}
                     </div>
@@ -263,10 +263,10 @@ export default function Navbar() {
                   key={item.href}
                   href={item.href!}
                   onClick={() => setIsOpen(false)}
-                  className={`block py-3 text-xs uppercase tracking-[0.14em] font-medium border-b border-[#E5DFD5]/60 ${
+                  className={`block py-3 text-xs uppercase tracking-[0.14em] font-medium border-b border-[#E2DDD5]/60 ${
                     pathname === item.href
-                      ? "text-[#164624] font-bold"
-                      : "text-[#2D342E] hover:text-[#164624]"
+                      ? "text-[#741C32] font-bold"
+                      : "text-[#263238] hover:text-[#741C32]"
                   }`}
                 >
                   {item.label}
@@ -278,14 +278,14 @@ export default function Navbar() {
               <Link
                 href="/admissions"
                 onClick={() => setIsOpen(false)}
-                className="block text-center py-3 text-xs uppercase tracking-[0.14em] font-semibold text-white bg-[#164624] hover:bg-[#0f3319]"
+                className="block text-center py-3 text-xs uppercase tracking-[0.14em] font-semibold text-white bg-[#741C32] hover:bg-[#581324]"
               >
                 Apply Online 2026–27
               </Link>
               <a
                 href="/Sunshine_Model_School_Admission_Form.pdf"
                 download="Sunshine_Model_School_Admission_Form.pdf"
-                className="block text-center py-3 text-xs uppercase tracking-[0.14em] font-semibold text-[#164624] border border-[#164624] bg-white"
+                className="block text-center py-3 text-xs uppercase tracking-[0.14em] font-semibold text-[#741C32] border border-[#741C32] bg-white"
               >
                 Download Blank Form (PDF)
               </a>

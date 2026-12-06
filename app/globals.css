@@ -3,33 +3,49 @@
 
 /* ==========================================================================
    SUNSHINE MODEL SCHOOL — INSTITUTIONAL DESIGN SYSTEM
-   Inspiration: Phillips Exeter Academy, Paideia School, St. Helena Montessori
-   Palette: Forest Green (#164624), Warm Cream/Paper (#FAF8F5), Muted Gold (#B8973D)
+   Palette: Deep Maroon (#741C32), Pure White (#FFFFFF), Navy Blue (#234A78),
+            Warm Off-white (#F5F3F0), Charcoal (#263238)
    Typography: Cormorant Garamond (Display & Serif) + Plus Jakarta Sans (Body)
    ========================================================================== */
 
 :root {
-  /* Colors */
-  --sms-green: #164624;
-  --sms-green-dark: #0f3319;
-  --sms-green-light: #236536;
-  --sms-green-tint: #f1f6f2;
+  /* Primary Brand — Deep Maroon */
+  --sms-maroon: #741C32;
+  --sms-maroon-dark: #581324;
+  --sms-maroon-light: #8E253F;
+  --sms-maroon-tint: #F9F2F4;
 
-  --sms-gold: #B8973D;
-  --sms-gold-light: #D4B763;
-  --sms-gold-muted: #8C6D23;
-  --sms-gold-subtle: #fbf8f0;
+  /* Secondary Accent — Navy Blue */
+  --sms-navy: #234A78;
+  --sms-navy-dark: #193659;
+  --sms-navy-light: #2E5E96;
+  --sms-navy-tint: #F1F5F9;
 
-  --sms-paper: #FAF8F5;
-  --sms-warm-white: #FDFCFB;
-  --sms-cream: #F5F2EB;
-  --sms-linen: #ECE8E0;
+  /* Surfaces & Backgrounds */
+  --sms-white: #FFFFFF;
+  --sms-offwhite: #F5F3F0;
+  --sms-surface: #ECE9E4;
 
-  --sms-ink: #1B201C;
-  --sms-charcoal: #2D342E;
-  --sms-muted: #5E6660;
-  --sms-border: #E5DFD5;
-  --sms-border-light: #EFEBE4;
+  /* Typography & Borders */
+  --sms-ink: #1C252A;
+  --sms-charcoal: #263238;
+  --sms-muted: #54626A;
+  --sms-border: #E2DDD5;
+  --sms-border-light: #EDEAE4;
+
+  /* Legacy aliases mapped to new palette */
+  --sms-green: var(--sms-maroon);
+  --sms-green-dark: var(--sms-maroon-dark);
+  --sms-green-light: var(--sms-maroon-light);
+  --sms-green-tint: var(--sms-maroon-tint);
+  --sms-gold: var(--sms-navy);
+  --sms-gold-light: var(--sms-navy-light);
+  --sms-gold-muted: var(--sms-navy-dark);
+  --sms-gold-subtle: var(--sms-navy-tint);
+  --sms-paper: var(--sms-offwhite);
+  --sms-warm-white: var(--sms-white);
+  --sms-cream: var(--sms-offwhite);
+  --sms-linen: var(--sms-surface);
 
   /* Typography */
   --font-serif: 'Cormorant Garamond', Georgia, Cambria, 'Times New Roman', serif;
@@ -42,8 +58,8 @@ body {
   margin: 0;
   padding: 0;
   min-height: 100vh;
-  background-color: var(--sms-warm-white);
-  color: var(--sms-ink);
+  background-color: var(--sms-white);
+  color: var(--sms-charcoal);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -115,52 +131,62 @@ body {
 }
 
 .btn-primary {
-  background-color: var(--sms-green);
+  background-color: var(--sms-maroon);
   color: #ffffff;
-  border: 1px solid var(--sms-green);
+  border: 1px solid var(--sms-maroon);
 }
 .btn-primary:hover {
-  background-color: var(--sms-green-dark);
-  border-color: var(--sms-green-dark);
+  background-color: var(--sms-maroon-dark);
+  border-color: var(--sms-maroon-dark);
 }
 
 .btn-outline {
   background-color: transparent;
-  color: var(--sms-green);
-  border: 1px solid var(--sms-green);
+  color: var(--sms-maroon);
+  border: 1px solid var(--sms-maroon);
 }
 .btn-outline:hover {
-  background-color: var(--sms-green);
+  background-color: var(--sms-maroon);
   color: #ffffff;
 }
 
-.btn-gold {
-  background-color: var(--sms-gold);
+.btn-navy {
+  background-color: var(--sms-navy);
   color: #ffffff;
-  border: 1px solid var(--sms-gold);
+  border: 1px solid var(--sms-navy);
+}
+.btn-navy:hover {
+  background-color: var(--sms-navy-dark);
+  border-color: var(--sms-navy-dark);
+}
+
+.btn-gold {
+  background-color: var(--sms-navy);
+  color: #ffffff;
+  border: 1px solid var(--sms-navy);
 }
 .btn-gold:hover {
-  background-color: var(--sms-gold-muted);
-  border-color: var(--sms-gold-muted);
+  background-color: var(--sms-navy-dark);
+  border-color: var(--sms-navy-dark);
 }
 
 .btn-white {
   background-color: #ffffff;
-  color: var(--sms-green);
+  color: var(--sms-maroon);
   border: 1px solid #ffffff;
 }
 .btn-white:hover {
-  background-color: var(--sms-cream);
+  background-color: var(--sms-offwhite);
 }
 
 .btn-white-outline {
   background-color: transparent;
   color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.65);
 }
 .btn-white-outline:hover {
   background-color: #ffffff;
-  color: var(--sms-green);
+  color: var(--sms-maroon);
   border-color: #ffffff;
 }
 
@@ -185,7 +211,7 @@ body {
 }
 
 .swiper-pagination-bullet-active {
-  background: var(--sms-gold) !important;
+  background: var(--sms-white) !important;
   width: 42px !important;
 }
 
@@ -194,5 +220,5 @@ body {
   outline: none;
 }
 .focus-ring:focus-visible {
-  box-shadow: 0 0 0 2px var(--sms-gold);
+  box-shadow: 0 0 0 2px var(--sms-navy);
 }

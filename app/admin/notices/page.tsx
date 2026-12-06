@@ -119,13 +119,13 @@ export default function AdminNotices() {
   return (
     <div className="max-w-7xl mx-auto p-8">
 
-      <h1 className="text-4xl font-bold text-[#1a5c2a] mb-8">
+      <h1 className="text-4xl font-bold text-[#741C32] mb-8">
         Manage Notices
       </h1>
 
       <div className="bg-white rounded-3xl shadow border p-8 mb-12">
 
-        <h2 className="text-2xl font-bold text-[#1a5c2a] mb-6">
+        <h2 className="text-2xl font-bold text-[#741C32] mb-6">
           {editingId ? "Edit Notice" : "Create Notice"}
         </h2>
 
@@ -145,7 +145,7 @@ export default function AdminNotices() {
       type="text"
       value={title}
       onChange={(e) => setTitle(e.target.value)}
-      className="w-full border rounded-xl p-4 focus:ring-2 focus:ring-[#1a5c2a] outline-none"
+      className="w-full border rounded-xl p-4 focus:ring-2 focus:ring-[#741C32] outline-none"
       placeholder="Enter notice title"
       required
     />
@@ -162,7 +162,7 @@ export default function AdminNotices() {
       type="date"
       value={noticeDate}
       onChange={(e) => setNoticeDate(e.target.value)}
-      className="w-full border rounded-xl p-4 focus:ring-2 focus:ring-[#1a5c2a] outline-none"
+      className="w-full border rounded-xl p-4 focus:ring-2 focus:ring-[#741C32] outline-none"
       required
     />
 
@@ -180,7 +180,7 @@ export default function AdminNotices() {
     rows={5}
     value={description}
     onChange={(e) => setDescription(e.target.value)}
-    className="w-full border rounded-xl p-4 focus:ring-2 focus:ring-[#1a5c2a] outline-none"
+    className="w-full border rounded-xl p-4 focus:ring-2 focus:ring-[#741C32] outline-none"
     placeholder="Write the notice description..."
     required
   />
@@ -191,7 +191,7 @@ export default function AdminNotices() {
 
   <button
     type="submit"
-    className="bg-[#1a5c2a] text-white px-8 py-3 rounded-xl hover:bg-[#0f3a19] transition"
+    className="bg-[#741C32] text-white px-8 py-3 rounded-xl hover:bg-[#0f3a19] transition"
   >
     {editingId ? "Update Notice" : "Publish Notice"}
   </button>
@@ -219,7 +219,7 @@ export default function AdminNotices() {
 
 <div className="bg-white rounded-3xl shadow border overflow-hidden">
 
-  <div className="bg-[#1a5c2a] text-white px-8 py-5">
+  <div className="bg-[#741C32] text-white px-8 py-5">
 
     <h2 className="text-2xl font-bold">
       Published Notices
@@ -250,7 +250,7 @@ export default function AdminNotices() {
               📅 {new Date(notice.notice_date).toLocaleDateString()}
             </p>
 
-            <h3 className="text-2xl font-bold text-[#1a5c2a] mb-3">
+            <h3 className="text-2xl font-bold text-[#741C32] mb-3">
               {notice.title}
             </h3>
 

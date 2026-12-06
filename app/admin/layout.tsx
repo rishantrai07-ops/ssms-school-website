@@ -65,9 +65,9 @@ export default function AdminLayout({
 
         <div className="text-center">
 
-          <div className="mx-auto h-10 w-10 animate-spin rounded-full border-4 border-[#1a5c2a]/20 border-t-[#1a5c2a]" />
+          <div className="mx-auto h-10 w-10 animate-spin rounded-full border-4 border-[#741C32]/20 border-t-[#741C32]" />
 
-          <p className="mt-5 text-lg font-semibold text-[#1a5c2a]">
+          <p className="mt-5 text-lg font-semibold text-[#741C32]">
             Loading Admin Panel...
           </p>
 
@@ -99,7 +99,7 @@ export default function AdminLayout({
 
           <div>
 
-            <h1 className="font-bold text-[#1a5c2a]">
+            <h1 className="font-bold text-[#741C32]">
               SSMS Admin
             </h1>
 
@@ -115,7 +115,7 @@ export default function AdminLayout({
           type="button"
           onClick={() => setSidebarOpen(true)}
           aria-label="Open admin navigation"
-          className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#1a5c2a] text-2xl text-white"
+          className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#741C32] text-2xl text-white"
         >
           ☰
         </button>
@@ -138,7 +138,7 @@ export default function AdminLayout({
       {/* Sidebar */}
 
       <aside
-        className={`fixed inset-y-0 left-0 z-50 flex w-72 flex-col bg-gradient-to-b from-[#1a5c2a] to-[#0a2f14] text-white shadow-2xl transition-transform duration-300
+        className={`fixed inset-y-0 left-0 z-50 flex w-72 flex-col bg-gradient-to-b from-[#741C32] to-[#0a2f14] text-white shadow-2xl transition-transform duration-300
 
         ${
           sidebarOpen
@@ -219,7 +219,7 @@ export default function AdminLayout({
 
                 ${
                   active
-                    ? "bg-white text-[#1a5c2a] shadow-lg"
+                    ? "bg-white text-[#741C32] shadow-lg"
                     : "text-white/80 hover:bg-white/10 hover:text-white"
                 }`}
               >

@@ -44,7 +44,7 @@ export default function HeroSlider() {
               className="object-cover animate-subtlePan"
             />
             {/* Deep Heritage Scrim with Forest-Green Undertone */}
-            <div className="absolute inset-0 bg-gradient-to-r from-[#0f3319]/90 via-[#164624]/75 to-black/65" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#581324]/90 via-[#741C32]/75 to-black/65" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/30" />
           </div>
         </SwiperSlide>

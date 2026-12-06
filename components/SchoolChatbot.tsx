@@ -108,7 +108,7 @@ export default function SchoolChatbot() {
       <button
         onClick={() => setIsOpen(!isOpen)}
         aria-label={isOpen ? "Close AI Assistant" : "Open AI Assistant"}
-        className="fixed bottom-6 right-6 z-50 bg-[#1a5c2a] text-white w-14 h-14 rounded-full shadow-xl hover:bg-[#0f3a19] hover:scale-105 transition-all duration-200 flex items-center justify-center text-2xl"
+        className="fixed bottom-6 right-6 z-50 bg-[#741C32] text-white w-14 h-14 rounded-full shadow-xl hover:bg-[#0f3a19] hover:scale-105 transition-all duration-200 flex items-center justify-center text-2xl"
       >
         {isOpen ? "✕" : "💬"}
       </button>
@@ -118,7 +118,7 @@ export default function SchoolChatbot() {
         <div className="fixed bottom-24 right-6 z-50 w-96 max-w-[calc(100vw-2rem)] bg-white rounded-2xl shadow-2xl overflow-hidden border border-gray-200">
 
           {/* Header */}
-          <div className="bg-[#1a5c2a] text-white p-4">
+          <div className="bg-[#741C32] text-white p-4">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center text-lg">
                 🏫
@@ -148,7 +148,7 @@ export default function SchoolChatbot() {
                   onClick={() => {
                     setInput(prompt);
                   }}
-                  className="text-xs px-3 py-1.5 rounded-full border border-[#1a5c2a]/30 text-[#1a5c2a] hover:bg-green-50 transition"
+                  className="text-xs px-3 py-1.5 rounded-full border border-[#741C32]/30 text-[#741C32] hover:bg-[#F9F2F4] transition"
                 >
                   {prompt}
                 </button>
@@ -166,7 +166,7 @@ export default function SchoolChatbot() {
                 <div
                   className={`max-w-[82%] px-4 py-3 rounded-2xl text-sm leading-relaxed ${
                     message.role === "user"
-                      ? "bg-[#1a5c2a] text-white rounded-br-sm"
+                      ? "bg-[#741C32] text-white rounded-br-sm"
                       : "bg-white text-gray-800 border border-gray-200 rounded-bl-sm shadow-sm"
                   }`}
                 >
@@ -200,12 +200,12 @@ export default function SchoolChatbot() {
               onKeyDown={handleKeyDown}
               disabled={loading}
               maxLength={500}
-              className="flex-1 border border-gray-300 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#1a5c2a] focus:ring-2 focus:ring-[#1a5c2a]/20 disabled:opacity-60"
+              className="flex-1 border border-gray-300 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#741C32] focus:ring-2 focus:ring-[#741C32]/20 disabled:opacity-60"
             />
             <button
               onClick={sendMessage}
               disabled={loading || !input.trim()}
-              className="bg-[#1a5c2a] hover:bg-[#0f3a19] text-white px-4 rounded-xl text-sm font-medium transition disabled:opacity-50 disabled:cursor-not-allowed"
+              className="bg-[#741C32] hover:bg-[#0f3a19] text-white px-4 rounded-xl text-sm font-medium transition disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {loading ? "..." : "Send"}
             </button>

@@ -63,7 +63,7 @@ export default function AdminAdmissions() {
   if (loading) {
     return (
       <div className="flex flex-col items-center justify-center min-h-[300px]">
-        <div className="w-10 h-10 border-4 border-gray-200 border-t-[#1a5c2a] rounded-full animate-spin mb-4" />
+        <div className="w-10 h-10 border-4 border-gray-200 border-t-[#741C32] rounded-full animate-spin mb-4" />
         <p className="text-gray-500 text-sm">Loading admissions...</p>
       </div>
     );
@@ -74,7 +74,7 @@ export default function AdminAdmissions() {
 
       {/* Header */}
       <div className="mb-8">
-        <p className="text-sm uppercase tracking-widest text-[#1a5c2a] font-semibold">Admin</p>
+        <p className="text-sm uppercase tracking-widest text-[#741C32] font-semibold">Admin</p>
         <h1 className="text-3xl font-bold text-gray-900 mt-1">Admission Applications</h1>
         <p className="text-gray-500 text-sm mt-1">{admissions.length} total applications</p>
       </div>
@@ -86,12 +86,12 @@ export default function AdminAdmissions() {
           placeholder="Search by student name or application ID..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          className="flex-1 border border-gray-300 rounded-xl px-4 py-3 text-sm outline-none focus:border-[#1a5c2a] focus:ring-2 focus:ring-[#1a5c2a]/20"
+          className="flex-1 border border-gray-300 rounded-xl px-4 py-3 text-sm outline-none focus:border-[#741C32] focus:ring-2 focus:ring-[#741C32]/20"
         />
         <select
           value={filterClass}
           onChange={(e) => setFilterClass(e.target.value)}
-          className="border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white outline-none focus:border-[#1a5c2a]"
+          className="border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white outline-none focus:border-[#741C32]"
         >
           {classes.map((c) => (
             <option key={c} value={c}>{c === "all" ? "All Classes" : `Class ${c}`}</option>
@@ -100,7 +100,7 @@ export default function AdminAdmissions() {
         <select
           value={filterStatus}
           onChange={(e) => setFilterStatus(e.target.value)}
-          className="border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white outline-none focus:border-[#1a5c2a]"
+          className="border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white outline-none focus:border-[#741C32]"
         >
           {statuses.map((s) => (
             <option key={s} value={s}>{s === "all" ? "All Statuses" : s}</option>
@@ -114,7 +114,7 @@ export default function AdminAdmissions() {
           <button
             key={status}
             onClick={() => setFilterStatus(filterStatus === status ? "all" : status)}
-            className={`bg-white rounded-xl border p-4 text-center transition hover:shadow-sm ${filterStatus === status ? "border-[#1a5c2a]" : "border-gray-100"}`}
+            className={`bg-white rounded-xl border p-4 text-center transition hover:shadow-sm ${filterStatus === status ? "border-[#741C32]" : "border-gray-100"}`}
           >
             <p className="text-2xl font-bold text-gray-900">
               {admissions.filter((a) => a.status === status).length}
@@ -134,7 +134,7 @@ export default function AdminAdmissions() {
         <div className="bg-white rounded-xl border border-gray-100 shadow-sm overflow-hidden">
           <div className="overflow-x-auto">
             <table className="w-full">
-              <thead className="bg-[#1a5c2a] text-white text-sm">
+              <thead className="bg-[#741C32] text-white text-sm">
                 <tr>
                   <th className="p-4 text-left">App. ID</th>
                   <th className="p-4 text-left">Student Name</th>
@@ -169,7 +169,7 @@ export default function AdminAdmissions() {
                     <td className="p-4 text-center">
                       <Link
                         href={`/admin/admissions/${admission.id}`}
-                        className="bg-[#1a5c2a] text-white px-4 py-2 rounded-lg text-xs hover:bg-[#0f3a19] transition font-medium"
+                        className="bg-[#741C32] text-white px-4 py-2 rounded-lg text-xs hover:bg-[#0f3a19] transition font-medium"
                       >
                         View
                       </Link>

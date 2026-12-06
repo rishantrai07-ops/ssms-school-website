@@ -55,20 +55,20 @@ export default function VisionPage() {
       <main className="max-w-5xl mx-auto px-6 py-24 space-y-24">
         {/* The Vision Statement - Scholarly Framing */}
         <section>
-          <div className="border border-[#E5DFD5] bg-[#FAF8F5] p-10 md:p-16 text-center shadow-sm relative">
+          <div className="border border-[#E2DDD5] bg-[#F5F3F0] p-10 md:p-16 text-center shadow-sm relative">
             <div className="inline-flex items-center gap-2 mb-6">
-              <span className="w-8 h-px bg-[#8C6D23]" />
-              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+              <span className="w-8 h-px bg-[#193659]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                 The Institutional Vision
               </span>
-              <span className="w-8 h-px bg-[#8C6D23]" />
+              <span className="w-8 h-px bg-[#193659]" />
             </div>
 
-            <blockquote className="font-serif text-2xl md:text-3xl lg:text-4xl text-[#164624] font-medium leading-relaxed max-w-3xl mx-auto mb-6">
+            <blockquote className="font-serif text-2xl md:text-3xl lg:text-4xl text-[#741C32] font-medium leading-relaxed max-w-3xl mx-auto mb-6">
               “To nurture confident, compassionate, knowledgeable, and responsible young learners through an inclusive, value-grounded education that illuminates minds for lifelong service.”
             </blockquote>
 
-            <p className="text-xs uppercase tracking-[0.2em] text-[#5E6660]">
+            <p className="text-xs uppercase tracking-[0.2em] text-[#54626A]">
               Motto: Learning for Enlightenment (Estd. 2000)
             </p>
           </div>
@@ -78,13 +78,13 @@ export default function VisionPage() {
         <section>
           <div className="max-w-2xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-2 mb-3">
-              <span className="w-6 h-px bg-[#8C6D23]" />
-              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+              <span className="w-6 h-px bg-[#193659]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                 Our Charter of Objectives
               </span>
-              <span className="w-6 h-px bg-[#8C6D23]" />
+              <span className="w-6 h-px bg-[#193659]" />
             </div>
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624]">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#741C32]">
               The Educational Mission
             </h2>
           </div>
@@ -93,12 +93,12 @@ export default function VisionPage() {
             {missionPledges.map((pledge, i) => (
               <div
                 key={i}
-                className="bg-white border border-[#E5DFD5] p-6 flex items-start gap-4 hover:border-[#164624]/40 transition-colors"
+                className="bg-white border border-[#E2DDD5] p-6 flex items-start gap-4 hover:border-[#741C32]/40 transition-colors"
               >
-                <span className="font-serif text-lg font-bold text-[#8C6D23] flex-shrink-0">
+                <span className="font-serif text-lg font-bold text-[#193659] flex-shrink-0">
                   {String(i + 1).padStart(2, "0")}.
                 </span>
-                <p className="text-xs sm:text-sm text-[#2D342E] leading-relaxed">
+                <p className="text-xs sm:text-sm text-[#263238] leading-relaxed">
                   {pledge}
                 </p>
               </div>
@@ -107,19 +107,19 @@ export default function VisionPage() {
         </section>
 
         {/* Core Values - Classical Roman Numeral Inscription */}
-        <section className="bg-[#FAF8F5] border border-[#E5DFD5] p-10 lg:p-14">
+        <section className="bg-[#F5F3F0] border border-[#E2DDD5] p-10 lg:p-14">
           <div className="max-w-2xl mx-auto text-center mb-12">
             <div className="inline-flex items-center gap-2 mb-3">
-              <span className="w-6 h-px bg-[#8C6D23]" />
-              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+              <span className="w-6 h-px bg-[#193659]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                 Ethical Pillars
               </span>
-              <span className="w-6 h-px bg-[#8C6D23]" />
+              <span className="w-6 h-px bg-[#193659]" />
             </div>
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624]">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#741C32]">
               Six Guiding Values
             </h2>
-            <p className="text-xs sm:text-sm text-[#5E6660] mt-2">
+            <p className="text-xs sm:text-sm text-[#54626A] mt-2">
               Principles woven into daily classroom life, assemblies, and co-curricular programs.
             </p>
           </div>
@@ -128,15 +128,15 @@ export default function VisionPage() {
             {coreValues.map((v) => (
               <div
                 key={v.num}
-                className="bg-white border border-[#E5DFD5] p-6 hover:border-[#164624]/40 transition-colors"
+                className="bg-white border border-[#E2DDD5] p-6 hover:border-[#741C32]/40 transition-colors"
               >
-                <span className="font-serif text-2xl font-bold text-[#8C6D23] block mb-2">
+                <span className="font-serif text-2xl font-bold text-[#193659] block mb-2">
                   {v.num}
                 </span>
-                <h3 className="font-serif text-lg font-bold text-[#164624] mb-2">
+                <h3 className="font-serif text-lg font-bold text-[#741C32] mb-2">
                   {v.title}
                 </h3>
-                <p className="text-xs text-[#5E6660] leading-relaxed">
+                <p className="text-xs text-[#54626A] leading-relaxed">
                   {v.desc}
                 </p>
               </div>
@@ -145,16 +145,16 @@ export default function VisionPage() {
         </section>
 
         {/* Links to Academics & Faculty */}
-        <div className="pt-8 border-t border-[#E5DFD5] flex flex-wrap justify-center gap-6">
+        <div className="pt-8 border-t border-[#E2DDD5] flex flex-wrap justify-center gap-6">
           <Link
             href="/academics"
-            className="inline-flex items-center justify-center px-7 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#164624] hover:bg-[#0f3319] transition-colors"
+            className="inline-flex items-center justify-center px-7 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#741C32] hover:bg-[#581324] transition-colors"
           >
             Explore Academic Programs
           </Link>
           <Link
             href="/faculty"
-            className="inline-flex items-center justify-center px-7 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-[#164624] border border-[#164624] hover:bg-[#164624] hover:text-white transition-colors"
+            className="inline-flex items-center justify-center px-7 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-[#741C32] border border-[#741C32] hover:bg-[#741C32] hover:text-white transition-colors"
           >
             School Leadership & Faculty
           </Link>

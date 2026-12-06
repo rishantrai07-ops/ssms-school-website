@@ -7,7 +7,7 @@ export default function Stats() {
   ];
 
   return (
-    <section className="bg-[#1a5c2a] text-white py-20">
+    <section className="bg-[#741C32] text-white py-20">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           {stats.map((stat) => (

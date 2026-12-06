@@ -87,11 +87,11 @@ export default function FAQPage() {
 
             <div className="text-center mb-8">
 
-              <span className="uppercase tracking-[0.3em] text-[#1a5c2a] text-sm font-semibold">
+              <span className="uppercase tracking-[0.3em] text-[#741C32] text-sm font-semibold">
                 Help Center
               </span>
 
-              <h2 className="text-4xl font-bold text-[#1a5c2a] mt-4">
+              <h2 className="text-4xl font-bold text-[#741C32] mt-4">
                 How Can We Help You?
               </h2>
 
@@ -112,7 +112,7 @@ export default function FAQPage() {
                 placeholder="Search FAQs..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                className="w-full border rounded-2xl p-5 text-lg focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+                className="w-full border rounded-2xl p-5 text-lg focus:outline-none focus:ring-2 focus:ring-[#741C32]"
               />
 
             </div>
@@ -135,7 +135,7 @@ export default function FAQPage() {
                 className={`px-6 py-3 rounded-full font-semibold transition
                 ${
                   activeCategory === category
-                    ? "bg-[#1a5c2a] text-white"
+                    ? "bg-[#741C32] text-white"
                     : "bg-gray-100 hover:bg-gray-200"
                 }`}
               >
@@ -161,7 +161,7 @@ export default function FAQPage() {
                   🔍
                 </div>
 
-                <h3 className="text-2xl font-bold text-[#1a5c2a]">
+                <h3 className="text-2xl font-bold text-[#741C32]">
                   No FAQs Found
                 </h3>
 
@@ -191,7 +191,7 @@ export default function FAQPage() {
 
                     <div>
 
-                      <span className="text-sm uppercase tracking-wider text-[#1a5c2a] font-semibold">
+                      <span className="text-sm uppercase tracking-wider text-[#741C32] font-semibold">
                         {faq.category}
                       </span>
 
@@ -201,7 +201,7 @@ export default function FAQPage() {
 
                     </div>
 
-                    <div className="text-3xl text-[#1a5c2a]">
+                    <div className="text-3xl text-[#741C32]">
 
                       {openQuestion === faq.id ? "−" : "+"}
 
@@ -234,7 +234,7 @@ export default function FAQPage() {
 
         <section>
 
-          <div className="bg-gradient-to-r from-[#1a5c2a] to-[#0f3a19] rounded-3xl p-12 text-center text-white">
+          <div className="bg-gradient-to-r from-[#741C32] to-[#0f3a19] rounded-3xl p-12 text-center text-white">
 
             <div className="text-6xl mb-6">
               💬

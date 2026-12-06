@@ -100,10 +100,10 @@ export default function ContactPage() {
               rel="noopener noreferrer"
               className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 text-center hover:shadow-md transition group"
             >
-              <div className="w-14 h-14 bg-green-50 rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl group-hover:bg-[#1a5c2a] transition-colors">
+              <div className="w-14 h-14 bg-[#F9F2F4] rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl group-hover:bg-[#741C32] transition-colors">
                 📍
               </div>
-              <h3 className="text-lg font-bold mb-2 text-[#1a5c2a]">Address</h3>
+              <h3 className="text-lg font-bold mb-2 text-[#741C32]">Address</h3>
               <p className="text-gray-600 text-sm leading-6">{schoolInfo.address}</p>
             </a>
 
@@ -111,10 +111,10 @@ export default function ContactPage() {
               href={`tel:${schoolInfo.phone.replace(/\s/g, "")}`}
               className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 text-center hover:shadow-md transition group"
             >
-              <div className="w-14 h-14 bg-green-50 rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl group-hover:bg-[#1a5c2a] transition-colors">
+              <div className="w-14 h-14 bg-[#F9F2F4] rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl group-hover:bg-[#741C32] transition-colors">
                 📞
               </div>
-              <h3 className="text-lg font-bold mb-2 text-[#1a5c2a]">Phone</h3>
+              <h3 className="text-lg font-bold mb-2 text-[#741C32]">Phone</h3>
               <p className="text-gray-600 text-sm">{schoolInfo.phone}</p>
             </a>
 
@@ -122,10 +122,10 @@ export default function ContactPage() {
               href={`mailto:${schoolInfo.email}`}
               className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 text-center hover:shadow-md transition group"
             >
-              <div className="w-14 h-14 bg-green-50 rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl group-hover:bg-[#1a5c2a] transition-colors">
+              <div className="w-14 h-14 bg-[#F9F2F4] rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl group-hover:bg-[#741C32] transition-colors">
                 📧
               </div>
-              <h3 className="text-lg font-bold mb-2 text-[#1a5c2a]">Email</h3>
+              <h3 className="text-lg font-bold mb-2 text-[#741C32]">Email</h3>
               <p className="text-gray-600 text-sm break-all">{schoolInfo.email}</p>
             </a>
 
@@ -144,24 +144,24 @@ export default function ContactPage() {
                   <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
                     ✅
                   </div>
-                  <h3 className="text-2xl font-bold text-[#1a5c2a] mb-3">Message Sent!</h3>
+                  <h3 className="text-2xl font-bold text-[#741C32] mb-3">Message Sent!</h3>
                   <p className="text-gray-600 mb-6 leading-7">
                     Thank you for reaching out. We&apos;ll get back to you within 1–2 working days.
                     For urgent enquiries, please call us at{" "}
-                    <a href={`tel:${schoolInfo.phone.replace(/\s/g, "")}`} className="text-[#1a5c2a] font-semibold">
+                    <a href={`tel:${schoolInfo.phone.replace(/\s/g, "")}`} className="text-[#741C32] font-semibold">
                       {schoolInfo.phone}
                     </a>.
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}
-                    className="text-[#1a5c2a] font-semibold hover:underline"
+                    className="text-[#741C32] font-semibold hover:underline"
                   >
                     Send another message →
                   </button>
                 </div>
               ) : (
                 <>
-                  <h2 className="text-3xl font-bold mb-2 text-[#1a5c2a]">Send a Message</h2>
+                  <h2 className="text-3xl font-bold mb-2 text-[#741C32]">Send a Message</h2>
                   <p className="text-gray-500 mb-8 text-sm">Fields marked with <span className="text-red-500">*</span> are required.</p>
 
                   {error && (
@@ -184,7 +184,7 @@ export default function ContactPage() {
                           value={formData.name}
                           onChange={handleChange}
                           placeholder="Your full name"
-                          className="w-full border border-gray-300 p-3.5 rounded-xl text-sm focus:outline-none focus:border-[#1a5c2a] focus:ring-2 focus:ring-[#1a5c2a]/20"
+                          className="w-full border border-gray-300 p-3.5 rounded-xl text-sm focus:outline-none focus:border-[#741C32] focus:ring-2 focus:ring-[#741C32]/20"
                           required
                           maxLength={100}
                         />
@@ -201,7 +201,7 @@ export default function ContactPage() {
                           value={formData.email}
                           onChange={handleChange}
                           placeholder="your@email.com"
-                          className="w-full border border-gray-300 p-3.5 rounded-xl text-sm focus:outline-none focus:border-[#1a5c2a] focus:ring-2 focus:ring-[#1a5c2a]/20"
+                          className="w-full border border-gray-300 p-3.5 rounded-xl text-sm focus:outline-none focus:border-[#741C32] focus:ring-2 focus:ring-[#741C32]/20"
                           required
                         />
                       </div>
@@ -219,7 +219,7 @@ export default function ContactPage() {
                           value={formData.phone}
                           onChange={handleChange}
                           placeholder="+91 XXXXX XXXXX"
-                          className="w-full border border-gray-300 p-3.5 rounded-xl text-sm focus:outline-none focus:border-[#1a5c2a] focus:ring-2 focus:ring-[#1a5c2a]/20"
+                          className="w-full border border-gray-300 p-3.5 rounded-xl text-sm focus:outline-none focus:border-[#741C32] focus:ring-2 focus:ring-[#741C32]/20"
                           maxLength={15}
                         />
                       </div>
@@ -233,7 +233,7 @@ export default function ContactPage() {
                           name="subject"
                           value={formData.subject}
                           onChange={handleChange}
-                          className="w-full border border-gray-300 p-3.5 rounded-xl text-sm focus:outline-none focus:border-[#1a5c2a] focus:ring-2 focus:ring-[#1a5c2a]/20 bg-white"
+                          className="w-full border border-gray-300 p-3.5 rounded-xl text-sm focus:outline-none focus:border-[#741C32] focus:ring-2 focus:ring-[#741C32]/20 bg-white"
                           required
                         >
                           <option value="">Select a subject</option>
@@ -259,7 +259,7 @@ export default function ContactPage() {
                         value={formData.message}
                         onChange={handleChange}
                         placeholder="Please describe your enquiry in detail..."
-                        className="w-full border border-gray-300 p-3.5 rounded-xl text-sm focus:outline-none focus:border-[#1a5c2a] focus:ring-2 focus:ring-[#1a5c2a]/20 resize-none"
+                        className="w-full border border-gray-300 p-3.5 rounded-xl text-sm focus:outline-none focus:border-[#741C32] focus:ring-2 focus:ring-[#741C32]/20 resize-none"
                         required
                         maxLength={2000}
                       />
@@ -273,7 +273,7 @@ export default function ContactPage() {
                       By submitting this form, you consent to Sunshine Model School using your contact
                       details to respond to your enquiry. Your information will not be shared with
                       third parties.{" "}
-                      <Link href="/about" className="text-[#1a5c2a] hover:underline">
+                      <Link href="/about" className="text-[#741C32] hover:underline">
                         Learn more
                       </Link>.
                     </p>
@@ -281,7 +281,7 @@ export default function ContactPage() {
                     <button
                       type="submit"
                       disabled={loading}
-                      className="w-full sm:w-auto bg-[#1a5c2a] text-white px-10 py-4 rounded-xl font-semibold hover:bg-[#0f3a19] transition disabled:opacity-60 disabled:cursor-not-allowed flex items-center gap-3 justify-center text-sm"
+                      className="w-full sm:w-auto bg-[#741C32] text-white px-10 py-4 rounded-xl font-semibold hover:bg-[#0f3a19] transition disabled:opacity-60 disabled:cursor-not-allowed flex items-center gap-3 justify-center text-sm"
                     >
                       {loading && (
                         <span className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
@@ -296,7 +296,7 @@ export default function ContactPage() {
             </div>
 
             {/* Office Hours */}
-            <div className="bg-[#1a5c2a] text-white rounded-2xl p-8">
+            <div className="bg-[#741C32] text-white rounded-2xl p-8">
               <h2 className="text-2xl font-bold mb-6">Office Hours</h2>
 
               <div className="space-y-5">
@@ -361,7 +361,7 @@ export default function ContactPage() {
         {/* Map */}
         <section>
           <div className="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
-            <h2 className="text-3xl font-bold text-center mb-8 text-[#1a5c2a]">Find Us</h2>
+            <h2 className="text-3xl font-bold text-center mb-8 text-[#741C32]">Find Us</h2>
             <div className="overflow-hidden rounded-xl shadow">
               <iframe
                 src="https://maps.google.com/maps?q=Sunshine%20Model%20School%20Hatipotha%20Bazaar%20Alipurduar%20West%20Bengal%20736201&t=&z=15&ie=UTF8&iwloc=&output=embed"
@@ -378,7 +378,7 @@ export default function ContactPage() {
                 href={schoolInfo.googleMapsLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block bg-[#1a5c2a] text-white px-8 py-3.5 rounded-xl font-semibold hover:bg-[#0f3a19] transition text-sm"
+                className="inline-block bg-[#741C32] text-white px-8 py-3.5 rounded-xl font-semibold hover:bg-[#0f3a19] transition text-sm"
               >
                 📍 Get Directions on Google Maps
               </a>

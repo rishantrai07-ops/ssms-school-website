@@ -37,13 +37,13 @@ export default function LoginPage() {
   }
 
   return (
-    <main className="relative min-h-screen overflow-hidden bg-gradient-to-br from-[#0a2f14] via-[#1a5c2a] to-[#071a0a]">
+    <main className="relative min-h-screen overflow-hidden bg-gradient-to-br from-[#0a2f14] via-[#741C32] to-[#071a0a]">
 
       {/* Decorative Background */}
 
       <div className="absolute -top-32 -left-32 h-96 w-96 rounded-full bg-white/10 blur-3xl" />
 
-      <div className="absolute -bottom-32 -right-32 h-96 w-96 rounded-full bg-yellow-400/10 blur-3xl" />
+      <div className="absolute -bottom-32 -right-32 h-96 w-96 rounded-full bg-[#234A78]/20 blur-3xl" />
 
       <div className="relative z-10 min-h-screen flex items-center justify-center px-5 py-12">
 
@@ -53,7 +53,7 @@ export default function LoginPage() {
 
             {/* School Information */}
 
-            <section className="hidden lg:flex min-h-[650px] flex-col justify-between bg-[#1a5c2a] p-12 text-white">
+            <section className="hidden lg:flex min-h-[650px] flex-col justify-between bg-[#741C32] p-12 text-white">
 
               <div>
 
@@ -87,7 +87,7 @@ export default function LoginPage() {
 
                 <div className="mt-24">
 
-                  <p className="text-sm font-semibold uppercase tracking-[0.3em] text-yellow-300">
+                  <p className="text-sm font-semibold uppercase tracking-[0.3em] text-white/80">
                     Administration Portal
                   </p>
 
@@ -140,13 +140,13 @@ export default function LoginPage() {
 
                   </div>
 
-                  <h2 className="mt-4 text-xl font-bold text-[#1a5c2a]">
+                  <h2 className="mt-4 text-xl font-bold text-[#741C32]">
                     Sunshine Model School
                   </h2>
 
                 </div>
 
-                <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[#1a5c2a]">
+                <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[#741C32]">
                   Welcome Back
                 </p>
 
@@ -195,7 +195,7 @@ export default function LoginPage() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       autoComplete="email"
-                      className="w-full rounded-xl border border-gray-300 px-4 py-4 outline-none transition focus:border-[#1a5c2a] focus:ring-4 focus:ring-[#1a5c2a]/10"
+                      className="w-full rounded-xl border border-gray-300 px-4 py-4 outline-none transition focus:border-[#741C32] focus:ring-4 focus:ring-[#741C32]/10"
                       required
                     />
 
@@ -221,14 +221,14 @@ export default function LoginPage() {
                         value={password}
                         onChange={(e) => setPassword(e.target.value)}
                         autoComplete="current-password"
-                        className="w-full rounded-xl border border-gray-300 px-4 py-4 pr-20 outline-none transition focus:border-[#1a5c2a] focus:ring-4 focus:ring-[#1a5c2a]/10"
+                        className="w-full rounded-xl border border-gray-300 px-4 py-4 pr-20 outline-none transition focus:border-[#741C32] focus:ring-4 focus:ring-[#741C32]/10"
                         required
                       />
 
                       <button
                         type="button"
                         onClick={() => setShowPassword(!showPassword)}
-                        className="absolute right-4 top-1/2 -translate-y-1/2 text-sm font-semibold text-[#1a5c2a] hover:text-[#0f3a19]"
+                        className="absolute right-4 top-1/2 -translate-y-1/2 text-sm font-semibold text-[#741C32] hover:text-[#0f3a19]"
                       >
                         {showPassword ? "Hide" : "Show"}
                       </button>
@@ -242,7 +242,7 @@ export default function LoginPage() {
                   <button
                     type="submit"
                     disabled={loading}
-                    className="flex w-full items-center justify-center gap-3 rounded-xl bg-[#1a5c2a] py-4 font-semibold text-white transition hover:bg-[#0f3a19] disabled:cursor-not-allowed disabled:opacity-60"
+                    className="flex w-full items-center justify-center gap-3 rounded-xl bg-[#741C32] py-4 font-semibold text-white transition hover:bg-[#0f3a19] disabled:cursor-not-allowed disabled:opacity-60"
                   >
 
                     {loading && (
@@ -261,7 +261,7 @@ export default function LoginPage() {
 
                   <Link
                     href="/"
-                    className="font-semibold text-[#1a5c2a] hover:underline"
+                    className="font-semibold text-[#741C32] hover:underline"
                   >
                     ← Return to School Website
                   </Link>

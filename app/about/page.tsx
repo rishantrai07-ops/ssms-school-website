@@ -17,7 +17,7 @@ export default function AboutPage() {
           <div className="grid lg:grid-cols-12 gap-16 items-center">
             {/* Real Campus Photo Plate */}
             <div className="lg:col-span-6">
-              <div className="relative border border-[#E5DFD5] p-3 bg-[#FAF8F5] shadow-sm">
+              <div className="relative border border-[#E2DDD5] p-3 bg-[#F5F3F0] shadow-sm">
                 <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <Image
                     src="/images/campus1.png"
@@ -29,10 +29,10 @@ export default function AboutPage() {
                   />
                 </div>
                 <div className="pt-3 text-center">
-                  <span className="text-[11px] uppercase tracking-[0.2em] text-[#8C6D23] font-semibold block">
+                  <span className="text-[11px] uppercase tracking-[0.2em] text-[#193659] font-semibold block">
                     Campus Grounds • Hatipotha Bazaar, Alipurduar
                   </span>
-                  <p className="font-serif italic text-xs text-[#5E6660] mt-1">
+                  <p className="font-serif italic text-xs text-[#54626A] mt-1">
                     The permanent home of Sunshine Model School, serving students from early childhood through secondary grades.
                   </p>
                 </div>
@@ -42,17 +42,17 @@ export default function AboutPage() {
             {/* Narrative Column */}
             <div className="lg:col-span-6">
               <div className="inline-flex items-center gap-2 mb-4">
-                <span className="w-6 h-px bg-[#8C6D23]" />
-                <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+                <span className="w-6 h-px bg-[#193659]" />
+                <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                   Founding History • Estd. 2000
                 </span>
               </div>
 
-              <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#164624] leading-tight mb-6">
+              <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#741C32] leading-tight mb-6">
                 Rooted in Community. Dedicated to Enlightenment.
               </h2>
 
-              <div className="space-y-5 text-sm sm:text-base text-[#2D342E] leading-relaxed font-light">
+              <div className="space-y-5 text-sm sm:text-base text-[#263238] leading-relaxed font-light">
                 <p>
                   Sunshine Model School was established in the year 2000 under the auspices of the <strong>Sunshine Educational Society</strong>. Conceived by local educationists and community leaders, the school sought to address a critical need: delivering rigorous, modern, and value-grounded English-medium education to families in and around Hatipotha Bazaar, Alipurduar.
                 </p>
@@ -64,20 +64,20 @@ export default function AboutPage() {
                 </p>
               </div>
 
-              <div className="mt-8 pt-6 border-t border-[#E5DFD5] flex items-center gap-6">
+              <div className="mt-8 pt-6 border-t border-[#E2DDD5] flex items-center gap-6">
                 <div>
-                  <span className="font-serif text-2xl font-bold text-[#164624] block">2000</span>
-                  <span className="text-[11px] uppercase tracking-wider text-[#5E6660]">Founded</span>
+                  <span className="font-serif text-2xl font-bold text-[#741C32] block">2000</span>
+                  <span className="text-[11px] uppercase tracking-wider text-[#54626A]">Founded</span>
                 </div>
-                <span className="text-[#E5DFD5]">•</span>
+                <span className="text-[#E2DDD5]">•</span>
                 <div>
-                  <span className="font-serif text-2xl font-bold text-[#164624] block">400+</span>
-                  <span className="text-[11px] uppercase tracking-wider text-[#5E6660]">Learners</span>
+                  <span className="font-serif text-2xl font-bold text-[#741C32] block">400+</span>
+                  <span className="text-[11px] uppercase tracking-wider text-[#54626A]">Learners</span>
                 </div>
-                <span className="text-[#E5DFD5]">•</span>
+                <span className="text-[#E2DDD5]">•</span>
                 <div>
-                  <span className="font-serif text-2xl font-bold text-[#8C6D23] block">Silver Jubilee</span>
-                  <span className="text-[11px] uppercase tracking-wider text-[#5E6660]">1999–2026</span>
+                  <span className="font-serif text-2xl font-bold text-[#193659] block">Silver Jubilee</span>
+                  <span className="text-[11px] uppercase tracking-wider text-[#54626A]">1999–2026</span>
                 </div>
               </div>
             </div>
@@ -87,8 +87,8 @@ export default function AboutPage() {
         {/* Institutional Pillars: Vision & Mission */}
         <section className="mb-24">
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-[#164624] text-white p-10 lg:p-12 border border-[#0f3319] shadow-sm">
-              <span className="text-xs uppercase tracking-[0.24em] font-medium text-[#D4B763] block mb-4">
+            <div className="bg-[#741C32] text-white p-10 lg:p-12 border border-[#581324] shadow-sm">
+              <span className="text-xs uppercase tracking-[0.24em] font-medium text-[#2E5E96] block mb-4">
                 Our Institutional Purpose
               </span>
               <h3 className="font-serif text-3xl font-bold text-white mb-4">
@@ -99,14 +99,14 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-[#FAF8F5] p-10 lg:p-12 border border-[#E5DFD5] shadow-sm">
-              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23] block mb-4">
+            <div className="bg-[#F5F3F0] p-10 lg:p-12 border border-[#E2DDD5] shadow-sm">
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659] block mb-4">
                 Our Educational Pledge
               </span>
-              <h3 className="font-serif text-3xl font-bold text-[#164624] mb-4">
+              <h3 className="font-serif text-3xl font-bold text-[#741C32] mb-4">
                 Our Mission
               </h3>
-              <p className="text-sm sm:text-base text-[#2D342E] leading-relaxed font-light">
+              <p className="text-sm sm:text-base text-[#263238] leading-relaxed font-light">
                 To provide quality education in a structured, safe, and stimulating environment that emphasizes foundational literacy, scientific inquiry, moral discipline, and individual mentorship for every enrolled child.
               </p>
             </div>
@@ -114,48 +114,48 @@ export default function AboutPage() {
         </section>
 
         {/* Institutional Milestones Timeline */}
-        <section className="mb-24 bg-[#FAF8F5] border border-[#E5DFD5] p-10 lg:p-16">
+        <section className="mb-24 bg-[#F5F3F0] border border-[#E2DDD5] p-10 lg:p-16">
           <div className="max-w-3xl mb-12">
             <div className="inline-flex items-center gap-2 mb-3">
-              <span className="w-6 h-px bg-[#8C6D23]" />
-              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+              <span className="w-6 h-px bg-[#193659]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                 Chronicle of Service
               </span>
             </div>
-            <h2 className="font-serif text-3xl font-bold text-[#164624]">
+            <h2 className="font-serif text-3xl font-bold text-[#741C32]">
               Milestones in Our 25-Year Journey
             </h2>
           </div>
 
-          <div className="space-y-8 border-l-2 border-[#164624] pl-6 ml-3">
+          <div className="space-y-8 border-l-2 border-[#741C32] pl-6 ml-3">
             <div className="relative">
-              <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#164624] border-2 border-white" />
-              <span className="font-serif text-xl font-bold text-[#164624] block">2000 — The Beginning</span>
-              <p className="text-xs sm:text-sm text-[#5E6660] mt-1 leading-relaxed">
+              <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#741C32] border-2 border-white" />
+              <span className="font-serif text-xl font-bold text-[#741C32] block">2000 — The Beginning</span>
+              <p className="text-xs sm:text-sm text-[#54626A] mt-1 leading-relaxed">
                 Establishment of Sunshine Model School in Hatipotha Bazaar, opening classrooms to foundational learners.
               </p>
             </div>
 
             <div className="relative">
-              <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#164624] border-2 border-white" />
-              <span className="font-serif text-xl font-bold text-[#164624] block">2008 — Society Registration</span>
-              <p className="text-xs sm:text-sm text-[#5E6660] mt-1 leading-relaxed">
+              <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#741C32] border-2 border-white" />
+              <span className="font-serif text-xl font-bold text-[#741C32] block">2008 — Society Registration</span>
+              <p className="text-xs sm:text-sm text-[#54626A] mt-1 leading-relaxed">
                 Formal registration of the Sunshine Educational Society, cementing our governance and public charter.
               </p>
             </div>
 
             <div className="relative">
-              <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#164624] border-2 border-white" />
-              <span className="font-serif text-xl font-bold text-[#164624] block">2012 — Managing Committee</span>
-              <p className="text-xs sm:text-sm text-[#5E6660] mt-1 leading-relaxed">
+              <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#741C32] border-2 border-white" />
+              <span className="font-serif text-xl font-bold text-[#741C32] block">2012 — Managing Committee</span>
+              <p className="text-xs sm:text-sm text-[#54626A] mt-1 leading-relaxed">
                 Establishment of the School Managing Committee to steer long-term academic quality and infrastructure growth.
               </p>
             </div>
 
             <div className="relative">
-              <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#8C6D23] border-2 border-white" />
-              <span className="font-serif text-xl font-bold text-[#8C6D23] block">2026 — Silver Jubilee</span>
-              <p className="text-xs sm:text-sm text-[#5E6660] mt-1 leading-relaxed">
+              <span className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#193659] border-2 border-white" />
+              <span className="font-serif text-xl font-bold text-[#193659] block">2026 — Silver Jubilee</span>
+              <p className="text-xs sm:text-sm text-[#54626A] mt-1 leading-relaxed">
                 Celebration of twenty-five years of educational excellence, community partnership, and alumni accomplishment.
               </p>
             </div>
@@ -163,10 +163,10 @@ export default function AboutPage() {
         </section>
 
         {/* Action Link to Leadership */}
-        <div className="text-center pt-8 border-t border-[#E5DFD5]">
+        <div className="text-center pt-8 border-t border-[#E2DDD5]">
           <Link
             href="/faculty"
-            className="inline-flex items-center justify-center px-8 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#164624] hover:bg-[#0f3319] transition-colors"
+            className="inline-flex items-center justify-center px-8 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#741C32] hover:bg-[#581324] transition-colors"
           >
             Meet Our School Leadership & Faculty
           </Link>

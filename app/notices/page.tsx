@@ -54,7 +54,7 @@ export default function NoticesPage() {
             placeholder="Search notices..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="w-full border border-gray-300 rounded-xl px-5 py-4 text-sm outline-none focus:border-[#1a5c2a] focus:ring-2 focus:ring-[#1a5c2a]/20"
+            className="w-full border border-gray-300 rounded-xl px-5 py-4 text-sm outline-none focus:border-[#741C32] focus:ring-2 focus:ring-[#741C32]/20"
           />
         </div>
 
@@ -89,7 +89,7 @@ export default function NoticesPage() {
               >
                 <div className="flex items-start justify-between gap-4 flex-wrap">
                   <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 bg-[#1a5c2a]/10 rounded-xl flex items-center justify-center text-lg flex-shrink-0">
+                    <div className="w-10 h-10 bg-[#741C32]/10 rounded-xl flex items-center justify-center text-lg flex-shrink-0">
                       📌
                     </div>
                     <h2 className="font-bold text-gray-900 text-lg leading-tight">{notice.title}</h2>

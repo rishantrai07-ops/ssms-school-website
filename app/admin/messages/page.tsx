@@ -72,7 +72,7 @@ export default function MessagesAdminPage() {
       {/* Header */}
       <div className="mb-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
-          <p className="text-sm uppercase tracking-widest text-[#1a5c2a] font-semibold">Admin</p>
+          <p className="text-sm uppercase tracking-widest text-[#741C32] font-semibold">Admin</p>
           <h1 className="text-3xl font-bold text-gray-900 mt-1">Contact Messages</h1>
           {unreadCount > 0 && (
             <p className="text-sm text-amber-600 mt-1 font-medium">
@@ -89,12 +89,12 @@ export default function MessagesAdminPage() {
           placeholder="Search by name, email or subject..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          className="flex-1 border border-gray-300 rounded-xl px-4 py-3 text-sm outline-none focus:border-[#1a5c2a] focus:ring-2 focus:ring-[#1a5c2a]/20"
+          className="flex-1 border border-gray-300 rounded-xl px-4 py-3 text-sm outline-none focus:border-[#741C32] focus:ring-2 focus:ring-[#741C32]/20"
         />
         <select
           value={filterStatus}
           onChange={(e) => setFilterStatus(e.target.value)}
-          className="border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white outline-none focus:border-[#1a5c2a]"
+          className="border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white outline-none focus:border-[#741C32]"
         >
           <option value="all">All Messages</option>
           <option value="unread">Unread</option>
@@ -127,14 +127,14 @@ export default function MessagesAdminPage() {
                 <button
                   key={msg.id}
                   onClick={() => updateStatus(msg.id, { status: "read" }).then(() => setSelected(msg))}
-                  className={`w-full text-left bg-white rounded-xl border p-5 hover:border-[#1a5c2a]/30 hover:shadow-sm transition ${
-                    selected?.id === msg.id ? "border-[#1a5c2a] shadow-sm" : "border-gray-100"
+                  className={`w-full text-left bg-white rounded-xl border p-5 hover:border-[#741C32]/30 hover:shadow-sm transition ${
+                    selected?.id === msg.id ? "border-[#741C32] shadow-sm" : "border-gray-100"
                   } ${msg.status === "unread" ? "bg-green-50/30" : ""}`}
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex items-start gap-3 min-w-0">
                       {msg.status === "unread" && (
-                        <span className="w-2 h-2 rounded-full bg-[#1a5c2a] mt-2 flex-shrink-0" />
+                        <span className="w-2 h-2 rounded-full bg-[#741C32] mt-2 flex-shrink-0" />
                       )}
                       <div className="min-w-0">
                         <div className="flex items-center gap-2 flex-wrap">
@@ -213,7 +213,7 @@ export default function MessagesAdminPage() {
                   className={`flex-1 px-4 py-2.5 rounded-xl text-sm font-medium transition disabled:opacity-50 ${
                     selected.is_resolved
                       ? "bg-gray-100 text-gray-700 hover:bg-gray-200"
-                      : "bg-[#1a5c2a] text-white hover:bg-[#0f3a19]"
+                      : "bg-[#741C32] text-white hover:bg-[#0f3a19]"
                   }`}
                 >
                   {selected.is_resolved ? "↩️ Reopen" : "✔️ Mark Resolved"}
@@ -222,7 +222,7 @@ export default function MessagesAdminPage() {
 
               <a
                 href={`mailto:${selected.email}?subject=Re: ${encodeURIComponent(selected.subject)}`}
-                className="mt-3 w-full flex items-center justify-center gap-2 border border-[#1a5c2a] text-[#1a5c2a] px-4 py-2.5 rounded-xl text-sm font-medium hover:bg-green-50 transition"
+                className="mt-3 w-full flex items-center justify-center gap-2 border border-[#741C32] text-[#741C32] px-4 py-2.5 rounded-xl text-sm font-medium hover:bg-green-50 transition"
               >
                 📧 Reply via Email
               </a>
@@ -250,7 +250,7 @@ export default function MessagesAdminPage() {
             <div className="flex gap-3">
               <button
                 onClick={() => updateStatus(selected.id, { is_resolved: !selected.is_resolved })}
-                className="flex-1 bg-[#1a5c2a] text-white py-3 rounded-xl text-sm font-medium"
+                className="flex-1 bg-[#741C32] text-white py-3 rounded-xl text-sm font-medium"
               >
                 {selected.is_resolved ? "Reopen" : "Mark Resolved"}
               </button>

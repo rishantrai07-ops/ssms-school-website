@@ -32,7 +32,7 @@ export default function AdminFacultyPage() {
   return (
     <div className="max-w-5xl mx-auto">
       <div className="mb-8">
-        <p className="text-sm uppercase tracking-widest text-[#1a5c2a] font-semibold">Admin</p>
+        <p className="text-sm uppercase tracking-widest text-[#741C32] font-semibold">Admin</p>
         <h1 className="text-3xl font-bold text-gray-900 mt-1">Faculty Management</h1>
         <p className="text-gray-500 text-sm mt-1">Manage teacher profiles displayed on the Faculty page.</p>
       </div>
@@ -46,7 +46,7 @@ export default function AdminFacultyPage() {
 
       {loading ? (
         <div className="flex justify-center py-12">
-          <div className="w-8 h-8 border-4 border-gray-200 border-t-[#1a5c2a] rounded-full animate-spin" />
+          <div className="w-8 h-8 border-4 border-gray-200 border-t-[#741C32] rounded-full animate-spin" />
         </div>
       ) : faculty.length === 0 ? (
         <div className="bg-white rounded-xl border border-gray-100 p-12 text-center">
@@ -57,7 +57,7 @@ export default function AdminFacultyPage() {
       ) : (
         <div className="bg-white rounded-xl border border-gray-100 shadow-sm overflow-hidden">
           <table className="w-full">
-            <thead className="bg-[#1a5c2a] text-white text-sm">
+            <thead className="bg-[#741C32] text-white text-sm">
               <tr>
                 <th className="p-4 text-left">Name</th>
                 <th className="p-4 text-left">Designation</th>

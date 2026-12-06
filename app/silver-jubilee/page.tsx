@@ -74,9 +74,9 @@ export default function SilverJubileePage() {
       <main className="max-w-7xl mx-auto px-6 py-24 space-y-24">
         {/* Commemorative Hero Banner */}
         <section>
-          <div className="bg-[#164624] border border-[#0f3319] p-10 lg:p-16 text-white text-center relative overflow-hidden shadow-sm">
+          <div className="bg-[#741C32] border border-[#581324] p-10 lg:p-16 text-white text-center relative overflow-hidden shadow-sm">
             <div className="relative max-w-3xl mx-auto z-10">
-              <div className="w-20 h-20 mx-auto mb-6 p-1 rounded-full border border-[#D4B763]/60 bg-white">
+              <div className="w-20 h-20 mx-auto mb-6 p-1 rounded-full border border-[#2E5E96]/60 bg-white">
                 <Image
                   src="/logo.png"
                   alt="Sunshine Model School Crest"
@@ -86,7 +86,7 @@ export default function SilverJubileePage() {
                 />
               </div>
 
-              <div className="inline-flex items-center gap-2 border border-[#D4B763]/50 px-4 py-1.5 mb-6 text-xs uppercase tracking-[0.24em] font-medium text-[#D4B763]">
+              <div className="inline-flex items-center gap-2 border border-[#2E5E96]/50 px-4 py-1.5 mb-6 text-xs uppercase tracking-[0.24em] font-medium text-[#2E5E96]">
                 <span>🥈 25 Years of Educational Service (2000–2026)</span>
               </div>
 
@@ -100,22 +100,22 @@ export default function SilverJubileePage() {
 
               <div className="flex flex-wrap justify-center gap-8 text-center pt-8 border-t border-white/20">
                 <div>
-                  <span className="font-serif text-3xl font-bold text-[#D4B763] block">2000</span>
+                  <span className="font-serif text-3xl font-bold text-[#2E5E96] block">2000</span>
                   <span className="text-[10px] uppercase tracking-widest text-white/70">Founding Year</span>
                 </div>
                 <div className="hidden sm:block text-white/30 text-2xl">•</div>
                 <div>
-                  <span className="font-serif text-3xl font-bold text-[#D4B763] block">25</span>
+                  <span className="font-serif text-3xl font-bold text-[#2E5E96] block">25</span>
                   <span className="text-[10px] uppercase tracking-widest text-white/70">Years of Service</span>
                 </div>
                 <div className="hidden sm:block text-white/30 text-2xl">•</div>
                 <div>
-                  <span className="font-serif text-3xl font-bold text-[#D4B763] block">400+</span>
+                  <span className="font-serif text-3xl font-bold text-[#2E5E96] block">400+</span>
                   <span className="text-[10px] uppercase tracking-widest text-white/70">Enrolled Students</span>
                 </div>
                 <div className="hidden sm:block text-white/30 text-2xl">•</div>
                 <div>
-                  <span className="font-serif text-3xl font-bold text-[#D4B763] block">2026</span>
+                  <span className="font-serif text-3xl font-bold text-[#2E5E96] block">2026</span>
                   <span className="text-[10px] uppercase tracking-widest text-white/70">Silver Jubilee</span>
                 </div>
               </div>
@@ -127,15 +127,15 @@ export default function SilverJubileePage() {
         <section>
           <div className="max-w-3xl mb-12">
             <div className="inline-flex items-center gap-2 mb-3">
-              <span className="w-6 h-px bg-[#8C6D23]" />
-              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+              <span className="w-6 h-px bg-[#193659]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                 Chronicle of Service
               </span>
             </div>
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624]">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#741C32]">
               Milestones Across 25 Years
             </h2>
-            <p className="text-xs sm:text-sm text-[#5E6660] mt-2">
+            <p className="text-xs sm:text-sm text-[#54626A] mt-2">
               The seminal institutional markers that have defined Sunshine Model School from 2000 to 2026.
             </p>
           </div>
@@ -146,27 +146,27 @@ export default function SilverJubileePage() {
                 key={event.year}
                 className={`p-6 lg:p-8 border transition-colors ${
                   event.highlight
-                    ? "bg-[#FAF8F5] border-[#164624]/40 shadow-sm"
-                    : "bg-white border-[#E5DFD5]"
+                    ? "bg-[#F5F3F0] border-[#741C32]/40 shadow-sm"
+                    : "bg-white border-[#E2DDD5]"
                 }`}
               >
                 <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-2">
                   <div className="flex items-center gap-3">
-                    <span className="font-serif text-2xl sm:text-3xl font-bold text-[#164624]">
+                    <span className="font-serif text-2xl sm:text-3xl font-bold text-[#741C32]">
                       {event.year}
                     </span>
-                    <span className="text-[#E5DFD5]">•</span>
-                    <h3 className="font-serif text-xl font-bold text-[#164624]">
+                    <span className="text-[#E2DDD5]">•</span>
+                    <h3 className="font-serif text-xl font-bold text-[#741C32]">
                       {event.title}
                     </h3>
                   </div>
                   {event.highlight && (
-                    <span className="text-[10px] uppercase tracking-[0.18em] font-semibold text-[#8C6D23]">
+                    <span className="text-[10px] uppercase tracking-[0.18em] font-semibold text-[#193659]">
                       Institutional Milestone
                     </span>
                   )}
                 </div>
-                <p className="text-xs sm:text-sm text-[#5E6660] leading-relaxed max-w-3xl">
+                <p className="text-xs sm:text-sm text-[#54626A] leading-relaxed max-w-3xl">
                   {event.desc}
                 </p>
               </div>
@@ -178,15 +178,15 @@ export default function SilverJubileePage() {
         <section>
           <div className="max-w-3xl mb-12">
             <div className="inline-flex items-center gap-2 mb-3">
-              <span className="w-6 h-px bg-[#8C6D23]" />
-              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+              <span className="w-6 h-px bg-[#193659]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                 Commemorative Initiatives
               </span>
             </div>
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624]">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#741C32]">
               Silver Jubilee Retrospective
             </h2>
-            <p className="text-xs sm:text-sm text-[#5E6660] mt-2">
+            <p className="text-xs sm:text-sm text-[#54626A] mt-2">
               Publications, memories, and records celebrating our quarter-century journey.
             </p>
           </div>
@@ -196,18 +196,18 @@ export default function SilverJubileePage() {
               <div
                 key={feature.id}
                 id={feature.id}
-                className="bg-white border border-[#E5DFD5] p-7 flex flex-col justify-between hover:border-[#164624]/40 transition-colors"
+                className="bg-white border border-[#E2DDD5] p-7 flex flex-col justify-between hover:border-[#741C32]/40 transition-colors"
               >
                 <div>
-                  <h3 className="font-serif text-lg font-bold text-[#164624] mb-2">
+                  <h3 className="font-serif text-lg font-bold text-[#741C32] mb-2">
                     {feature.title}
                   </h3>
-                  <p className="text-xs text-[#5E6660] leading-relaxed mb-6">
+                  <p className="text-xs text-[#54626A] leading-relaxed mb-6">
                     {feature.desc}
                   </p>
                 </div>
 
-                <div className="border border-dashed border-[#E5DFD5] p-3 text-center text-[11px] text-[#8C6D23] font-medium bg-[#FAF8F5]">
+                <div className="border border-dashed border-[#E2DDD5] p-3 text-center text-[11px] text-[#193659] font-medium bg-[#F5F3F0]">
                   🌟 Commemorative content unveiling as our Silver Jubilee unfolds
                 </div>
               </div>
@@ -216,18 +216,18 @@ export default function SilverJubileePage() {
         </section>
 
         {/* Founding Memories Invitation Plate */}
-        <section className="bg-[#FAF8F5] border border-[#E5DFD5] p-10 lg:p-14 text-center">
+        <section className="bg-[#F5F3F0] border border-[#E2DDD5] p-10 lg:p-14 text-center">
           <div className="max-w-2xl mx-auto">
-            <h2 className="font-serif text-3xl font-bold text-[#164624] mb-3">
+            <h2 className="font-serif text-3xl font-bold text-[#741C32] mb-3">
               Contribute to the School Archive
             </h2>
-            <p className="text-xs sm:text-sm text-[#5E6660] leading-relaxed mb-8">
+            <p className="text-xs sm:text-sm text-[#54626A] leading-relaxed mb-8">
               We are actively gathering photographs, written recollections, and anecdotes from alumni, former teachers, and founding patrons who were part of our 2000–2026 journey.
             </p>
 
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center px-8 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#164624] hover:bg-[#0f3319] transition-colors"
+              className="inline-flex items-center justify-center px-8 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#741C32] hover:bg-[#581324] transition-colors"
             >
               Share Your Memories with the School
             </Link>

@@ -81,11 +81,11 @@ export default function AdmissionForm() {
 
         <div className="text-center mb-12">
 
-          <span className="uppercase tracking-[0.3em] text-[#1a5c2a] text-sm font-semibold">
+          <span className="uppercase tracking-[0.3em] text-[#741C32] text-sm font-semibold">
             Online Admission Form
           </span>
 
-          <h2 className="text-5xl font-bold text-[#1a5c2a] mt-3">
+          <h2 className="text-5xl font-bold text-[#741C32] mt-3">
             Student Information
           </h2>
 
@@ -96,13 +96,13 @@ export default function AdmissionForm() {
           <div className="mb-12">
 
   <div className="flex justify-between text-sm font-semibold text-gray-500 mb-3">
-    <span className="text-[#1a5c2a]">Student Information</span>
+    <span className="text-[#741C32]">Student Information</span>
     <span>Parent Details</span>
     <span>Declaration</span>
   </div>
 
   <div className="w-full bg-gray-200 rounded-full h-3">
-    <div className="bg-[#1a5c2a] h-3 rounded-full w-1/3"></div>
+    <div className="bg-[#741C32] h-3 rounded-full w-1/3"></div>
   </div>
 
 </div>
@@ -123,7 +123,7 @@ export default function AdmissionForm() {
 
 <div>
 
-  <h3 className="text-3xl font-bold text-[#1a5c2a] mb-8 border-b pb-4">
+  <h3 className="text-3xl font-bold text-[#741C32] mb-8 border-b pb-4">
     👨‍🎓 Student Information
   </h3>
 
@@ -139,7 +139,7 @@ export default function AdmissionForm() {
     name="student_name"
     value={formData.student_name}
     onChange={handleChange}
-    className="w-full rounded-xl border border-gray-300 p-4 focus:border-[#1a5c2a] focus:ring-2 focus:ring-[#1a5c2a]/20 outline-none"
+    className="w-full rounded-xl border border-gray-300 p-4 focus:border-[#741C32] focus:ring-2 focus:ring-[#741C32]/20 outline-none"
     required
   />
 </div>
@@ -154,7 +154,7 @@ export default function AdmissionForm() {
     name="date_of_birth"
     value={formData.date_of_birth}
     onChange={handleChange}
-    className="w-full rounded-xl border border-gray-300 p-4 focus:border-[#1a5c2a] focus:ring-2 focus:ring-[#1a5c2a]/20 outline-none"
+    className="w-full rounded-xl border border-gray-300 p-4 focus:border-[#741C32] focus:ring-2 focus:ring-[#741C32]/20 outline-none"
     required
   />
 </div>
@@ -163,7 +163,7 @@ export default function AdmissionForm() {
       name="gender"
       value={formData.gender}
       onChange={handleChange}
-      className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+      className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
       required
     >
       <option value="">Select Gender</option>
@@ -187,7 +187,7 @@ Aadhar Number
   pattern="[0-9]{12}"
   inputMode="numeric"
   placeholder="12-digit Aadhar Number"
-  className="w-full rounded-xl border border-gray-300 p-4 focus:border-[#1a5c2a] focus:ring-2 focus:ring-[#1a5c2a]/20 outline-none"
+  className="w-full rounded-xl border border-gray-300 p-4 focus:border-[#741C32] focus:ring-2 focus:ring-[#741C32]/20 outline-none"
 />
 
 </div>
@@ -198,14 +198,14 @@ Aadhar Number
       placeholder="Mother Tongue"
       value={formData.mother_tongue}
       onChange={handleChange}
-      className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+      className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
     />
 
     <select
   name="religion"
   value={formData.religion}
   onChange={handleChange}
-  className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+  className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
 >
   <option value="">Select Religion</option>
   <option>Hindu</option>
@@ -221,7 +221,7 @@ Aadhar Number
   name="caste"
   value={formData.caste}
   onChange={handleChange}
-  className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+  className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
   required
 >
   <option value="">Select Category</option>
@@ -235,7 +235,7 @@ Aadhar Number
   name="nationality"
   value={formData.nationality}
   onChange={handleChange}
-  className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+  className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
 >
   <option value="">Select Nationality</option>
   <option>Indian</option>
@@ -248,7 +248,7 @@ Aadhar Number
       placeholder="Identification Mark"
       value={formData.identification_mark}
       onChange={handleChange}
-      className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+      className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
     />
 
     <input
@@ -257,13 +257,13 @@ Aadhar Number
       placeholder="Previous School"
       value={formData.previous_school}
       onChange={handleChange}
-      className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+      className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
     />
     <select
     name="applying_class"
     value={formData.applying_class}
     onChange={handleChange}
-    className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+    className="border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
     required
     >
         <option value="">Select Class</option>
@@ -286,7 +286,7 @@ Aadhar Number
       value={formData.address}
       onChange={handleChange}
       rows={4}
-      className="md:col-span-2 border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+      className="md:col-span-2 border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
     />
 
     <div className="md:col-span-2">
@@ -299,7 +299,7 @@ Aadhar Number
         placeholder="parent@email.com"
         value={formData.email}
         onChange={handleChange}
-        className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+        className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
       />
     </div>
 
@@ -313,7 +313,7 @@ Aadhar Number
         value={formData.additional_info}
         onChange={handleChange}
         rows={3}
-        className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+        className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
       />
     </div>
 
@@ -324,7 +324,7 @@ Aadhar Number
 
 <div>
 
-  <h3 className="text-3xl font-bold text-[#1a5c2a] mb-8 border-b pb-4">
+  <h3 className="text-3xl font-bold text-[#741C32] mb-8 border-b pb-4">
     Parent / Guardian Information
   </h3>
 
@@ -334,7 +334,7 @@ Aadhar Number
 
     <div className="bg-gray-50 rounded-2xl p-6 border">
 
-      <h4 className="text-2xl font-semibold text-[#1a5c2a] mb-6">
+      <h4 className="text-2xl font-semibold text-[#741C32] mb-6">
         👨 Father's Details
       </h4>
 
@@ -346,7 +346,7 @@ Aadhar Number
           placeholder="Father's Name *"
           value={formData.father_name}
           onChange={handleChange}
-          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
           required
         />
 
@@ -356,7 +356,7 @@ Aadhar Number
           placeholder="Occupation"
           value={formData.father_occupation}
           onChange={handleChange}
-          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
         />
 
         <input
@@ -368,7 +368,7 @@ inputMode="numeric"
           placeholder="Mobile Number"
           value={formData.father_mobile}
           onChange={handleChange}
-          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
           required
         />
 
@@ -379,7 +379,7 @@ inputMode="numeric"
           value={formData.father_whatsapp}
           onChange={handleChange}
           maxLength={10}
-          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
         />
 
       </div>
@@ -390,7 +390,7 @@ inputMode="numeric"
 
     <div className="bg-gray-50 rounded-2xl p-6 border">
 
-      <h4 className="text-2xl font-semibold text-[#1a5c2a] mb-6">
+      <h4 className="text-2xl font-semibold text-[#741C32] mb-6">
         👩 Mother's Details
       </h4>
 
@@ -402,7 +402,7 @@ inputMode="numeric"
           placeholder="Mother's Name *"
           value={formData.mother_name}
           onChange={handleChange}
-          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
           required
         />
 
@@ -412,7 +412,7 @@ inputMode="numeric"
           placeholder="Occupation"
           value={formData.mother_occupation}
           onChange={handleChange}
-          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
         />
 
         <input
@@ -422,7 +422,7 @@ inputMode="numeric"
           value={formData.mother_mobile}
           onChange={handleChange}
           maxLength={10}
-          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
           required
         />
 
@@ -433,7 +433,7 @@ inputMode="numeric"
           value={formData.mother_whatsapp}
           onChange={handleChange}
           maxLength={10}
-          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#1a5c2a]"
+          className="w-full border rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-[#741C32]"
         />
 
       </div>
@@ -447,7 +447,7 @@ inputMode="numeric"
 
 <div className="bg-yellow-50 border border-yellow-300 rounded-2xl p-8">
 
-  <h3 className="text-3xl font-bold text-[#1a5c2a] mb-6">
+  <h3 className="text-3xl font-bold text-[#741C32] mb-6">
     📜 Declaration & Privacy Notice
   </h3>
 
@@ -462,7 +462,7 @@ inputMode="numeric"
     <input
       type="checkbox"
       required
-      className="mt-1 w-5 h-5 accent-[#1a5c2a]"
+      className="mt-1 w-5 h-5 accent-[#741C32]"
     />
 
     <span className="text-gray-700 leading-7 text-sm">
@@ -482,7 +482,7 @@ inputMode="numeric"
 
   <button
     type="button"
-    className="border-2 border-[#1a5c2a] text-[#1a5c2a] px-8 py-4 rounded-xl font-semibold hover:bg-[#1a5c2a] hover:text-white transition"
+    className="border-2 border-[#741C32] text-[#741C32] px-8 py-4 rounded-xl font-semibold hover:bg-[#741C32] hover:text-white transition"
   >
     📄 Download Filled Form
   </button>
@@ -490,7 +490,7 @@ inputMode="numeric"
   <button
     type="submit"
     disabled={loading}
-    className="bg-[#1a5c2a] text-white px-10 py-4 rounded-xl font-semibold hover:bg-[#0f3a19] transition disabled:opacity-50"
+    className="bg-[#741C32] text-white px-10 py-4 rounded-xl font-semibold hover:bg-[#0f3a19] transition disabled:opacity-50"
   >
     {loading ? "Submitting..." : "Submit Application"}
   </button>

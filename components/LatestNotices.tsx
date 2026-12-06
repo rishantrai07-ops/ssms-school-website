@@ -40,7 +40,7 @@ export default function LatestNotices() {
 
         {/* Section Heading */}
         <div className="text-center mb-14">
-          <p className="uppercase tracking-[0.3em] text-[#1a5c2a] text-sm font-semibold">
+          <p className="uppercase tracking-[0.3em] text-[#741C32] text-sm font-semibold">
             Latest Updates
           </p>
 
@@ -76,9 +76,9 @@ export default function LatestNotices() {
             {notices.map((notice) => (
               <div
                 key={notice.id}
-                className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 p-7 border-t-4 border-[#1a5c2a]"
+                className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 p-7 border-t-4 border-[#741C32]"
               >
-                <span className="inline-block bg-[#1a5c2a] text-white text-xs font-semibold px-3 py-1 rounded-full mb-5">
+                <span className="inline-block bg-[#741C32] text-white text-xs font-semibold px-3 py-1 rounded-full mb-5">
                   📢 Notice
                 </span>
 

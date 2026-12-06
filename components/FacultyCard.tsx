@@ -15,7 +15,7 @@ interface FacultyCardProps {
 export default function FacultyCard({ faculty }: FacultyCardProps) {
   return (
     <div className="bg-white rounded-3xl shadow-lg hover:shadow-2xl transition overflow-hidden border">
-      <div className="h-72 bg-gradient-to-br from-[#1a5c2a] to-[#0f3a19] flex items-center justify-center">
+      <div className="h-72 bg-gradient-to-br from-[#741C32] to-[#0f3a19] flex items-center justify-center">
         {faculty.photo ? (
           <img
             src={faculty.photo}
@@ -28,7 +28,7 @@ export default function FacultyCard({ faculty }: FacultyCardProps) {
       </div>
 
       <div className="p-6">
-        <h3 className="text-2xl font-bold text-[#1a5c2a]">
+        <h3 className="text-2xl font-bold text-[#741C32]">
           {faculty.name}
         </h3>
 
@@ -63,7 +63,7 @@ export default function FacultyCard({ faculty }: FacultyCardProps) {
         </div>
 
         <div className="mt-6">
-          <h4 className="font-semibold text-[#1a5c2a] mb-2">
+          <h4 className="font-semibold text-[#741C32] mb-2">
             About
           </h4>
 

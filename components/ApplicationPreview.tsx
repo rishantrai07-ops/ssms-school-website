@@ -13,7 +13,7 @@ export default function ApplicationPreview() {
 
           <div className="p-10">
 
-            <span className="inline-block bg-yellow-400 text-black px-4 py-2 rounded-full font-semibold mb-5">
+            <span className="inline-block bg-[#234A78] text-white px-4 py-2 rounded-full font-semibold mb-5">
               📄 Official Admission Form
             </span>
 

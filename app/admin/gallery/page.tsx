@@ -175,7 +175,7 @@ export default function GalleryAdminPage() {
 
           <button
             type="submit"
-            className="bg-[#1a5c2a] text-white px-6 py-3 rounded-lg hover:bg-[#0f3a19] transition"
+            className="bg-[#741C32] text-white px-6 py-3 rounded-lg hover:bg-[#0f3a19] transition"
           >
             Upload Image
           </button>

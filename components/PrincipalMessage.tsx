@@ -2,14 +2,14 @@ import Image from "next/image";
 
 export default function PrincipalMessage() {
   return (
-    <section className="py-24 bg-white border-b border-[#E5DFD5]">
+    <section className="py-24 bg-white border-b border-[#E2DDD5]">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="bg-[#FAF8F5] border border-[#E5DFD5] shadow-sm">
+        <div className="bg-[#F5F3F0] border border-[#E2DDD5] shadow-sm">
           <div className="grid lg:grid-cols-12">
             {/* Left Column: Portrait Plate */}
-            <div className="lg:col-span-5 bg-[#164624] text-white p-10 lg:p-14 flex flex-col justify-between">
+            <div className="lg:col-span-5 bg-[#741C32] text-white p-10 lg:p-14 flex flex-col justify-between">
               <div>
-                <span className="text-xs uppercase tracking-[0.24em] font-medium text-[#D4B763] block mb-6">
+                <span className="text-xs uppercase tracking-[0.24em] font-medium text-[#2E5E96] block mb-6">
                   School Leadership
                 </span>
                 <div className="relative aspect-[3/4] w-full max-w-sm mx-auto overflow-hidden border border-white/20 shadow-lg">
@@ -28,7 +28,7 @@ export default function PrincipalMessage() {
                 <h3 className="font-serif text-2xl font-bold tracking-tight text-white">
                   Mr. Basant Rai
                 </h3>
-                <p className="text-xs uppercase tracking-[0.16em] text-[#D4B763] mt-1 font-medium">
+                <p className="text-xs uppercase tracking-[0.16em] text-[#2E5E96] mt-1 font-medium">
                   Principal, Sunshine Model School
                 </p>
                 <p className="text-xs text-white/60 mt-1 font-light">
@@ -41,22 +41,22 @@ export default function PrincipalMessage() {
             <div className="lg:col-span-7 p-10 lg:p-16 flex flex-col justify-between">
               <div>
                 <div className="inline-flex items-center gap-2 mb-4">
-                  <span className="w-6 h-px bg-[#8C6D23]" />
-                  <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+                  <span className="w-6 h-px bg-[#193659]" />
+                  <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                     Head of School Statement
                   </span>
                 </div>
 
-                <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624] leading-tight mb-8">
+                <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#741C32] leading-tight mb-8">
                   A Message from the Principal
                 </h2>
 
-                <div className="font-serif text-5xl text-[#B8973D]/60 leading-none select-none mb-3">
+                <div className="font-serif text-5xl text-[#234A78]/60 leading-none select-none mb-3">
                   “
                 </div>
 
-                <div className="space-y-4 text-sm sm:text-base text-[#2D342E] leading-relaxed font-light">
-                  <p className="font-medium text-[#164624]">
+                <div className="space-y-4 text-sm sm:text-base text-[#263238] leading-relaxed font-light">
+                  <p className="font-medium text-[#741C32]">
                     Dear Parents, Students, Alumni and Well-Wishers,
                   </p>
                   <p>
@@ -72,17 +72,17 @@ export default function PrincipalMessage() {
               </div>
 
               {/* Signature Block */}
-              <div className="pt-8 border-t border-[#E5DFD5] mt-8 flex items-center justify-between">
+              <div className="pt-8 border-t border-[#E2DDD5] mt-8 flex items-center justify-between">
                 <div>
-                  <p className="font-serif text-lg font-bold text-[#164624]">
+                  <p className="font-serif text-lg font-bold text-[#741C32]">
                     Basant Rai
                   </p>
-                  <p className="text-xs uppercase tracking-wider text-[#5E6660]">
+                  <p className="text-xs uppercase tracking-wider text-[#54626A]">
                     Principal & Head of School
                   </p>
                 </div>
 
-                <div className="flex items-center gap-2 text-xs uppercase tracking-widest text-[#8C6D23] font-semibold">
+                <div className="flex items-center gap-2 text-xs uppercase tracking-widest text-[#193659] font-semibold">
                   <span>Silver Jubilee</span>
                   <span className="text-gray-300">•</span>
                   <span>2000–2026</span>

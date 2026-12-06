@@ -42,17 +42,17 @@ export default function StudentLifePage() {
         <section className="grid lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6">
             <div className="inline-flex items-center gap-2 mb-4">
-              <span className="w-6 h-px bg-[#8C6D23]" />
-              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+              <span className="w-6 h-px bg-[#193659]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                 Beyond the Classroom
               </span>
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#164624] leading-tight mb-6">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#741C32] leading-tight mb-6">
               Nurturing Composure, Teamwork, and Creative Spirit.
             </h2>
 
-            <div className="space-y-4 text-sm sm:text-base text-[#2D342E] leading-relaxed font-light">
+            <div className="space-y-4 text-sm sm:text-base text-[#263238] leading-relaxed font-light">
               <p>
                 At Sunshine Model School, learning thrives in the field, on the debate podium, in the garden, and on the assembly stage. We believe that co-curricular participation is not an optional diversion, but a fundamental component of character formation.
               </p>
@@ -63,7 +63,7 @@ export default function StudentLifePage() {
           </div>
 
           <div className="lg:col-span-6 grid sm:grid-cols-2 gap-4">
-            <div className="border border-[#E5DFD5] p-2 bg-[#FAF8F5] shadow-sm">
+            <div className="border border-[#E2DDD5] p-2 bg-[#F5F3F0] shadow-sm">
               <div className="relative aspect-[4/3] w-full overflow-hidden">
                 <Image
                   src="/images/campus3.png"
@@ -73,12 +73,12 @@ export default function StudentLifePage() {
                   className="object-cover"
                 />
               </div>
-              <p className="text-[11px] font-serif italic text-center text-[#5E6660] mt-2">
+              <p className="text-[11px] font-serif italic text-center text-[#54626A] mt-2">
                 Morning assemblies and student fellowship.
               </p>
             </div>
 
-            <div className="border border-[#E5DFD5] p-2 bg-[#FAF8F5] shadow-sm">
+            <div className="border border-[#E2DDD5] p-2 bg-[#F5F3F0] shadow-sm">
               <div className="relative aspect-[4/3] w-full overflow-hidden">
                 <Image
                   src="/images/campus4.png"
@@ -88,7 +88,7 @@ export default function StudentLifePage() {
                   className="object-cover"
                 />
               </div>
-              <p className="text-[11px] font-serif italic text-center text-[#5E6660] mt-2">
+              <p className="text-[11px] font-serif italic text-center text-[#54626A] mt-2">
                 Outdoor sporting activities and games.
               </p>
             </div>
@@ -96,26 +96,26 @@ export default function StudentLifePage() {
         </section>
 
         {/* Section 1: Athletics & Physical Education */}
-        <section className="bg-white border border-[#E5DFD5] p-8 lg:p-12 shadow-sm">
+        <section className="bg-white border border-[#E2DDD5] p-8 lg:p-12 shadow-sm">
           <div className="max-w-3xl mb-8">
-            <span className="text-xs uppercase tracking-[0.2em] font-semibold text-[#8C6D23] block mb-2">
+            <span className="text-xs uppercase tracking-[0.2em] font-semibold text-[#193659] block mb-2">
               Discipline & Fitness
             </span>
-            <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#164624]">
+            <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#741C32]">
               Sports, Games & Physical Education
             </h3>
-            <p className="text-xs sm:text-sm text-[#5E6660] mt-2">
+            <p className="text-xs sm:text-sm text-[#54626A] mt-2">
               Encouraging physical stamina, sportsmanship, and lifelong fitness habits through structured coaching and competition.
             </p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-6">
             {sportsItems.map((item) => (
-              <div key={item.name} className="border-t-2 border-[#164624] pt-4">
-                <h4 className="font-serif text-lg font-bold text-[#164624] mb-2">
+              <div key={item.name} className="border-t-2 border-[#741C32] pt-4">
+                <h4 className="font-serif text-lg font-bold text-[#741C32] mb-2">
                   {item.name}
                 </h4>
-                <p className="text-xs text-[#5E6660] leading-relaxed">
+                <p className="text-xs text-[#54626A] leading-relaxed">
                   {item.desc}
                 </p>
               </div>
@@ -124,26 +124,26 @@ export default function StudentLifePage() {
         </section>
 
         {/* Section 2: Oratory & Academic Competitions */}
-        <section className="bg-[#FAF8F5] border border-[#E5DFD5] p-8 lg:p-12 shadow-sm">
+        <section className="bg-[#F5F3F0] border border-[#E2DDD5] p-8 lg:p-12 shadow-sm">
           <div className="max-w-3xl mb-8">
-            <span className="text-xs uppercase tracking-[0.2em] font-semibold text-[#8C6D23] block mb-2">
+            <span className="text-xs uppercase tracking-[0.2em] font-semibold text-[#193659] block mb-2">
               Intellectual Contests
             </span>
-            <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#164624]">
+            <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#741C32]">
               Debate, Elocution & Quizzing
             </h3>
-            <p className="text-xs sm:text-sm text-[#5E6660] mt-2">
+            <p className="text-xs sm:text-sm text-[#54626A] mt-2">
               Sharpening rhetorical composure, articulation, general knowledge, and linguistic precision.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {competitionItems.map((item) => (
-              <div key={item.name} className="bg-white border border-[#E5DFD5] p-5">
-                <h4 className="font-serif text-base font-bold text-[#164624] mb-2">
+              <div key={item.name} className="bg-white border border-[#E2DDD5] p-5">
+                <h4 className="font-serif text-base font-bold text-[#741C32] mb-2">
                   {item.name}
                 </h4>
-                <p className="text-xs text-[#5E6660] leading-relaxed">
+                <p className="text-xs text-[#54626A] leading-relaxed">
                   {item.desc}
                 </p>
               </div>
@@ -152,9 +152,9 @@ export default function StudentLifePage() {
         </section>
 
         {/* Section 3: Eco Club (Mission LiFE) */}
-        <section id="eco" className="bg-[#164624] text-white p-8 lg:p-12 border border-[#0f3319] shadow-sm">
+        <section id="eco" className="bg-[#741C32] text-white p-8 lg:p-12 border border-[#581324] shadow-sm">
           <div className="max-w-3xl mb-8">
-            <span className="text-xs uppercase tracking-[0.2em] font-medium text-[#D4B763] block mb-2">
+            <span className="text-xs uppercase tracking-[0.2em] font-medium text-[#2E5E96] block mb-2">
               Environmental Stewardship
             </span>
             <h3 className="font-serif text-2xl sm:text-3xl font-bold text-white">
@@ -167,8 +167,8 @@ export default function StudentLifePage() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {ecoClubItems.map((item) => (
-              <div key={item.name} className="border border-white/20 p-5 bg-[#0f3319]/50">
-                <h4 className="font-serif text-base font-bold text-[#D4B763] mb-2">
+              <div key={item.name} className="border border-white/20 p-5 bg-[#581324]/50">
+                <h4 className="font-serif text-base font-bold text-[#2E5E96] mb-2">
                   {item.name}
                 </h4>
                 <p className="text-xs text-white/75 leading-relaxed">
@@ -180,26 +180,26 @@ export default function StudentLifePage() {
         </section>
 
         {/* Section 4: Cultural Traditions & Assemblies */}
-        <section className="bg-white border border-[#E5DFD5] p-8 lg:p-12 shadow-sm">
+        <section className="bg-white border border-[#E2DDD5] p-8 lg:p-12 shadow-sm">
           <div className="max-w-3xl mb-8">
-            <span className="text-xs uppercase tracking-[0.2em] font-semibold text-[#8C6D23] block mb-2">
+            <span className="text-xs uppercase tracking-[0.2em] font-semibold text-[#193659] block mb-2">
               Heritage & Observances
             </span>
-            <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#164624]">
+            <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#741C32]">
               Cultural Celebrations & Traditions
             </h3>
-            <p className="text-xs sm:text-sm text-[#5E6660] mt-2">
+            <p className="text-xs sm:text-sm text-[#54626A] mt-2">
               Honouring our national heritage, regional arts, and timeless school customs.
             </p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-6">
             {culturalItems.map((item) => (
-              <div key={item.name} className="border-t-2 border-[#8C6D23] pt-4">
-                <h4 className="font-serif text-lg font-bold text-[#164624] mb-2">
+              <div key={item.name} className="border-t-2 border-[#193659] pt-4">
+                <h4 className="font-serif text-lg font-bold text-[#741C32] mb-2">
                   {item.name}
                 </h4>
-                <p className="text-xs text-[#5E6660] leading-relaxed">
+                <p className="text-xs text-[#54626A] leading-relaxed">
                   {item.desc}
                 </p>
               </div>
@@ -208,10 +208,10 @@ export default function StudentLifePage() {
         </section>
 
         {/* Action Link */}
-        <div className="text-center pt-8 border-t border-[#E5DFD5]">
+        <div className="text-center pt-8 border-t border-[#E2DDD5]">
           <Link
             href="/admissions"
-            className="inline-flex items-center justify-center px-8 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#164624] hover:bg-[#0f3319] transition-colors"
+            className="inline-flex items-center justify-center px-8 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#741C32] hover:bg-[#581324] transition-colors"
           >
             Apply for Admission 2026–27
           </Link>

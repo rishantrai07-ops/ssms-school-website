@@ -12,10 +12,10 @@ export default function FacultyPage() {
 
       <main className="max-w-7xl mx-auto px-6 py-24 space-y-24">
         {/* Principal Profile */}
-        <section className="bg-white border border-[#E5DFD5] shadow-sm">
+        <section className="bg-white border border-[#E2DDD5] shadow-sm">
           <div className="grid lg:grid-cols-12 items-stretch">
             {/* Portrait Plate */}
-            <div className="lg:col-span-5 bg-[#164624] p-8 lg:p-12 flex flex-col justify-center items-center">
+            <div className="lg:col-span-5 bg-[#741C32] p-8 lg:p-12 flex flex-col justify-center items-center">
               <div className="relative aspect-[3/4] w-full max-w-sm overflow-hidden border border-white/20 shadow-md">
                 <Image
                   src="/images/faculty/principal.png"
@@ -31,31 +31,31 @@ export default function FacultyPage() {
             {/* Profile Narrative */}
             <div className="lg:col-span-7 p-8 lg:p-14 flex flex-col justify-center">
               <div className="inline-flex items-center gap-2 mb-3">
-                <span className="w-6 h-px bg-[#8C6D23]" />
-                <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+                <span className="w-6 h-px bg-[#193659]" />
+                <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                   School Leadership
                 </span>
               </div>
 
-              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624] tracking-tight">
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#741C32] tracking-tight">
                 Mr. Basant Rai
               </h2>
 
-              <p className="font-serif italic text-lg text-[#5E6660] mt-1">
+              <p className="font-serif italic text-lg text-[#54626A] mt-1">
                 Principal & Head of School
               </p>
 
-              <div className="mt-4 pb-4 border-b border-[#E5DFD5]">
-                <p className="text-xs uppercase tracking-wider text-[#2D342E]">
+              <div className="mt-4 pb-4 border-b border-[#E2DDD5]">
+                <p className="text-xs uppercase tracking-wider text-[#263238]">
                   <strong>Institutional Service:</strong> 25+ Years at Sunshine Model School (Founding Principal)
                 </p>
               </div>
 
               <div className="mt-6">
-                <h3 className="font-serif text-lg font-bold text-[#164624] mb-3">
+                <h3 className="font-serif text-lg font-bold text-[#741C32] mb-3">
                   Philosophy & Guidance
                 </h3>
-                <blockquote className="text-xs sm:text-sm text-[#2D342E] leading-relaxed italic font-light border-l-2 border-[#164624] pl-4">
+                <blockquote className="text-xs sm:text-sm text-[#263238] leading-relaxed italic font-light border-l-2 border-[#741C32] pl-4">
                   “At Sunshine Model School, we are committed to nurturing knowledge, character, confidence, and creativity. Our aim is to provide every student with a supportive learning environment that inspires them to achieve their full potential.”
                 </blockquote>
               </div>
@@ -64,44 +64,44 @@ export default function FacultyPage() {
         </section>
 
         {/* Vice Principal Profile */}
-        <section className="bg-white border border-[#E5DFD5] shadow-sm">
+        <section className="bg-white border border-[#E2DDD5] shadow-sm">
           <div className="grid lg:grid-cols-12 items-stretch">
             {/* Profile Narrative */}
             <div className="lg:col-span-7 p-8 lg:p-14 flex flex-col justify-center order-2 lg:order-1">
               <div className="inline-flex items-center gap-2 mb-3">
-                <span className="w-6 h-px bg-[#8C6D23]" />
-                <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+                <span className="w-6 h-px bg-[#193659]" />
+                <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                   Academic Leadership
                 </span>
               </div>
 
-              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624] tracking-tight">
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#741C32] tracking-tight">
                 Mr. Santosh Sawra
               </h2>
 
-              <p className="font-serif italic text-lg text-[#5E6660] mt-1">
+              <p className="font-serif italic text-lg text-[#54626A] mt-1">
                 Vice Principal
               </p>
 
-              <div className="mt-4 pb-4 border-b border-[#E5DFD5]">
-                <p className="text-xs uppercase tracking-wider text-[#2D342E]">
+              <div className="mt-4 pb-4 border-b border-[#E2DDD5]">
+                <p className="text-xs uppercase tracking-wider text-[#263238]">
                   <strong>Institutional Service:</strong> 15+ Years in Academic Administration
                 </p>
               </div>
 
               <div className="mt-6">
-                <h3 className="font-serif text-lg font-bold text-[#164624] mb-3">
+                <h3 className="font-serif text-lg font-bold text-[#741C32] mb-3">
                   Academic Focus & Mentorship
                 </h3>
-                <blockquote className="text-xs sm:text-sm text-[#2D342E] leading-relaxed italic font-light border-l-2 border-[#164624] pl-4">
+                <blockquote className="text-xs sm:text-sm text-[#263238] leading-relaxed italic font-light border-l-2 border-[#741C32] pl-4">
                   “We strive to make learning engaging, meaningful, and inclusive. Through academic excellence, discipline, and individual guidance, we encourage every student to grow into a confident, responsible, and compassionate individual.”
                 </blockquote>
               </div>
             </div>
 
             {/* Portrait Plate */}
-            <div className="lg:col-span-5 bg-[#FAF8F5] p-8 lg:p-12 flex flex-col justify-center items-center order-1 lg:order-2 border-l border-[#E5DFD5]">
-              <div className="relative aspect-[3/4] w-full max-w-sm overflow-hidden border border-[#E5DFD5] shadow-md bg-white">
+            <div className="lg:col-span-5 bg-[#F5F3F0] p-8 lg:p-12 flex flex-col justify-center items-center order-1 lg:order-2 border-l border-[#E2DDD5]">
+              <div className="relative aspect-[3/4] w-full max-w-sm overflow-hidden border border-[#E2DDD5] shadow-md bg-white">
                 <Image
                   src="/images/faculty/vice-principal.png"
                   alt="Vice Principal Mr. Santosh Sawra"
@@ -115,24 +115,24 @@ export default function FacultyPage() {
         </section>
 
         {/* Full Faculty Group Photo Plate */}
-        <section className="bg-[#FAF8F5] border border-[#E5DFD5] p-8 lg:p-14">
+        <section className="bg-[#F5F3F0] border border-[#E2DDD5] p-8 lg:p-14">
           <div className="max-w-3xl mx-auto text-center mb-10">
             <div className="inline-flex items-center gap-2 mb-3">
-              <span className="w-6 h-px bg-[#8C6D23]" />
-              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+              <span className="w-6 h-px bg-[#193659]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                 The Teaching Fraternity
               </span>
-              <span className="w-6 h-px bg-[#8C6D23]" />
+              <span className="w-6 h-px bg-[#193659]" />
             </div>
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#164624]">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#741C32]">
               Our Complete Faculty
             </h2>
-            <p className="text-xs sm:text-sm text-[#5E6660] mt-2">
+            <p className="text-xs sm:text-sm text-[#54626A] mt-2">
               Our multidisciplinary team of educators across primary, middle, language, and science departments.
             </p>
           </div>
 
-          <div className="relative border border-[#E5DFD5] p-3 bg-white shadow-sm">
+          <div className="relative border border-[#E2DDD5] p-3 bg-white shadow-sm">
             <div className="relative w-full aspect-[16/9] overflow-hidden">
               <Image
                 src="/images/faculty/faculty-group-2026.png"
@@ -144,10 +144,10 @@ export default function FacultyPage() {
               />
             </div>
             <div className="pt-4 pb-2 text-center">
-              <p className="font-serif italic text-xs sm:text-sm text-[#2D342E]">
+              <p className="font-serif italic text-xs sm:text-sm text-[#263238]">
                 Official Faculty & Administration Commemorative Photograph — Silver Jubilee Session (2026).
               </p>
-              <p className="text-[11px] text-[#5E6660] mt-1 font-sans">
+              <p className="text-[11px] text-[#54626A] mt-1 font-sans">
                 Dedicated educators guiding students across Pre-Nursery through Secondary classes at Hatipotha Bazaar, Alipurduar.
               </p>
             </div>

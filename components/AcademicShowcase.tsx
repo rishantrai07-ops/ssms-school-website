@@ -21,12 +21,12 @@ const stages = [
 
 export default function AcademicShowcase() {
   return (
-    <section className="py-24 bg-white border-b border-[#E5DFD5]">
+    <section className="py-24 bg-white border-b border-[#E2DDD5]">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid lg:grid-cols-12 gap-16 items-center">
           {/* Photographic Plate - Left Column */}
           <div className="lg:col-span-5">
-            <div className="relative border border-[#E5DFD5] p-3 bg-[#FAF8F5] shadow-sm">
+            <div className="relative border border-[#E2DDD5] p-3 bg-[#F5F3F0] shadow-sm">
               <div className="relative aspect-[4/5] w-full overflow-hidden">
                 <Image
                   src="/images/campus2.png"
@@ -37,7 +37,7 @@ export default function AcademicShowcase() {
                 />
               </div>
               <div className="pt-3 pb-1 text-center">
-                <p className="font-serif italic text-xs text-[#5E6660]">
+                <p className="font-serif italic text-xs text-[#54626A]">
                   Academic instruction and dedicated faculty guidance at Sunshine Model School.
                 </p>
               </div>
@@ -47,17 +47,17 @@ export default function AcademicShowcase() {
           {/* Academic Information - Right Column */}
           <div className="lg:col-span-7">
             <div className="inline-flex items-center gap-2 mb-4">
-              <span className="w-6 h-px bg-[#8C6D23]" />
-              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+              <span className="w-6 h-px bg-[#193659]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                 Academics & Curriculum
               </span>
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#164624] leading-tight mb-6">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#741C32] leading-tight mb-6">
               A Curriculum Designed for Deep Comprehension.
             </h2>
 
-            <p className="text-base text-[#5E6660] leading-relaxed mb-10">
+            <p className="text-base text-[#54626A] leading-relaxed mb-10">
               Sunshine Model School structures its academic continuum around developmental stages, ensuring that students transition seamlessly from foundational play-based exploration to rigorous analytical scholarship.
             </p>
 
@@ -66,33 +66,33 @@ export default function AcademicShowcase() {
               {stages.map((stage, idx) => (
                 <div
                   key={stage.grade}
-                  className="border-t border-[#E5DFD5] pt-5 pb-2"
+                  className="border-t border-[#E2DDD5] pt-5 pb-2"
                 >
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-2">
-                    <h3 className="font-serif text-xl font-bold text-[#164624]">
+                    <h3 className="font-serif text-xl font-bold text-[#741C32]">
                       {stage.grade}
                     </h3>
-                    <span className="text-xs uppercase tracking-wider text-[#8C6D23] font-medium font-sans">
+                    <span className="text-xs uppercase tracking-wider text-[#193659] font-medium font-sans">
                       {stage.classes}
                     </span>
                   </div>
-                  <p className="text-sm text-[#5E6660] leading-relaxed">
+                  <p className="text-sm text-[#54626A] leading-relaxed">
                     {stage.focus}
                   </p>
                 </div>
               ))}
             </div>
 
-            <div className="pt-8 border-t border-[#E5DFD5] mt-8 flex flex-wrap items-center gap-6">
+            <div className="pt-8 border-t border-[#E2DDD5] mt-8 flex flex-wrap items-center gap-6">
               <Link
                 href="/academics"
-                className="inline-flex items-center justify-center px-6 py-3 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#164624] hover:bg-[#0f3319] transition-colors"
+                className="inline-flex items-center justify-center px-6 py-3 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#741C32] hover:bg-[#581324] transition-colors"
               >
                 View Academic Prospectus
               </Link>
               <Link
                 href="/faculty"
-                className="text-xs uppercase tracking-[0.16em] font-semibold text-[#164624] hover:text-[#0f3319] underline underline-offset-4"
+                className="text-xs uppercase tracking-[0.16em] font-semibold text-[#741C32] hover:text-[#581324] underline underline-offset-4"
               >
                 Meet Our Faculty →
               </Link>

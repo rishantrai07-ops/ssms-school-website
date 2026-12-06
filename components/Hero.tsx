@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function Hero() {
   return (
-    <section className="bg-[#0f3319]">
+    <section className="bg-[#581324]">
       {/* ─── Split Editorial Hero ───────────────────────────────────────── */}
       <div className="max-w-[1600px] mx-auto">
         <div className="grid lg:grid-cols-2 min-h-[80vh] lg:min-h-[88vh]">
@@ -19,24 +19,24 @@ export default function Hero() {
               className="object-cover object-center"
             />
             {/* Atmospheric edge scrim toward the text column */}
-            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#0f3319]/60 hidden lg:block" />
+            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#581324]/60 hidden lg:block" />
             {/* Bottom scrim on mobile */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0f3319]/80 via-transparent to-transparent lg:hidden" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#581324]/80 via-transparent to-transparent lg:hidden" />
 
             {/* Caption Badge — lower-left */}
-            <div className="absolute bottom-6 left-6 z-10 hidden lg:flex items-center gap-2 bg-[#164624]/90 backdrop-blur-sm border border-[#D4B763]/30 px-4 py-2">
-              <span className="text-[10px] uppercase tracking-[0.2em] text-[#D4B763] font-medium">
+            <div className="absolute bottom-6 left-6 z-10 hidden lg:flex items-center gap-2 bg-[#741C32]/90 backdrop-blur-sm border border-[#2E5E96]/30 px-4 py-2">
+              <span className="text-[10px] uppercase tracking-[0.2em] text-[#2E5E96] font-medium">
                 📍 Hatipotha Bazaar, Alipurduar, West Bengal
               </span>
             </div>
           </div>
 
           {/* RIGHT COLUMN — Institutional Identity & Content */}
-          <div className="flex flex-col justify-center px-8 py-16 lg:px-14 lg:py-20 bg-[#0f3319]">
+          <div className="flex flex-col justify-center px-8 py-16 lg:px-14 lg:py-20 bg-[#581324]">
             {/* Overline */}
             <div className="inline-flex items-center gap-3 mb-7">
-              <span className="w-8 h-px bg-[#D4B763]" />
-              <span className="text-[11px] uppercase tracking-[0.26em] font-medium text-[#D4B763]">
+              <span className="w-8 h-px bg-[#2E5E96]" />
+              <span className="text-[11px] uppercase tracking-[0.26em] font-medium text-[#2E5E96]">
                 Estd. 2000 · Silver Jubilee 2000–2026
               </span>
             </div>
@@ -60,7 +60,7 @@ export default function Hero() {
             <div className="flex flex-wrap items-center gap-4 mb-12">
               <Link
                 href="/admissions"
-                className="inline-flex items-center justify-center px-7 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#164624] hover:bg-[#1d6033] border border-[#D4B763]/50 transition-all"
+                className="inline-flex items-center justify-center px-7 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold text-white bg-[#741C32] hover:bg-[#1d6033] border border-[#2E5E96]/50 transition-all"
               >
                 Admissions 2026–27
               </Link>
@@ -73,7 +73,7 @@ export default function Hero() {
               </a>
               <Link
                 href="/about"
-                className="text-xs uppercase tracking-[0.14em] font-medium text-[#D4B763] hover:text-white underline underline-offset-4 transition-colors"
+                className="text-xs uppercase tracking-[0.14em] font-medium text-[#2E5E96] hover:text-white underline underline-offset-4 transition-colors"
               >
                 Our 25-Year Story →
               </Link>
@@ -91,7 +91,7 @@ export default function Hero() {
               </div>
 
               <div>
-                <div className="font-serif text-2xl sm:text-3xl font-bold text-[#D4B763] tracking-tight">
+                <div className="font-serif text-2xl sm:text-3xl font-bold text-[#2E5E96] tracking-tight">
                   25 Yrs
                 </div>
                 <div className="text-[10px] uppercase tracking-[0.18em] text-white/50 mt-1">

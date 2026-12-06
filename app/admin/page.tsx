@@ -96,7 +96,7 @@ export default function AdminPage() {
 
           <div>
 
-            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#1a5c2a]">
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#741C32]">
               Administration Portal
             </p>
 
@@ -114,7 +114,7 @@ export default function AdminPage() {
           <Link
             href="/"
             target="_blank"
-            className="inline-flex items-center justify-center rounded-xl border border-[#1a5c2a] px-6 py-3 font-semibold text-[#1a5c2a] transition hover:bg-[#1a5c2a] hover:text-white"
+            className="inline-flex items-center justify-center rounded-xl border border-[#741C32] px-6 py-3 font-semibold text-[#741C32] transition hover:bg-[#741C32] hover:text-white"
           >
             View School Website ↗
           </Link>
@@ -127,7 +127,7 @@ export default function AdminPage() {
 
       <section className="mb-10">
 
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#1a5c2a] to-[#0f3a19] p-8 text-white shadow-xl lg:p-10">
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#741C32] to-[#0f3a19] p-8 text-white shadow-xl lg:p-10">
 
           <div className="absolute -right-12 -top-20 h-64 w-64 rounded-full bg-white/10" />
 
@@ -181,17 +181,17 @@ export default function AdminPage() {
 
               <div className="flex items-start justify-between">
 
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#1a5c2a]/10 text-3xl">
+                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#741C32]/10 text-3xl">
                   {card.icon}
                 </div>
 
-                <span className="text-xl text-gray-300 transition group-hover:text-[#1a5c2a]">
+                <span className="text-xl text-gray-300 transition group-hover:text-[#741C32]">
                   →
                 </span>
 
               </div>
 
-              <h3 className="mt-7 text-4xl font-bold text-[#1a5c2a]">
+              <h3 className="mt-7 text-4xl font-bold text-[#741C32]">
 
                 {loading ? (
 
@@ -258,7 +258,7 @@ export default function AdminPage() {
 
             <Link
               href="/admin/admissions"
-              className="mt-7 inline-flex rounded-xl bg-[#1a5c2a] px-6 py-3 font-semibold text-white transition hover:bg-[#650019]"
+              className="mt-7 inline-flex rounded-xl bg-[#741C32] px-6 py-3 font-semibold text-white transition hover:bg-[#650019]"
             >
               Manage Admissions
             </Link>
@@ -284,7 +284,7 @@ export default function AdminPage() {
 
             <Link
               href="/admin/messages"
-              className="mt-7 inline-flex rounded-xl bg-[#1a5c2a] px-6 py-3 font-semibold text-white transition hover:bg-[#650019]"
+              className="mt-7 inline-flex rounded-xl bg-[#741C32] px-6 py-3 font-semibold text-white transition hover:bg-[#650019]"
             >
               View Messages
             </Link>
@@ -310,7 +310,7 @@ export default function AdminPage() {
 
             <Link
               href="/admin/notices"
-              className="mt-7 inline-flex rounded-xl bg-[#1a5c2a] px-6 py-3 font-semibold text-white transition hover:bg-[#650019]"
+              className="mt-7 inline-flex rounded-xl bg-[#741C32] px-6 py-3 font-semibold text-white transition hover:bg-[#650019]"
             >
               Manage Notices
             </Link>
@@ -336,7 +336,7 @@ export default function AdminPage() {
 
             <Link
               href="/admin/gallery"
-              className="mt-7 inline-flex rounded-xl bg-[#1a5c2a] px-6 py-3 font-semibold text-white transition hover:bg-[#650019]"
+              className="mt-7 inline-flex rounded-xl bg-[#741C32] px-6 py-3 font-semibold text-white transition hover:bg-[#650019]"
             >
               Manage Gallery
             </Link>

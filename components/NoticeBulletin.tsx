@@ -46,24 +46,24 @@ export default function NoticeBulletin() {
   }
 
   return (
-    <section className="py-24 bg-[#FAF8F5] border-b border-[#E5DFD5]">
+    <section className="py-24 bg-[#F5F3F0] border-b border-[#E2DDD5]">
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
           <div>
             <div className="inline-flex items-center gap-2 mb-4">
-              <span className="w-6 h-px bg-[#8C6D23]" />
-              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#8C6D23]">
+              <span className="w-6 h-px bg-[#193659]" />
+              <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
                 Official Communications
               </span>
             </div>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#164624] leading-tight">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#741C32] leading-tight">
               Notices & Institutional Circulars.
             </h2>
           </div>
           <div>
             <Link
               href="/notices"
-              className="text-xs uppercase tracking-[0.16em] font-semibold text-[#164624] hover:text-[#0f3319] underline underline-offset-4"
+              className="text-xs uppercase tracking-[0.16em] font-semibold text-[#741C32] hover:text-[#581324] underline underline-offset-4"
             >
               All Circulars & Announcements →
             </Link>
@@ -72,15 +72,15 @@ export default function NoticeBulletin() {
 
         {/* Notice Register Table/Cards */}
         {loading ? (
-          <div className="py-12 text-center text-sm text-[#5E6660] font-serif italic">
+          <div className="py-12 text-center text-sm text-[#54626A] font-serif italic">
             Retrieving official institutional notices...
           </div>
         ) : notices.length === 0 ? (
-          <div className="p-10 border border-[#E5DFD5] bg-white text-center">
-            <p className="font-serif text-lg font-medium text-[#164624]">
+          <div className="p-10 border border-[#E2DDD5] bg-white text-center">
+            <p className="font-serif text-lg font-medium text-[#741C32]">
               No Active Notices at This Time
             </p>
-            <p className="text-xs text-[#5E6660] mt-2 max-w-md mx-auto">
+            <p className="text-xs text-[#54626A] mt-2 max-w-md mx-auto">
               Official circulars, examination schedules, and institutional announcements will be posted here as they are issued.
             </p>
           </div>
@@ -91,34 +91,34 @@ export default function NoticeBulletin() {
               return (
                 <div
                   key={n.id}
-                  className="bg-white border border-[#E5DFD5] p-6 hover:border-[#164624]/40 transition-colors flex gap-6 items-start"
+                  className="bg-white border border-[#E2DDD5] p-6 hover:border-[#741C32]/40 transition-colors flex gap-6 items-start"
                 >
-                  <div className="flex-shrink-0 bg-[#FAF8F5] border border-[#E5DFD5] p-3 text-center min-w-[70px]">
-                    <span className="block font-serif text-2xl font-bold text-[#164624] leading-none">
+                  <div className="flex-shrink-0 bg-[#F5F3F0] border border-[#E2DDD5] p-3 text-center min-w-[70px]">
+                    <span className="block font-serif text-2xl font-bold text-[#741C32] leading-none">
                       {dt.day}
                     </span>
-                    <span className="block text-[10px] tracking-widest text-[#8C6D23] font-semibold mt-1">
+                    <span className="block text-[10px] tracking-widest text-[#193659] font-semibold mt-1">
                       {dt.month}
                     </span>
-                    <span className="block text-[10px] text-[#5E6660] mt-0.5">
+                    <span className="block text-[10px] text-[#54626A] mt-0.5">
                       {dt.year}
                     </span>
                   </div>
 
                   <div className="flex-grow">
-                    <span className="text-[10px] uppercase tracking-[0.18em] font-semibold text-[#8C6D23] block mb-1">
+                    <span className="text-[10px] uppercase tracking-[0.18em] font-semibold text-[#193659] block mb-1">
                       Official Circular
                     </span>
-                    <h3 className="font-serif text-lg font-bold text-[#164624] leading-snug mb-2">
+                    <h3 className="font-serif text-lg font-bold text-[#741C32] leading-snug mb-2">
                       {n.title}
                     </h3>
-                    <p className="text-xs text-[#5E6660] line-clamp-2 leading-relaxed">
+                    <p className="text-xs text-[#54626A] line-clamp-2 leading-relaxed">
                       {n.description}
                     </p>
-                    <div className="mt-4 pt-3 border-t border-[#E5DFD5]/60">
+                    <div className="mt-4 pt-3 border-t border-[#E2DDD5]/60">
                       <Link
                         href="/notices"
-                        className="text-xs font-semibold text-[#164624] hover:underline"
+                        className="text-xs font-semibold text-[#741C32] hover:underline"
                       >
                         Read Full Announcement →
                       </Link>
