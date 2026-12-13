@@ -143,7 +143,7 @@ export default function Navbar() {
           <Link href="/" className="flex items-center gap-3.5 group flex-shrink-0">
             <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#234A78]/60 p-0.5 bg-white shadow-sm flex-shrink-0">
               <Image
-                src="/logo.png"
+                src="/logo.jpeg"
                 alt="Sunshine Model School Emblem"
                 width={48}
                 height={48}

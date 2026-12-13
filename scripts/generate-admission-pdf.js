@@ -93,12 +93,12 @@ function generateAdmissionFormPDF() {
   doc.rect(marginLeft - 3, 9, contentWidth + 6, pageHeight - 18);
 
   // Logo (Top Left)
-  const logoPath = path.join(__dirname, "../public/logo.png");
+  const logoPath = path.join(__dirname, "../public/logo.jpeg");
   if (fs.existsSync(logoPath)) {
     try {
       const logoData = fs.readFileSync(logoPath).toString("base64");
       // 1:1 aspect ratio square logo
-      doc.addImage(logoData, "PNG", marginLeft + 2, 12, 23, 23);
+      doc.addImage(logoData, "JPEG", marginLeft + 2, 12, 23, 23);
     } catch (e) {
       console.warn("Could not add logo image on page 1:", e.message);
     }
@@ -633,7 +633,7 @@ function generateAdmissionFormPDF() {
       const sealDim = 27; // 27mm x 27mm square
       const sealImgX = sealBoxX + (sealBoxW - sealDim) / 2;
       const sealImgY = curY + 8.5;
-      doc.addImage(sealData, "PNG", sealImgX, sealImgY, sealDim, sealDim);
+      doc.addImage(sealData, "JPEG", sealImgX, sealImgY, sealDim, sealDim);
     } catch (e) {
       console.warn("Could not add school seal to last page:", e.message);
     }

@@ -1,8 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { supabase } from "../lib/supabase";
+import { schoolInfo } from "../lib/SchoolData";
 
 export default function AdmissionForm() {
   const router = useRouter();
@@ -77,7 +79,35 @@ export default function AdmissionForm() {
       className="mb-20"
     >
 
-      <div className="bg-white rounded-3xl shadow-lg border p-10">
+      <div className="bg-white rounded-3xl shadow-lg border p-6 sm:p-10">
+
+        {/* Formal School Application Header */}
+        <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5 pb-8 mb-8 border-b border-gray-200 text-center sm:text-left">
+          <div className="relative w-20 h-20 flex-shrink-0">
+            <Image
+              src="/logo.jpeg"
+              alt="Sunshine Model School Logo"
+              width={80}
+              height={80}
+              className="w-full h-full object-contain rounded-full border border-gray-200 bg-white p-1"
+              priority
+            />
+          </div>
+          <div className="flex-grow">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#741C32] tracking-tight">
+              {schoolInfo.name}
+            </h2>
+            <p className="text-xs sm:text-sm text-gray-600 mt-1">
+              {schoolInfo.address}
+            </p>
+            <p className="text-xs text-gray-500 mt-0.5">
+              Phone: {schoolInfo.phone} &nbsp;|&nbsp; Email: {schoolInfo.email}
+            </p>
+            <div className="mt-3 inline-block bg-[#741C32]/10 text-[#741C32] px-3 py-1 rounded text-xs font-bold uppercase tracking-wider">
+              Admission Application Form
+            </div>
+          </div>
+        </div>
 
         <div className="text-center mb-12">
 

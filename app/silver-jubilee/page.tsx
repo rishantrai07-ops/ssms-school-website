@@ -1,4 +1,5 @@
 import PageHeader from "../../components/PageHeader";
+import SilverJubileeGallery from "../../components/SilverJubileeGallery";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -78,7 +79,7 @@ export default function SilverJubileePage() {
             <div className="relative max-w-3xl mx-auto z-10">
               <div className="w-20 h-20 mx-auto mb-6 p-1 rounded-full border border-[#2E5E96]/60 bg-white">
                 <Image
-                  src="/logo.png"
+                  src="/logo.jpeg"
                   alt="Sunshine Model School Crest"
                   width={80}
                   height={80}
@@ -174,45 +175,24 @@ export default function SilverJubileePage() {
           </div>
         </section>
 
-        {/* Commemorative Sections */}
-        <section>
+        {/* Silver Jubilee Memories – Alumni Gallery */}
+        <section id="alumni-gallery">
           <div className="max-w-3xl mb-12">
             <div className="inline-flex items-center gap-2 mb-3">
               <span className="w-6 h-px bg-[#193659]" />
               <span className="text-xs uppercase tracking-[0.24em] font-semibold text-[#193659]">
-                Commemorative Initiatives
+                Alumni &amp; School Memories
               </span>
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#741C32]">
-              Silver Jubilee Retrospective
+              Silver Jubilee Memories – Alumni Gallery
             </h2>
             <p className="text-xs sm:text-sm text-[#54626A] mt-2">
-              Publications, memories, and records celebrating our quarter-century journey.
+              Cherished moments from Sunshine Model School&apos;s 25-year Silver Jubilee celebrations. Click any photograph to view it in full size.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {features.map((feature) => (
-              <div
-                key={feature.id}
-                id={feature.id}
-                className="bg-white border border-[#E2DDD5] p-7 flex flex-col justify-between hover:border-[#741C32]/40 transition-colors"
-              >
-                <div>
-                  <h3 className="font-serif text-lg font-bold text-[#741C32] mb-2">
-                    {feature.title}
-                  </h3>
-                  <p className="text-xs text-[#54626A] leading-relaxed mb-6">
-                    {feature.desc}
-                  </p>
-                </div>
-
-                <div className="border border-dashed border-[#E2DDD5] p-3 text-center text-[11px] text-[#193659] font-medium bg-[#F5F3F0]">
-                  🌟 Commemorative content unveiling as our Silver Jubilee unfolds
-                </div>
-              </div>
-            ))}
-          </div>
+          <SilverJubileeGallery />
         </section>
 
         {/* Founding Memories Invitation Plate */}
