@@ -72,7 +72,23 @@ export default function SilverJubileePage() {
         category="Commemorative Milestone"
       />
 
-      <main className="max-w-7xl mx-auto px-6 py-24 space-y-24">
+      {/* Official Silver Jubilee Banner */}
+      <section className="w-full bg-gradient-to-r from-[#4a0a1a] via-[#741C32] to-[#7a1426] py-6 sm:py-8">
+        <div className="max-w-7xl mx-auto px-6">
+          <Image
+            src="/images/silver_jubilee_banner.jpeg"
+            alt="Sunshine Model School Silver Jubilee Celebration Banner (2000–2026)"
+            width={3200}
+            height={2000}
+            sizes="(max-width: 1280px) 100vw, 1280px"
+            className="mx-auto w-auto max-w-full max-h-[75vh] object-contain rounded-md shadow-lg"
+            priority
+          />
+        </div>
+      </section>
+
+      <main className="max-w-7xl mx-auto px-6 py-16 sm:py-24 space-y-20 sm:space-y-24">
+
         {/* Commemorative Hero Banner */}
         <section>
           <div className="bg-[#741C32] border border-[#581324] p-10 lg:p-16 text-white text-center relative overflow-hidden shadow-sm">

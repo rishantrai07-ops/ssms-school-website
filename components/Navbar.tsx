@@ -59,7 +59,7 @@ function DropdownMenu({
     <div className="relative" ref={ref}>
       <button
         onClick={() => setOpen(!open)}
-        className={`flex items-center gap-1.5 py-2 text-xs uppercase tracking-[0.14em] font-medium transition-colors ${
+        className={`flex items-center gap-1 py-2 text-xs uppercase tracking-[0.06em] font-medium whitespace-nowrap transition-colors ${
           isChildActive
             ? "text-[#741C32] font-semibold border-b-2 border-[#741C32]"
             : "text-[#263238] hover:text-[#741C32]"
@@ -111,25 +111,25 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 bg-[#FFFFFF]/95 backdrop-blur-md border-b border-[#E2DDD5] shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
       {/* Top Institutional Masthead Bar */}
-      <div className="hidden lg:block bg-[#741C32] text-white/90 text-xs py-1.5 border-b border-[#581324]">
-        <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
-          <div className="flex items-center gap-6 tracking-wider">
-            <span className="font-serif italic text-[#2E5E96]">Estd. 2000</span>
-            <span className="text-white/40">•</span>
-            <span className="uppercase text-[11px] tracking-[0.18em]">25 Years of Educational Service (2000–2026)</span>
-            <span className="text-white/40">•</span>
-            <span className="text-white/80">Hatipotha Bazaar, Alipurduar, West Bengal</span>
+      <div className="bg-[#741C32] text-white/95 border-b border-[#581324]">
+        <div className="max-w-7xl mx-auto px-6 h-11 flex items-center justify-between whitespace-nowrap text-[11px] gap-4">
+          <div className="flex items-center gap-3 sm:gap-4 tracking-wide">
+            <span className="font-serif italic text-white font-semibold">Estd. 2000</span>
+            <span className="hidden md:inline text-white/40">•</span>
+            <span className="hidden md:inline uppercase tracking-[0.1em]">25 Years of Educational Service (2000–2026)</span>
+            <span className="hidden xl:inline text-white/40">•</span>
+            <span className="hidden xl:inline text-white/85">Hatipotha Bazaar, Alipurduar, West Bengal</span>
           </div>
-          <div className="flex items-center gap-5 text-[11px] tracking-wider uppercase">
-            <a href="tel:+919635650048" className="hover:text-[#2E5E96] transition-colors">
+          <div className="flex items-center gap-3 sm:gap-4 tracking-wide uppercase">
+            <a href="tel:+919635650048" className="hidden sm:inline hover:text-white/80 transition-colors">
               Tel: +91 96356 50048
             </a>
-            <span className="text-white/40">|</span>
-            <Link href="/notices" className="hover:text-[#2E5E96] transition-colors">
+            <span className="hidden sm:inline text-white/40">|</span>
+            <Link href="/notices" className="hidden md:inline hover:text-white/80 transition-colors">
               Notice Board
             </Link>
-            <span className="text-white/40">|</span>
-            <Link href="/admissions" className="text-[#2E5E96] font-semibold hover:underline">
+            <span className="hidden md:inline text-white/40">|</span>
+            <Link href="/admissions" className="text-white font-semibold hover:underline">
               Admissions 2026–27 Open
             </Link>
           </div>
@@ -140,8 +140,8 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex items-center justify-between h-20">
           {/* School Emblem & Name */}
-          <Link href="/" className="flex items-center gap-3.5 group flex-shrink-0">
-            <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#234A78]/60 p-0.5 bg-white shadow-sm flex-shrink-0">
+          <Link href="/" className="flex items-center gap-3 group shrink-0 mr-6">
+            <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#234A78]/60 p-0.5 bg-white shadow-sm shrink-0">
               <Image
                 src="/logo.jpeg"
                 alt="Sunshine Model School Emblem"
@@ -151,14 +151,14 @@ export default function Navbar() {
                 className="w-full h-full object-contain"
               />
             </div>
-            <div>
-              <div className="font-serif text-lg md:text-xl font-bold tracking-tight text-[#741C32] group-hover:text-[#581324] transition-colors">
+            <div className="whitespace-nowrap">
+              <div className="font-serif text-base sm:text-lg md:text-xl font-bold tracking-tight text-[#741C32] group-hover:text-[#581324] transition-colors">
                 SUNSHINE MODEL SCHOOL
               </div>
               <div className="flex items-center gap-2 text-[11px] text-[#54626A]">
                 <span className="italic font-serif">Learning for Enlightenment</span>
                 <span className="text-[#234A78]">•</span>
-                <span className="uppercase tracking-[0.16em] text-[10px] font-semibold text-[#193659]">
+                <span className="uppercase tracking-[0.12em] text-[10px] font-semibold text-[#193659]">
                   Silver Jubilee
                 </span>
               </div>
@@ -166,7 +166,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden xl:flex items-center gap-6" aria-label="Main Navigation">
+          <nav className="hidden xl:flex items-center gap-4" aria-label="Main Navigation">
             {navItems.map((item) =>
               item.children ? (
                 <DropdownMenu key={item.label} item={item} pathname={pathname} />
@@ -174,7 +174,7 @@ export default function Navbar() {
                 <Link
                   key={item.href}
                   href={item.href!}
-                  className={`py-2 text-xs uppercase tracking-[0.14em] font-medium transition-colors ${
+                  className={`py-2 text-xs uppercase tracking-[0.06em] font-medium whitespace-nowrap transition-colors ${
                     pathname === item.href
                       ? "text-[#741C32] font-semibold border-b-2 border-[#741C32]"
                       : "text-[#263238] hover:text-[#741C32]"
@@ -187,7 +187,7 @@ export default function Navbar() {
 
             <Link
               href="/admissions"
-              className="ml-2 inline-flex items-center justify-center px-4 py-2 text-xs uppercase tracking-[0.14em] font-semibold text-white bg-[#741C32] hover:bg-[#581324] border border-[#741C32] transition-all duration-200 shadow-sm"
+              className="ml-2 shrink-0 whitespace-nowrap inline-flex items-center justify-center px-4 py-2 text-xs uppercase tracking-[0.08em] font-semibold text-white bg-[#741C32] hover:bg-[#581324] border border-[#741C32] transition-all duration-200 shadow-sm"
             >
               Apply Online
             </Link>
