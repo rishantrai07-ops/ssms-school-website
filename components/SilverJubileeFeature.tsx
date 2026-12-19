@@ -47,7 +47,7 @@ export default function SilverJubileeFeature() {
             <div className="border border-[#2E5E96]/40 p-8 text-center bg-[#581324]/70 backdrop-blur-sm max-w-xs w-full">
               <div className="relative w-24 h-24 mx-auto mb-4 p-1 rounded-full border border-[#2E5E96]/60 bg-white">
                 <Image
-                  src="/logo.jpeg"
+                  src="/logo.png"
                   alt="Sunshine Model School Crest"
                   width={96}
                   height={96}

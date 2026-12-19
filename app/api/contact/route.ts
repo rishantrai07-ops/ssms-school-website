@@ -88,11 +88,8 @@ export async function POST(req: Request) {
       {
         name: name.trim(),
         email: email.trim().toLowerCase(),
-        phone: phone?.trim() || null,
         subject: subject.trim(),
         message: message.trim(),
-        status: "unread",
-        is_resolved: false,
       },
     ]);
 

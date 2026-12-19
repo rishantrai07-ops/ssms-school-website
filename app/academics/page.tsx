@@ -5,7 +5,7 @@ import PageHeader from "../../components/PageHeader";
 const divisions = [
   {
     stage: "Foundational & Pre-Primary",
-    grades: "Pre-Nursery, Nursery, L.K.G & U.K.G",
+    grades: "Nursery, L.K.G & U.K.G",
     desc: "A warm, structured environment where early learners cultivate curiosity, social confidence, and foundational motor and linguistic skills through activity-centred learning.",
     curriculum: [
       "Early Phonics, Vocabulary & Rhyme Recitation",

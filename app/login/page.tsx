@@ -62,7 +62,7 @@ export default function LoginPage() {
                   <div className="relative h-20 w-20 overflow-hidden rounded-full bg-white">
 
                     <Image
-                      src="/logo.jpeg"
+                      src="/logo.png"
                       alt="Sunshine Model School logo"
                       fill
                       sizes="80px"
@@ -130,7 +130,7 @@ export default function LoginPage() {
                   <div className="relative mx-auto h-20 w-20 overflow-hidden rounded-full border bg-white shadow">
 
                     <Image
-                      src="/logo.jpeg"
+                      src="/logo.png"
                       alt="Sunshine Model School logo"
                       fill
                       priority

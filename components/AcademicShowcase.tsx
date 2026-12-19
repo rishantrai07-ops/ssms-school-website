@@ -4,7 +4,7 @@ import Link from "next/link";
 const stages = [
   {
     grade: "Pre-Primary & Foundational",
-    classes: "Pre-Nursery, Nursery, L.K.G & U.K.G",
+    classes: "Nursery, L.K.G & U.K.G",
     focus: "Phonics, early numeracy, sensory learning, creative expression, and social-emotional development in a nurturing, joyful environment.",
   },
   {

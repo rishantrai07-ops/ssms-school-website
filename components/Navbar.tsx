@@ -141,14 +141,14 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* School Emblem & Name */}
           <Link href="/" className="flex items-center gap-3 group shrink-0 mr-6">
-            <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#234A78]/60 p-0.5 bg-white shadow-sm shrink-0">
+            <div className="relative aspect-square w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden shrink-0 flex items-center justify-center">
               <Image
-                src="/logo.jpeg"
+                src="/logo.png"
                 alt="Sunshine Model School Emblem"
-                width={48}
-                height={48}
+                width={56}
+                height={56}
                 priority
-                className="w-full h-full object-contain"
+                className="w-full h-full rounded-full object-contain"
               />
             </div>
             <div className="whitespace-nowrap">

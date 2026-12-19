@@ -117,7 +117,7 @@ export default function NoticeBulletin() {
                     </p>
                     <div className="mt-4 pt-3 border-t border-[#E2DDD5]/60">
                       <Link
-                        href="/notices"
+                        href={`/notices?id=${n.id}`}
                         className="text-xs font-semibold text-[#741C32] hover:underline"
                       >
                         Read Full Announcement →

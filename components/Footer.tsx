@@ -13,7 +13,7 @@ export default function Footer() {
             <div className="flex items-center gap-3.5">
               <div className="w-12 h-12 rounded-full overflow-hidden border border-white/40 p-0.5 bg-white shadow-sm flex-shrink-0">
                 <Image
-                  src="/logo.jpeg"
+                  src="/logo.png"
                   alt="Sunshine Model School Crest"
                   width={48}
                   height={48}

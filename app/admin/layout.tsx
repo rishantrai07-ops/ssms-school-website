@@ -87,7 +87,7 @@ export default function AdminLayout({
           <div className="relative h-11 w-11 overflow-hidden rounded-full border bg-white">
 
             <Image
-              src="/logo.jpeg"
+              src="/logo.png"
               alt="Sunshine Model School logo"
               width={44}
               height={44}
@@ -158,7 +158,7 @@ export default function AdminLayout({
               <div className="relative h-14 w-14 overflow-hidden rounded-full bg-white shadow">
 
                 <Image
-                src="/logo.jpeg"
+                src="/logo.png"
                 alt="Sunshine Model School logo"
                 width={56}
                 height={56}
